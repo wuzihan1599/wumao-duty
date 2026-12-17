@@ -3871,10 +3871,11 @@ fn skills_open_plaza_url() {
     // 本机没起站点时，退回 <数据目录>\plaza_url.txt 里写的公网地址（换电脑 / 分享给别人时用）。
     // 两个都能改，改完不用重新编译。
     const LOCAL_PLAZA_URL: &str = "http://127.0.0.1:8080/";
+    const PUBLIC_PLAZA_URL: &str = "https://wuzihan1599.github.io/wumao-duty/";
     let url = if plaza_local_alive() {
         LOCAL_PLAZA_URL.to_string()
     } else {
-        plaza_url_from_disk().unwrap_or_else(|| LOCAL_PLAZA_URL.to_string())
+        plaza_url_from_disk().unwrap_or_else(|| PUBLIC_PLAZA_URL.to_string())
     };
     updater::open_url_in_browser(&url);
 }

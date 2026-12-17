@@ -14,6 +14,8 @@ const MAX_SKILL_STORAGE_BYTES: usize = 64 * 1024;
 /// 2. Tencent Cloud CNB China mainland mirror (`skills-mirror` branch on `cnb.cool/kurocat/KuroCat`)
 /// 3. GitHub raw fallback (`qianyiai/KuroCat-Skills`)
 const SKILL_MIRRORS: &[(&str, &str)] = &[
+    // 赵财猫值班自建技能广场（GitHub Pages 永久地址，自有技能包只在这里）
+    ("zhaocaimao", "https://wuzihan1599.github.io/wumao-duty"),
     ("kurocat.org", "https://kurocat.org/skills-cdn"),
     (
         "cnb.cool",

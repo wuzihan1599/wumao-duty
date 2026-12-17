@@ -942,7 +942,7 @@ export function initInlineSkills(nextHost: InlineSkillsHost): void {
   openPlazaBtn?.addEventListener('click', () => {
     markSkillWorkflowActive();
     if (!host?.isTauri()) {
-      window.open('http://127.0.0.1:8080/', '_blank', 'noopener');
+      window.open('https://wuzihan1599.github.io/wumao-duty/', '_blank', 'noopener');
       return;
     }
     void invoke('skills_open_plaza_url').catch(() => {});
