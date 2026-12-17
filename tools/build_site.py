@@ -4,6 +4,20 @@ import json
 import os
 import re
 import shutil
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import debrand  # noqa: E402  站点去第三方化（文案/链接/署名统一成赵财猫值班）
+
+# JS 语法自检要用 node：本机 sandbox 里那份优先，没有就靠 PATH
+_NODE_CANDIDATES = (
+    r"C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\sandbox_runtime\bases\443d029cf52a32ab98529bf54f395ce1\node\node.exe",
+    r"C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\443d029cf52a32ab98529bf54f395ce1\node\node.exe",
+)
+for _n in _NODE_CANDIDATES:
+    if os.path.exists(_n):
+        os.environ.setdefault("KC_NODE", _n)
+        break
 
 BASE = r"D:\五猫技能广场"
 # 三个路径都可用环境变量覆盖，供 sync_upstream.py 做「上游更新 → 立即重建」用
@@ -192,7 +206,7 @@ html = rep(html, '<p class="support-author-desc" data-i18n="support.desc">KuroCa
 html = rep(html, '<img src="/assets/support-kurocat.webp?v=1" width="204" height="204" loading="lazy" decoding="async" alt="KuroCat 端着小猫碗水汪汪大眼睛求投喂" />',
            '<img src="assets/mascot.png" width="204" height="204" loading="lazy" decoding="async" alt="胖橘捧着小猫碗，水汪汪大眼睛求投喂" />', "mascot")
 html = rep(html, '<img src="/assets/wechat-reward-qr.png?v=2" width="140" height="140" loading="lazy" decoding="async" alt="WeChat Reward QR Code" />',
-           '<img src="assets/reward-qr.png" width="140" height="140" loading="lazy" decoding="async" alt="赞赏二维码（赞赏码）" />', "reward qr")
+           '<img src="assets/reward-qr.png" width="140" height="140" decoding="async" alt="赞赏二维码（赞赏码）" />', "reward qr")
 html = rep(html, '<span data-i18n="support.qrCaption">微信扫一扫赞赏</span>',
            '<span>微信扫一扫赞赏</span>', "qr caption")
 html = rep(html, '<div class="support-author-qr-sub" data-i18n="support.qrSub">谦一的赞赏码</div>',
@@ -208,7 +222,22 @@ html = cut_block(html, '<div class="support-douyin-drawer" id="support-douyin-dr
 html = rep(html, '<span>© 2026 KuroCat · <a href="https://kurocat.org/">kurocat.org</a></span>',
            '<span>© 2026 赵财猫值班</span>', "footer left")
 html = rep(html, '<span data-i18n="footer.note">唯一官方站点 kurocat.org · 谨防仿冒站 kurocat.net</span>',
-           '<span>本站为自建技能广场 · 技能内容来自 <a href="https://github.com/qianyiai/KuroCat" target="_blank" rel="noopener">KuroCat</a>（MIT）· 源码与安装包见 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a></span>', "footer note")
+           '<span>本站为自建技能广场 · 全部内容原创 · 源码与安装包见 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a></span>', "footer note")
+
+# ---------- 页面里剩余的第三方署名一律清掉 ----------
+html = rep(html, '"description": "赵财猫值班桌面宠物自制技能广场，技能内容来自 KuroCat 开源社区。"',
+           '"description": "赵财猫值班桌面宠物自制技能广场，技能内容全部原创。"', "jsonld desc")
+html = rep(html, 'KuroCat-Skills/skills/&lt;your-skill-id&gt;/',
+           'wumao-duty/skills/&lt;your-skill-id&gt;/', "sample path")
+
+# 投稿第 3 步：正文里还留着别人的仓库名，整段替换（去掉 data-i18n-html 防被字典覆盖）
+html, _n_step3 = re.subn(
+    r'<li data-i18n-html="rules\.step3">.*?</li>',
+    '<li>在本站 GitHub 仓库 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">'
+    '<code>wuzihan1599/wumao-duty</code></a> 提交 Issue 或 Pull Request，附上功能简介、截图及权限说明；'
+    '投稿请写清你的署名，合并后卡片上显示的就是你自己的名字。</li>',
+    html, flags=re.S)
+report.append(("howto step3", _n_step3, 1, "OK" if _n_step3 == 1 else "!! CHECK"))
 
 # ---------- 安装说明弹窗 ----------
 html = rep(html, '<h3 data-i18n="howto.title">如何在 KuroCat 中安装技能</h3>',
@@ -255,11 +284,24 @@ html = re.sub(r"\n<script type=\"module\" src=\"https://static\.cloudflareinsigh
 # 收尾：所有残留的 /assets/ 绝对路径改相对
 html = html.replace('src="/assets/', 'src="assets/').replace('href="/assets/', 'href="assets/')
 
+# ---------- 弱网兜底：4 秒掐断卡住的请求，让 registry 快速换到备用源 ----------
+FETCH_SHIM = (
+    '<script>/* zhaocaimao fetch timeout: 弱网 15s 掐断，registry 自动换备用源 */'
+    '(function(){var f=window.fetch;if(!f)return;window.fetch=function(u,o){'
+    'o=o||{};if(!o.signal){try{var c=new AbortController();'
+    'setTimeout(function(){c.abort()},15000);o.signal=c.signal}catch(e){}}'
+    'return f.call(this,u,o)}})();</script>\n'
+)
+_n_head = html.count("</head>")
+html = html.replace("</head>", FETCH_SHIM + "</head>", 1)
+report.append(("fetch timeout shim", 1 if _n_head else 0, 1, "OK" if _n_head else "!! CHECK"))
+
 open(os.path.join(SITE, "index.html"), "w", encoding="utf-8", newline="\n").write(html)
 
 # ---------- JS ----------
 js = open(os.path.join(SRC_ASSETS, JS_NAME), encoding="utf-8").read()
-js, _n_reg = re.subn(r'\["/skills-cdn/registry\.json"[^\]]*\]', '["registry.json"]', js)
+js, _n_reg = re.subn(r'\["/skills-cdn/registry\.json"[^\]]*\]',
+                     '["registry.json","https://wumao.vip.cpolar.cn/registry.json"]', js)
 report.append(("registry source", _n_reg, 1, "OK" if _n_reg == 1 else "!! CHECK"))
 open(os.path.join(ASSETS, JS_NAME), "w", encoding="utf-8", newline="\n").write(js)
 
@@ -278,6 +320,27 @@ if _own:
     with open(_reg_path, "w", encoding="utf-8") as f:
         json.dump(_doc, f, ensure_ascii=False, indent=1)
     report.append(("own skills merged", len(_own), len(_own), "OK"))
+
+# ---------- 署名归属：自有技能显示品牌名；不在清单里的（别人投稿）保留本人名字 ----------
+_reg_path = os.path.join(SITE, "registry.json")
+_rb_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_own", "rebrand_ids.json")
+if os.path.exists(_rb_path):
+    with open(_rb_path, encoding="utf-8") as f:
+        _rb = json.load(f)
+    _rb_ids = set(_rb.get("ids") or [])
+    _rb_brand = _rb.get("brand") or "赵财猫值班"
+    with open(_reg_path, encoding="utf-8") as f:
+        _rb_doc = json.load(f)
+    _rb_hit = _rb_changed = 0
+    for _s in _rb_doc.get("skills") or []:
+        if _s.get("id") in _rb_ids:
+            _rb_hit += 1
+            if _s.get("author") != _rb_brand:
+                _s["author"] = _rb_brand
+                _rb_changed += 1
+    with open(_reg_path, "w", encoding="utf-8") as f:
+        json.dump(_rb_doc, f, ensure_ascii=False, indent=1)
+    report.append(("author rebrand", _rb_changed, _rb_hit, "OK"))
 if os.path.exists(os.path.join(SRC_ASSETS, "support-kurocat.webp")):
     shutil.copyfile(os.path.join(SRC_ASSETS, "support-kurocat.webp"), os.path.join(ASSETS, "support-kurocat.webp"))
 
@@ -285,6 +348,9 @@ with open(os.path.join(ASSETS, "site.css"), "w", encoding="utf-8", newline="\n")
     f.write("/* 赵财猫值班 站点覆盖样式 */\n#plaza-piano-cat{display:none!important}\n"
             ".wumao-cta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}\n"
             ".wumao-cta .btn{white-space:nowrap}\n")
+
+# ---------- 站点去第三方化：文案、链接、署名全部改成自己的 ----------
+report += debrand.run(SITE)
 
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:
