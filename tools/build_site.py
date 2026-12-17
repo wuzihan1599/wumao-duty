@@ -392,6 +392,27 @@ _html, _n_cnt = re.subn(r"(registry\.json · )\d+( 个技能)", r"\g<1>%d\g<2>" 
 open(_idx, "w", encoding="utf-8", newline="\n").write(_html)
 report.append(("registry count label", _n_cnt, 1, "OK" if _n_cnt else "!! CHECK"))
 
+# 卡片预览图走 skills/previews/<id>.webp：缺了就拿大图顶上，别让卡片开天窗
+_preview_dir = os.path.join(SITE, "skills", "previews")
+_big_dir = os.path.join(SITE, "skills")
+os.makedirs(_preview_dir, exist_ok=True)
+_pv_ok = _pv_fix = _pv_miss = 0
+for _s in json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8")).get("skills") or []:
+    _pid = _s.get("id")
+    _p = os.path.join(_preview_dir, _pid + ".webp")
+    if os.path.exists(_p) and os.path.getsize(_p) > 1000:
+        _pv_ok += 1
+        continue
+    _big = os.path.join(_big_dir, _pid + ".webp")
+    if os.path.exists(_big) and os.path.getsize(_big) > 1000:
+        shutil.copyfile(_big, _p)
+        _pv_fix += 1
+    else:
+        _pv_miss += 1
+report.append(("previews ok/fix/miss %d" % _pv_miss, _pv_ok + _pv_fix, len(
+    json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8")).get("skills") or []),
+    "OK" if not _pv_miss else "!! CHECK"))
+
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:
     print("%-22s %6d %6d  %s" % (label, n, e, st))
