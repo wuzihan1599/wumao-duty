@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""生成「五猫值班」自己的技能包（赵财猫的毛孩子们），并维护站点自有的 registry 条目。
+"""生成「赵财猫值班」自己的技能包（赵财猫的毛孩子们），并维护站点自有的 registry 条目。
 
 产物：
   D:\\五猫技能广场\\site\\packs\\<id>@<ver>.kcskill.json
@@ -289,7 +289,7 @@ MANIFEST = {
     "version": VERSION,
     "apiVersion": 1,
     "minClientVersion": "5.2.3",
-    "author": "五猫值班",
+    "author": "赵财猫值班",
     "authorUrl": "",
     "license": "Proprietary",
     "official": False,

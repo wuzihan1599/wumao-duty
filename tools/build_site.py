@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""把 kurocat.org/skills/ 的静态页复刻成本地站点：资源相对化 + 品牌换成「五猫值班」+ 赞赏码留占位"""
+"""把 kurocat.org/skills/ 的静态页复刻成本地站点：资源相对化 + 品牌换成「赵财猫值班」+ 赞赏码留占位"""
 import json
 import os
 import re
@@ -69,16 +69,16 @@ CSS_NAME = _mc.group(1) if _mc else "index-CdwsGkFm.css"
 
 # ---------- head ----------
 html = rep(html, "<title>KuroCat 技能广场 · 开源桌宠技能库</title>",
-           "<title>五猫值班 · 技能广场</title>", "title")
+           "<title>赵财猫值班 · 技能广场</title>", "title")
 html = rep(html,
            'content="KuroCat 技能广场：一键复制技能码安装今日打字战绩、24小时效率曲线、下班打卡与专属猫咪战绩图。100% 源码公开、纯本地零外网沙箱运行。"',
-           'content="五猫值班技能广场：一键复制技能码，在你的桌面橘猫身上安装打字战绩、喝水提醒、番茄钟与陪伴小游戏。100% 源码公开、纯本地沙箱运行。"',
+           'content="赵财猫值班技能广场：一键复制技能码，在你的桌面橘猫身上安装打字战绩、喝水提醒、番茄钟与陪伴小游戏。100% 源码公开、纯本地沙箱运行。"',
            "meta description")
 html = rep(html, '  <link rel="canonical" href="https://kurocat.org/skills/" />\n', "", "canonical")
 html = rep(html, '<link rel="icon" href="/favicon.ico" />',
            '<link rel="icon" href="assets/brand-icon.png" />', "favicon")
 html = rep(html, 'content="KuroCat 技能广场 · 开源桌宠技能库"',
-           'content="五猫值班 · 技能广场"', "og:title")
+           'content="赵财猫值班 · 技能广场"', "og:title")
 html = rep(html,
            'content="复制技能码即刻安装今日打字战绩与 24 小时效率曲线，展示你正在养的专属猫咪，100% 开源纯本地运行。"',
            'content="复制技能码即刻安装，桌面胖橘陪你值班。100% 开源、纯本地运行。"',
@@ -92,8 +92,8 @@ if ld_start > 0:
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "五猫值班 技能广场",
-      "description": "五猫值班桌面宠物自制技能广场，技能内容来自 KuroCat 开源社区。"
+      "name": "赵财猫值班 技能广场",
+      "description": "赵财猫值班桌面宠物自制技能广场，技能内容来自 KuroCat 开源社区。"
     }
   </script>""" + html[ld_end:]
 
@@ -103,10 +103,10 @@ html = rep(html, '</head>', '  <link rel="stylesheet" href="assets/site.css">\n<
 
 # ---------- 顶栏品牌 ----------
 html = rep(html, 'href="https://kurocat.org/"\n            title="返回 KuroCat 官网"\n            aria-label="返回 KuroCat 官网"',
-           'href="./"\n            title="返回五猫值班首页"\n            aria-label="返回五猫值班首页"', "brand href")
+           'href="./"\n            title="返回赵财猫值班首页"\n            aria-label="返回赵财猫值班首页"', "brand href")
 html = rep(html, '<img class="brand-icon" src="/assets/kurocat-icon.png" alt="" width="20" height="20" />',
            '<img class="brand-icon" src="assets/brand-icon.png" alt="" width="20" height="20" />', "brand icon")
-html = rep(html, '<span class="brand-name">KuroCat</span>', '<span class="brand-name">五猫值班</span>', "brand name")
+html = rep(html, '<span class="brand-name">KuroCat</span>', '<span class="brand-name">赵财猫值班</span>', "brand name")
 html = rep(html, '<span class="brand-home-pill" data-i18n="nav.backHome">返回主页</span>',
            '<span class="brand-home-pill">返回主页</span>', "home pill")
 html = rep(html, '<span class="brand-sub">Skills</span>', '<span class="brand-sub">技能广场</span>', "brand sub")
@@ -118,9 +118,9 @@ html = cut_block(html, '<div class="lang-dropdown" id="lang-dropdown">', "div", 
 
 # ---------- hero ----------
 html = rep(html, '<span class="hero-eyebrow">KUROCAT OPEN SKILLS PLAZA</span>',
-           '<span class="hero-eyebrow">WUMAO OPEN SKILLS PLAZA</span>', "eyebrow")
+           '<span class="hero-eyebrow">ZHAOCAIMAO OPEN SKILLS PLAZA</span>', "eyebrow")
 html = rep(html, '<h1 data-i18n="hero.title">开源技能广场</h1>',
-           '<h1>五猫值班 · 开源技能广场</h1>', "hero h1")
+           '<h1>赵财猫值班 · 开源技能广场</h1>', "hero h1")
 html = rep(html,
            '''<p class="sub" data-i18n="hero.sub">
               一键复制技能码，在客户端「互动」里粘贴下载。100% 源码公开、纯本地零外网沙箱运行，客户端内自动使用你当前正在养的猫咪展示。
@@ -165,7 +165,7 @@ html = rep(html,
               </a>''',
            '''<span class="plaza-hero-ver-pill">
                 <span class="plaza-hero-ver-badge">v2.0</span>
-                <span>五猫值班桌面端 · 支持 Skill API v2 与关窗倒数（右键小猫即可检查更新）</span>
+                <span>赵财猫值班桌面端 · 支持 Skill API v2 与关窗倒数（右键小猫即可检查更新）</span>
               </span>''', "version pill")
 
 # 钢琴小黑猫：去掉外部升级链接，整块保持隐藏（site.css 强制隐藏）
@@ -188,15 +188,15 @@ html = rep(html, '<span class="support-author-tag" data-i18n="support.tag">开�
 html = rep(html, '<span class="support-author-accent" data-i18n="support.titleAccent">小猫都会钓鱼、换装、咖啡拉花、打字统计…了，作者还没钓到晚饭</span>',
            '<span class="support-author-accent">胖橘天天陪班、打字报数、提醒喝水，罐头钱还得自己挣</span>', "support title")
 html = rep(html, '<p class="support-author-desc" data-i18n="support.desc">KuroCat 完全免费开源。如果这只桌面小黑猫陪你写代码、办公或直播时带来过好心情，可以用微信扫一扫请作者喝杯奶茶，帮小猫和作者续上更新动力！</p>',
-           '<p class="support-author-desc">五猫值班完全免费、永久开源。如果这只桌面橘猫陪你写代码、看店、剪视频时带来过好心情，可以微信扫一扫请我喝杯奶茶，帮胖橘续上更新动力。</p>', "support desc")
+           '<p class="support-author-desc">赵财猫值班完全免费、永久开源。如果这只桌面橘猫陪你写代码、看店、剪视频时带来过好心情，可以微信扫一扫请我喝杯奶茶，帮胖橘续上更新动力。</p>', "support desc")
 html = rep(html, '<img src="/assets/support-kurocat.webp?v=1" width="204" height="204" loading="lazy" decoding="async" alt="KuroCat 端着小猫碗水汪汪大眼睛求投喂" />',
            '<img src="assets/mascot.png" width="204" height="204" loading="lazy" decoding="async" alt="胖橘捧着小猫碗，水汪汪大眼睛求投喂" />', "mascot")
 html = rep(html, '<img src="/assets/wechat-reward-qr.png?v=2" width="140" height="140" loading="lazy" decoding="async" alt="WeChat Reward QR Code" />',
-           '<img src="assets/reward-qr.png" width="140" height="140" loading="lazy" decoding="async" alt="赞赏二维码（待替换为小吴哥本人的赞赏码）" />', "reward qr")
+           '<img src="assets/reward-qr.png" width="140" height="140" loading="lazy" decoding="async" alt="赞赏二维码（赞赏码）" />', "reward qr")
 html = rep(html, '<span data-i18n="support.qrCaption">微信扫一扫赞赏</span>',
            '<span>微信扫一扫赞赏</span>', "qr caption")
 html = rep(html, '<div class="support-author-qr-sub" data-i18n="support.qrSub">谦一的赞赏码</div>',
-           '<div class="support-author-qr-sub">小吴哥的赞赏码</div>', "qr sub")
+           '<div class="support-author-qr-sub">赵财猫值班的赞赏码</div>', "qr sub")
 
 # 删第三方广告位 / 别家收款 / 他人个人二维码抽屉
 html = cut_block(html, '<div class="support-author-actions support-bmc-inline">', "div", "qwen+bmc block")
@@ -206,15 +206,15 @@ html = cut_block(html, '<div class="support-douyin-drawer" id="support-douyin-dr
 
 # ---------- footer ----------
 html = rep(html, '<span>© 2026 KuroCat · <a href="https://kurocat.org/">kurocat.org</a></span>',
-           '<span>© 2026 五猫值班 · 小吴哥</span>', "footer left")
+           '<span>© 2026 赵财猫值班</span>', "footer left")
 html = rep(html, '<span data-i18n="footer.note">唯一官方站点 kurocat.org · 谨防仿冒站 kurocat.net</span>',
            '<span>本站为自制技能广场 · 技能内容来自 KuroCat 开源社区，遵循 MIT 许可</span>', "footer note")
 
 # ---------- 安装说明弹窗 ----------
 html = rep(html, '<h3 data-i18n="howto.title">如何在 KuroCat 中安装技能</h3>',
-           '<h3>如何在五猫值班里安装技能</h3>', "howto title")
+           '<h3>如何在赵财猫值班里安装技能</h3>', "howto title")
 html = rep(html, '<li data-i18n-html="howto.s1">确认已安装或更新至 <strong>KuroCat v5.2.3+</strong> 桌面端（推荐最新 <strong>v5.2.5</strong> 解锁 Skill API v2 与关窗原生倒数，可前往下载页或右键小猫检查更新）。</li>',
-           '<li>确认桌面上的 <strong>五猫值班</strong> 已在运行（右键小猫 → 检查更新，保持最新版）。</li>', "howto s1")
+           '<li>确认桌面上的 <strong>赵财猫值班</strong> 已在运行（右键小猫 → 检查更新，保持最新版）。</li>', "howto s1")
 html = rep(html, '<li data-i18n-html="howto.s2">在技能广场点击「复制技能码」（例如 <code>KCS-DAILY-STATS</code>）。</li>',
            '<li>在本站技能卡片上点击「复制技能码」（例如 <code>KCS-CAT-CAFE</code>）。</li>', "howto s2")
 html = rep(html, '<li data-i18n-html="howto.s3">右键桌面小猫 → 切换到顶部 <strong>「互动」</strong> 标签页 → 点击 <strong>「+ 添加技能」</strong>。</li>',
@@ -264,7 +264,7 @@ if os.path.exists(os.path.join(SRC_ASSETS, "support-kurocat.webp")):
     shutil.copyfile(os.path.join(SRC_ASSETS, "support-kurocat.webp"), os.path.join(ASSETS, "support-kurocat.webp"))
 
 with open(os.path.join(ASSETS, "site.css"), "w", encoding="utf-8", newline="\n") as f:
-    f.write("/* 五猫值班 站点覆盖样式 */\n#plaza-piano-cat{display:none!important}\n")
+    f.write("/* 赵财猫值班 站点覆盖样式 */\n#plaza-piano-cat{display:none!important}\n")
 
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:

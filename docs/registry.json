@@ -10,7 +10,7 @@
    "version": "1.0.0",
    "apiVersion": 1,
    "minClientVersion": "5.2.3",
-   "author": "五猫值班",
+   "author": "赵财猫值班",
    "authorUrl": "",
    "license": "Proprietary",
    "official": false,
@@ -64,8 +64,8 @@
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9.5c0-2 1.6-3.5 3.5-3.5h9C18.4 6 20 7.5 20 9.5V15a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9.5z\" fill=\"rgba(245,184,108,0.22)\"/><path d=\"M8 6 7 3.2 10 5\"/><path d=\"M16 6l1-2.8L14 5\"/><circle cx=\"9.6\" cy=\"12\" r=\".9\" fill=\"currentColor\"/><circle cx=\"14.4\" cy=\"12\" r=\".9\" fill=\"currentColor\"/><path d=\"M10.6 15.2c.9.7 1.9.7 2.8 0\"/></svg>",
    "sourcePath": "",
    "packFile": "packs/zhaocaimao-kids@1.0.0.kcskill.json",
-   "packSha256": "3f7992cb9fc90e1e70eb8be4206cf9c02b4e41c6d558506f952fa403eb4eca85",
-   "packBytes": 13966
+   "packSha256": "4e2f429fb47f819d62aab922e720f5a118b5988c3cc411a41a26f0ee8547d2c2",
+   "packBytes": 13969
   },
   {
    "schemaVersion": 1,
