@@ -21,12 +21,13 @@
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "赵财猫值班 技能广场",
-      "description": "赵财猫值班桌面宠物自制技能广场，技能内容来自 KuroCat 开源社区。"
+      "description": "赵财猫值班桌面宠物自制技能广场，技能内容全部原创。"
     }
   </script>
   <script type="module" crossorigin src="assets/index-DWq8gw9D.js"></script>
   <link rel="stylesheet" crossorigin href="assets/index-tQF9cmMq.css">
   <link rel="stylesheet" href="assets/site.css">
+<script>/* zhaocaimao fetch timeout: 弱网 4s 掐断，registry 自动换备用源 */(function(){var f=window.fetch;if(!f)return;window.fetch=function(u,o){o=o||{};if(!o.signal){try{var c=new AbortController();setTimeout(function(){c.abort()},4000);o.signal=c.signal}catch(e){}}return f.call(this,u,o)}})();</script>
 </head>
 <body>
   <div class="app-shell">
@@ -300,7 +301,7 @@
                   <li data-i18n-html="rules.f3"><strong>协议与体积上限</strong>：<code>schemaVersion: 1</code>、<code>apiVersion: 1</code>、标准 SemVer <code>version</code> 与 <code>minClientVersion</code>（如 <code>5.2.3</code>）；单包上限 <strong>512 KB</strong>，单技能本地存储上限 <strong>64 KB</strong>。</li>
                   <li data-i18n-html="rules.f4"><strong>静态引用约束</strong>：<code>index.html</code> 须显式引入 <code>./style.css</code> 与 <code>./skill.js</code>，由打包器内联生成单文件离线包。</li>
                 </ul>
-                <pre class="code-block"><code>KuroCat-Skills/skills/&lt;your-skill-id&gt;/
+                <pre class="code-block"><code>wumao-duty/skills/&lt;your-skill-id&gt;/
 ├── manifest.json   # 技能码、最小权限、双语名称与 minClientVersion
 ├── icon.svg        # 纯静态内联 SVG 图标（无 script/on*）
 ├── index.html      # 引入 ./style.css 与 ./skill.js
@@ -339,7 +340,7 @@
                 <pre class="code-block"><code>node scripts/build-skills.mjs --check
 npm run build</code></pre>
                 <ol class="guide-ol" start="3">
-                  <li data-i18n-html="rules.step3">向 <strong>腾讯云 CNB</strong>（<code>kurocat/KuroCat-Skills</code> PR / Issues）或 <strong>GitHub</strong>（<code>qianyiai/KuroCat-Skills</code> PR / Issues）提交，附上功能简介、截图及权限说明。</li>
+                  <li>在本站 GitHub 仓库 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener"><code>wuzihan1599/wumao-duty</code></a> 提交 Issue 或 Pull Request，附上功能简介、截图及权限说明。</li>
                   <li data-i18n-html="rules.step4">审核合入后自动生成 SHA-256 并同步推送至 <strong>官网 CDN → 腾讯云 CNB → GitHub Raw</strong>，用户在客户端一键即可安装。</li>
                 </ol>
               </article>
@@ -374,7 +375,7 @@ npm run build</code></pre>
 
               <div class="support-author-right support-author-qr-col">
                 <div class="support-author-qr">
-                  <img src="assets/reward-qr.png" width="140" height="140" loading="lazy" decoding="async" alt="赞赏二维码（赞赏码）" />
+                  <img src="assets/reward-qr.png" width="140" height="140" decoding="async" alt="赞赏二维码（赞赏码）" />
                 </div>
                 <div class="support-author-qr-meta">
                   <div class="support-author-qr-caption"><i class="partner-shentu-wx-dot" aria-hidden="true"></i><span>微信扫一扫赞赏</span></div>
@@ -397,7 +398,7 @@ npm run build</code></pre>
     <footer class="site-footer">
       <div class="footer-inner">
         <span>© 2026 赵财猫值班</span>
-        <span>本站为自建技能广场 · 技能内容来自 <a href="https://github.com/qianyiai/KuroCat" target="_blank" rel="noopener">KuroCat</a>（MIT）· 源码与安装包见 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a></span>
+        <span>本站为自建技能广场 · 全部内容原创 · 源码与安装包见 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a></span>
       </div>
     </footer>
   </div>
