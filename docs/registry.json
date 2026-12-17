@@ -146,8 +146,8 @@
    },
    "sourcePath": "skills/cat-aquarium",
    "packFile": "packs/cat-aquarium@1.0.0.kcskill.json",
-   "packSha256": "cc83c0e0335ac3cd3bb5add3c3f801b7d35c6ff5447a7da1fbbd7d04f11662d2",
-   "packBytes": 504511,
+   "packSha256": "97558bd95839acc84d7dba679f26a2eba919f7737025ac346c72b2081e97c7dc",
+   "packBytes": 504593,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" role=\"img\" aria-label=\"Cat Aquarium\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFF7E8\"/>\n      <stop offset=\"1\" stop-color=\"#E8F5F1\"/>\n    </linearGradient>\n    <linearGradient id=\"water\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#9FE0D8\"/>\n      <stop offset=\"1\" stop-color=\"#2F7E78\"/>\n    </linearGradient>\n    <radialGradient id=\"glow\" cx=\"0.35\" cy=\"0.25\" r=\"0.8\">\n      <stop offset=\"0\" stop-color=\"#FFFFFF\" stop-opacity=\"0.75\"/>\n      <stop offset=\"1\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/>\n    </radialGradient>\n  </defs>\n  <rect width=\"128\" height=\"128\" rx=\"30\" fill=\"url(#bg)\"/>\n  <path d=\"M27 58 L30 30 L52 46 Z\" fill=\"#2F7E78\"/>\n  <path d=\"M101 58 L98 30 L76 46 Z\" fill=\"#2F7E78\"/>\n  <path d=\"M23 52 Q23 43 32 43 L96 43 Q105 43 105 52 L105 66 Q105 108 64 108 Q23 108 23 66 Z\" fill=\"#FDFBF4\" stroke=\"#2F7E78\" stroke-width=\"4\"/>\n  <path d=\"M29 64 Q29 100 64 100 Q99 100 99 64 Z\" fill=\"url(#water)\"/>\n  <ellipse cx=\"45\" cy=\"74\" rx=\"16\" ry=\"11\" fill=\"#F6A23C\"/>\n  <path d=\"M31 74 L18 64 L18 84 Z\" fill=\"#F08A3C\"/>\n  <path d=\"M45 64 Q52 58 56 65\" fill=\"none\" stroke=\"#E05A2B\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"52\" cy=\"72\" r=\"2.6\" fill=\"#233B37\"/>\n  <circle cx=\"52.8\" cy=\"71.2\" r=\"0.9\" fill=\"#FFFFFF\"/>\n  <circle cx=\"76\" cy=\"86\" r=\"3\" fill=\"#FFFFFF\" opacity=\"0.55\"/>\n  <circle cx=\"84\" cy=\"76\" r=\"2\" fill=\"#FFFFFF\" opacity=\"0.45\"/>\n  <circle cx=\"84\" cy=\"76\" r=\"2\" fill=\"#FFFFFF\" opacity=\"0.45\"/>\n  <circle cx=\"72\" cy=\"96\" r=\"2\" fill=\"#FFFFFF\" opacity=\"0.35\"/>\n  <path d=\"M35 98 Q64 104 93 98 L93 103 Q64 109 35 103 Z\" fill=\"#E8D5B5\"/>\n  <circle cx=\"34\" cy=\"24\" r=\"3\" fill=\"#F2B84B\"/>\n  <circle cx=\"97\" cy=\"22\" r=\"2.2\" fill=\"#F08A7E\"/>\n  <circle cx=\"108\" cy=\"80\" r=\"2\" fill=\"#4FA9A1\"/>\n  <ellipse cx=\"50\" cy=\"53\" rx=\"22\" ry=\"12\" fill=\"url(#glow)\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -209,8 +209,8 @@
    },
    "sourcePath": "skills/cat-band",
    "packFile": "packs/cat-band@1.0.0.kcskill.json",
-   "packSha256": "709ae752fcf0115788106d08a0e083ca82d3157689a3f4cbd12a08eb7c121a19",
-   "packBytes": 45178,
+   "packSha256": "4cd014118c47a263a0256ad0171bdfddb8dc9f2e5557d785ecc5354480619c71",
+   "packBytes": 45220,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#ffd98a\"/>\n      <stop offset=\"0.55\" stop-color=\"#ff9d6c\"/>\n      <stop offset=\"1\" stop-color=\"#e86a8d\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"6\" y=\"6\" width=\"116\" height=\"116\" rx=\"28\" fill=\"url(#bg)\"/>\n  <circle cx=\"46\" cy=\"58\" r=\"26\" fill=\"#fff7ef\" opacity=\"0.95\"/>\n  <path d=\"M28 44 L34 26 L46 38 Z\" fill=\"#fff7ef\"/>\n  <path d=\"M64 44 L58 26 L46 38 Z\" fill=\"#fff7ef\"/>\n  <circle cx=\"38\" cy=\"56\" r=\"4\" fill=\"#5a3a44\"/>\n  <circle cx=\"54\" cy=\"56\" r=\"4\" fill=\"#5a3a44\"/>\n  <path d=\"M43 64 q3 4 6 0\" stroke=\"#5a3a44\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path d=\"M74 74 l10 -26 a8 8 0 0 1 14 6 l-10 26 a8 8 0 0 1 -14 -6 z\" fill=\"#7a4a2b\"/>\n  <circle cx=\"88\" cy=\"46\" r=\"7\" fill=\"#ffd98a\"/>\n  <path d=\"M96 30 q10 2 12 12\" stroke=\"#fff7ef\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path d=\"M100 22 q14 3 17 16\" stroke=\"#fff7ef\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/>\n</svg>"
   },
   {
@@ -266,8 +266,8 @@
    },
    "sourcePath": "skills/cat-bianzhong",
    "packFile": "packs/cat-bianzhong@2.2.0.kcskill.json",
-   "packSha256": "d402b0bfa85a988fcded4c3a7be97751abd2e544ca468e30edae735e51d225c4",
-   "packBytes": 1655310,
+   "packSha256": "626ca33edf47826fd7195648887713db0ffec3aa1eb2b38abe9218dbde2f4b2b",
+   "packBytes": 1655323,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\r\n<rect x=\"1\" y=\"1\" width=\"62\" height=\"62\" rx=\"15\" fill=\"#f9f6ef\"/>\r\n<path d=\"M9 23L54 8\" stroke=\"#94312a\" stroke-width=\"5\" stroke-linecap=\"round\"/>\r\n<path d=\"M31 17v9\" stroke=\"#18383e\" stroke-width=\"4\"/>\r\n<path fill=\"#254449\" d=\"M16 56l4-28 1-9 8 6h6l8-6 1 9 4 28q-8-7-16-3-8-4-16 3\"/>\r\n<path d=\"M20 43h24m-24 4h24\" stroke=\"#ebc48c\" stroke-width=\"2\"/>\r\n<path d=\"M32 28l4 7-4 5-4-5z\" fill=\"#ebc48c\"/>\r\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -350,8 +350,8 @@
    },
    "sourcePath": "skills/cat-billiards",
    "packFile": "packs/cat-billiards@1.0.0.kcskill.json",
-   "packSha256": "c0dd241c5c2ad0d93a4985f8bb25da7a46e7b8c52fefa006bac54b9f86569d78",
-   "packBytes": 51288,
+   "packSha256": "93461aada6f195eb064db3754732d4df249b5ac9e359a0c97e0d69d2e5cc3459",
+   "packBytes": 51317,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Cat Billiards\">\n  <defs>\n    <radialGradient id=\"feltG\" cx=\"34%\" cy=\"28%\" r=\"78%\">\n      <stop offset=\"0\" stop-color=\"#3f7363\" />\n      <stop offset=\"1\" stop-color=\"#22453b\" />\n    </radialGradient>\n    <radialGradient id=\"ballG\" cx=\"34%\" cy=\"30%\" r=\"70%\">\n      <stop offset=\"0\" stop-color=\"#5a5a5a\" />\n      <stop offset=\"1\" stop-color=\"#141414\" />\n    </radialGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"16\" fill=\"#c9a87c\" />\n  <rect x=\"7\" y=\"7\" width=\"50\" height=\"50\" rx=\"12\" fill=\"url(#feltG)\" />\n  <circle cx=\"16\" cy=\"16\" r=\"4.6\" fill=\"#0c1512\" />\n  <circle cx=\"48\" cy=\"16\" r=\"4.6\" fill=\"#0c1512\" />\n  <circle cx=\"16\" cy=\"48\" r=\"4.6\" fill=\"#0c1512\" />\n  <circle cx=\"48\" cy=\"48\" r=\"4.6\" fill=\"#0c1512\" />\n  <circle cx=\"32\" cy=\"33\" r=\"13\" fill=\"url(#ballG)\" />\n  <circle cx=\"32\" cy=\"33\" r=\"6.4\" fill=\"#f7f3ec\" />\n  <text x=\"32\" y=\"36.6\" font-family=\"Helvetica, Arial, sans-serif\" font-size=\"8.6\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1c1c1c\">8</text>\n  <circle cx=\"17.5\" cy=\"38\" r=\"6\" fill=\"#fbf8f0\" />\n  <circle cx=\"19\" cy=\"36\" r=\"3.4\" fill=\"#b4763f\" opacity=\"0.28\" />\n  <path d=\"M44 22l3-4 2 4z\" fill=\"#c9a87c\" opacity=\"0.65\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -433,8 +433,8 @@
    },
    "sourcePath": "skills/cat-cafe",
    "packFile": "packs/cat-cafe@1.0.1.kcskill.json",
-   "packSha256": "5764c5814bcb4bda33f98ddab0a90975304015270e0ffe356ec28d5cd94786e7",
-   "packBytes": 18207,
+   "packSha256": "8d556a59007eba7ad3bd04c82e0fff5db22f46db4d7e1658758262f8d0084b14",
+   "packBytes": 18276,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 10h11v5.5a4.5 4.5 0 0 1-4.5 4.5h-2A4.5 4.5 0 0 1 5 15.5V10z\" fill=\"rgba(245,184,108,0.22)\"/>\n  <path d=\"M16 11.5h2a2.5 2.5 0 0 1 0 5h-2\"/>\n  <path d=\"M4 21h14\"/>\n  <path d=\"M8.2 7c0-1.1.9-1.5.9-2.6\"/>\n  <path d=\"M12.2 7c0-1.1.9-1.5.9-2.6\"/>\n</svg>"
   },
   {
@@ -515,8 +515,8 @@
    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/cat-card-gacha",
    "packFile": "packs/cat-card-gacha@1.2.0.kcskill.json",
-   "packSha256": "34c02ee05500ca5ebd18373b9b7c2f46c97ea020d977300821559cbcba48fdf7",
-   "packBytes": 79748,
+   "packSha256": "47f1ce443a25b8298195cea22e309e14029914f2cc349d0c7e82e152c07aca59",
+   "packBytes": 79758,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Cat Card Gacha\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#ffd6a5\"/>\n      <stop offset=\"100%\" stop-color=\"#ff9a76\"/>\n    </linearGradient>\n    <linearGradient id=\"card\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#ffffff\"/>\n      <stop offset=\"100%\" stop-color=\"#ffe8d6\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <g transform=\"rotate(-12 32 34)\">\n    <rect x=\"18\" y=\"15\" width=\"28\" height=\"38\" rx=\"5\" fill=\"url(#card)\" stroke=\"#c9683f\" stroke-width=\"1.6\"/>\n    <ellipse cx=\"32\" cy=\"30\" rx=\"6\" ry=\"5\" fill=\"#ff9a76\"/>\n    <ellipse cx=\"25\" cy=\"24\" rx=\"2.4\" ry=\"1.9\" fill=\"#ff9a76\"/>\n    <ellipse cx=\"31\" cy=\"21.5\" rx=\"2.4\" ry=\"1.9\" fill=\"#ff9a76\"/>\n    <ellipse cx=\"37.5\" cy=\"23\" rx=\"2.4\" ry=\"1.9\" fill=\"#ff9a76\"/>\n    <ellipse cx=\"42\" cy=\"27.5\" rx=\"2.2\" ry=\"1.8\" fill=\"#ff9a76\"/>\n    <rect x=\"24\" y=\"42\" width=\"16\" height=\"2.6\" rx=\"1.3\" fill=\"#e8b8a0\"/>\n  </g>\n  <circle cx=\"47\" cy=\"17\" r=\"4\" fill=\"#fff3b0\" opacity=\"0.9\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -599,8 +599,8 @@
    },
    "sourcePath": "skills/cat-catch-duck",
    "packFile": "packs/cat-catch-duck@1.0.0.kcskill.json",
-   "packSha256": "9c55c6675d758b303ac85f8cca76805dad233325dc1dcff5d09c03618ca8613a",
-   "packBytes": 63020,
+   "packSha256": "3a34803245a3562e761063286ccd49fb4ca622652b62b9737f741145acd8fd10",
+   "packBytes": 63107,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96 96\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"猫咪抓鸭子\">\n  <defs>\n    <linearGradient id=\"kcd-bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#eaf7f3\" />\n      <stop offset=\"1\" stop-color=\"#cfeae2\" />\n    </linearGradient>\n    <linearGradient id=\"kcd-water\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#bfe6f2\" />\n      <stop offset=\"1\" stop-color=\"#8fd2e4\" />\n    </linearGradient>\n    <linearGradient id=\"kcd-duck\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#fffdf6\" />\n      <stop offset=\"1\" stop-color=\"#f1e6cf\" />\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"92\" height=\"92\" rx=\"26\" fill=\"url(#kcd-bg)\" />\n  <path d=\"M8 62c10-6 18 4 28-1s16-7 26-2 16 4 26 1v27a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6z\" fill=\"url(#kcd-water)\" opacity=\"0.85\" />\n  <ellipse cx=\"60\" cy=\"66\" rx=\"20\" ry=\"13\" fill=\"url(#kcd-duck)\" stroke=\"#e0d3ba\" stroke-width=\"2\" />\n  <circle cx=\"76\" cy=\"52\" r=\"10\" fill=\"#fffdf6\" stroke=\"#e0d3ba\" stroke-width=\"2\" />\n  <path d=\"M84 52l9 3-9 3z\" fill=\"#f0a03c\" />\n  <circle cx=\"79\" cy=\"49\" r=\"1.8\" fill=\"#3d3a33\" />\n  <path d=\"M46 62c4-3 8-2 10 1-4 1-7 0-10-1z\" fill=\"#e6d9c0\" />\n  <path d=\"M22 74c0-9 6-15 14-15s14 6 14 15z\" fill=\"#3b3a44\" opacity=\"0.9\" />\n  <path d=\"M26 62l-4-8 9 3zM46 62l4-8-9 3z\" fill=\"#3b3a44\" opacity=\"0.9\" />\n  <circle cx=\"30\" cy=\"68\" r=\"2\" fill=\"#9fe7d8\" />\n  <circle cx=\"42\" cy=\"68\" r=\"2\" fill=\"#9fe7d8\" />\n  <path d=\"M33 73h6l-3 3z\" fill=\"#f2a9a0\" />\n</svg>"
   },
   {
@@ -680,8 +680,8 @@
    },
    "sourcePath": "skills/cat-christmas-tree",
    "packFile": "packs/cat-christmas-tree@1.0.0.kcskill.json",
-   "packSha256": "224c5fbf5a32c142bbf19954c7a81dc5c435c3e16a4c5430b9654ef355cf343d",
-   "packBytes": 35445,
+   "packSha256": "d8230c38cdb37b7406cc88730ee096e647940c15b0bc92015165c8c3a09a51b4",
+   "packBytes": 35455,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <defs>\n    <linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#1b2440\"/>\n      <stop offset=\"100%\" stop-color=\"#2f3b5e\"/>\n    </linearGradient>\n    <linearGradient id=\"tree\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#2e7d4f\"/>\n      <stop offset=\"100%\" stop-color=\"#1a4d30\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#sky)\"/>\n  <circle cx=\"12\" cy=\"10\" r=\"1.5\" fill=\"#ffffff\" opacity=\"0.7\"/>\n  <circle cx=\"48\" cy=\"14\" r=\"1.2\" fill=\"#ffffff\" opacity=\"0.5\"/>\n  <circle cx=\"54\" cy=\"28\" r=\"1\" fill=\"#ffffff\" opacity=\"0.6\"/>\n  <circle cx=\"8\" cy=\"34\" r=\"1\" fill=\"#ffffff\" opacity=\"0.5\"/>\n  <polygon points=\"32,14 20,36 44,36\" fill=\"url(#tree)\"/>\n  <polygon points=\"32,22 17,46 47,46\" fill=\"url(#tree)\"/>\n  <rect x=\"29\" y=\"46\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#6b4a2e\"/>\n  <circle cx=\"32\" cy=\"24\" r=\"1.8\" fill=\"#ffd166\"/>\n  <circle cx=\"25\" cy=\"34\" r=\"1.5\" fill=\"#ff6b6b\"/>\n  <circle cx=\"39\" cy=\"34\" r=\"1.5\" fill=\"#4ecdc4\"/>\n  <circle cx=\"21\" cy=\"44\" r=\"1.5\" fill=\"#ffe66d\"/>\n  <circle cx=\"43\" cy=\"44\" r=\"1.5\" fill=\"#ff9f1c\"/>\n  <path d=\"M10 56 Q20 52 30 56 T54 56\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1.6\" opacity=\"0.5\" stroke-linecap=\"round\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -763,8 +763,8 @@
    },
    "sourcePath": "skills/cat-cook-pot",
    "packFile": "packs/cat-cook-pot@1.1.0.kcskill.json",
-   "packSha256": "6e63dd687fe593cd72ba29fe5a84ac7aee05c79977b2107438964085af094992",
-   "packBytes": 100301,
+   "packSha256": "79e131846d9e3e54e8939e1e6e4b1faad274b3e20b0a7fd369d1920322b8b0a6",
+   "packBytes": 100389,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"赵财猫值班 猫猫小厨神\">\n  <defs>\n    <linearGradient id=\"potBody\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFB877\"/>\n      <stop offset=\"1\" stop-color=\"#F0864A\"/>\n    </linearGradient>\n    <linearGradient id=\"bgWarm\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFF6E9\"/>\n      <stop offset=\"1\" stop-color=\"#FFE6CE\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx=\"16\" fill=\"url(#bgWarm)\"/>\n  <!-- steam -->\n  <path d=\"M25 17c0-3 3-3.5 3-6.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M33 16c0-3.5 3.5-4 3.5-7.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M40 18c0-2.5 2.5-3 2.5-5.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <!-- cat ears on pot -->\n  <path d=\"M16 26l2-8 7 5z\" fill=\"#F0864A\"/>\n  <path d=\"M48 26l-2-8-7 5z\" fill=\"#F0864A\"/>\n  <!-- pot body -->\n  <rect x=\"10\" y=\"24\" width=\"44\" height=\"27\" rx=\"9\" fill=\"url(#potBody)\"/>\n  <!-- lid rim -->\n  <rect x=\"13\" y=\"24\" width=\"38\" height=\"6\" rx=\"3\" fill=\"#FFD9B0\"/>\n  <!-- cat face on pot -->\n  <circle cx=\"26\" cy=\"38\" r=\"2.4\" fill=\"#4A3A2E\"/>\n  <circle cx=\"38\" cy=\"38\" r=\"2.4\" fill=\"#4A3A2E\"/>\n  <path d=\"M29 43q3 3 6 0\" fill=\"none\" stroke=\"#4A3A2E\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <circle cx=\"21\" cy=\"42\" r=\"2\" fill=\"#FF9F8E\" opacity=\"0.75\"/>\n  <circle cx=\"43\" cy=\"42\" r=\"2\" fill=\"#FF9F8E\" opacity=\"0.75\"/>\n  <!-- handles -->\n  <path d=\"M6 32c-4 0-4 8 0 8\" fill=\"none\" stroke=\"#E0763A\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <path d=\"M58 32c4 0 4 8 0 8\" fill=\"none\" stroke=\"#E0763A\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <!-- paw plate -->\n  <ellipse cx=\"32\" cy=\"55\" rx=\"9\" ry=\"2.6\" fill=\"#E8C6A6\" opacity=\"0.6\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -817,8 +817,8 @@
    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/cat-divination",
    "packFile": "packs/cat-divination@1.0.0.kcskill.json",
-   "packSha256": "60fbc7f66bb1a5d2fac92bac9232e635ad39c52d7e38e60ad43e8073654445fd",
-   "packBytes": 16901,
+   "packSha256": "25e19b8047b45cdece720e0c447dc64df3f8c69f9f5d5648393c70b9448dcd01",
+   "packBytes": 16911,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\">\n  <path d=\"M8 12 5.7 4.7a1 1 0 0 1 1.9-.6L10 12h2V3a1 1 0 0 1 2 0v9h1l2.7-7.5a1 1 0 0 1 1.9.7L17 12Z\" fill=\"#e5ad66\" />\n  <path d=\"M4 10h16l-1.5 9a3 3 0 0 1-3 2.5h-7a3 3 0 0 1-3-2.5Z\" fill=\"#9e4633\" />\n  <path d=\"M8.2 15.7 8 13.4l2.1 1a6.4 6.4 0 0 1 3.8 0l2.1-1-.2 2.3c.4 1.7-1 3.1-3.8 3.1s-4.2-1.4-3.8-3.1Z\" fill=\"#f9e3bf\" />\n  <circle cx=\"10.5\" cy=\"16.4\" r=\".55\" fill=\"#512c24\" />\n  <circle cx=\"13.5\" cy=\"16.4\" r=\".55\" fill=\"#512c24\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -902,8 +902,8 @@
    },
    "sourcePath": "skills/cat-farm",
    "packFile": "packs/cat-farm@1.0.2.kcskill.json",
-   "packSha256": "0d42838c9bd60945a2ac579ab1334a5ca6fd7a769c96ab79934279f40dddd79c",
-   "packBytes": 193821,
+   "packSha256": "886cad537aa6558709a87ddce75482918373f05123467fab4a74dab0b15b19ec",
+   "packBytes": 193911,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\" role=\"img\" aria-label=\"Cat Farm\">\n  <defs>\n    <linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#fdf6e8\" />\n      <stop offset=\"1\" stop-color=\"#e8f3dd\" />\n    </linearGradient>\n    <linearGradient id=\"soil\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#c99063\" />\n      <stop offset=\"1\" stop-color=\"#a9714a\" />\n    </linearGradient>\n    <linearGradient id=\"leaf\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#8ecf6d\" />\n      <stop offset=\"1\" stop-color=\"#4f9e4a\" />\n    </linearGradient>\n  </defs>\n  <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"28\" fill=\"url(#sky)\" />\n  <circle cx=\"96\" cy=\"30\" r=\"12\" fill=\"#ffd98a\" opacity=\"0.85\" />\n  <ellipse cx=\"64\" cy=\"104\" rx=\"46\" ry=\"16\" fill=\"url(#soil)\" />\n  <path d=\"M26 104c0-7 17-13 38-13s38 6 38 13z\" fill=\"#8d5a3b\" opacity=\"0.35\" />\n  <path d=\"M64 96V66\" stroke=\"#4f9e4a\" stroke-width=\"5\" stroke-linecap=\"round\" />\n  <path d=\"M64 78c-16 2-23-7-23-17 12-2 22 4 23 17z\" fill=\"url(#leaf)\" />\n  <path d=\"M64 70c13 1 20-6 20-15-10-2-19 3-20 15z\" fill=\"url(#leaf)\" />\n  <path d=\"M36 86c-2-11 5-19 15-19 2 10-4 18-15 19z\" fill=\"#6fbb5b\" opacity=\"0.55\" />\n  <g>\n    <path d=\"M86 62c-3-9 1-19 10-21 8 2 12 10 10 20l1 9z\" fill=\"#2f2b3d\" />\n    <path d=\"M88 44l2-9 6 7z\" fill=\"#2f2b3d\" />\n    <path d=\"M100 42l6-8 2 10z\" fill=\"#2f2b3d\" />\n    <circle cx=\"95\" cy=\"50\" r=\"2.4\" fill=\"#f5d76e\" />\n    <circle cx=\"104\" cy=\"50\" r=\"2.4\" fill=\"#f5d76e\" />\n    <path d=\"M98 56c2 2 4 2 6 0\" stroke=\"#f5d76e\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" />\n    <ellipse cx=\"99\" cy=\"66\" rx=\"12\" ry=\"9\" fill=\"#3a3550\" />\n    <path d=\"M92 66h-8M106 66h8\" stroke=\"#f5d76e\" stroke-width=\"1.4\" stroke-linecap=\"round\" opacity=\"0.75\" />\n  </g>\n  <g fill=\"#f5d76e\" opacity=\"0.9\">\n    <circle cx=\"40\" cy=\"34\" r=\"2\" />\n    <circle cx=\"50\" cy=\"24\" r=\"1.5\" />\n    <circle cx=\"30\" cy=\"22\" r=\"1.5\" />\n  </g>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -985,8 +985,8 @@
    },
    "sourcePath": "skills/cat-gomoku",
    "packFile": "packs/cat-gomoku@1.0.0.kcskill.json",
-   "packSha256": "ee4b5a5dfca90bd139f885d7d95b94cf1e1587a0013ee67356322aa541530867",
-   "packBytes": 55999,
+   "packSha256": "75f5dbc3f44b00c3debe0ff70bfb03eec6d7d8d86b81265af81fd3341fbe0786",
+   "packBytes": 56017,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96 96\" width=\"96\" height=\"96\" role=\"img\" aria-label=\"猫咪五子棋\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#f3e7d3\"/>\n      <stop offset=\"1\" stop-color=\"#d9b98a\"/>\n    </linearGradient>\n    <radialGradient id=\"black\" cx=\"0.34\" cy=\"0.3\" r=\"0.75\">\n      <stop offset=\"0\" stop-color=\"#5b524a\"/>\n      <stop offset=\"0.6\" stop-color=\"#241f1b\"/>\n      <stop offset=\"1\" stop-color=\"#0d0a09\"/>\n    </radialGradient>\n    <radialGradient id=\"white\" cx=\"0.34\" cy=\"0.3\" r=\"0.75\">\n      <stop offset=\"0\" stop-color=\"#ffffff\"/>\n      <stop offset=\"0.7\" stop-color=\"#f4ecdd\"/>\n      <stop offset=\"1\" stop-color=\"#dbccb4\"/>\n    </radialGradient>\n  </defs>\n\n  <rect x=\"0\" y=\"0\" width=\"96\" height=\"96\" rx=\"22\" fill=\"url(#bg)\"/>\n\n  <g stroke=\"#8a6a44\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.75\">\n    <line x1=\"14\" y1=\"30\" x2=\"82\" y2=\"30\"/>\n    <line x1=\"14\" y1=\"48\" x2=\"82\" y2=\"48\"/>\n    <line x1=\"14\" y1=\"66\" x2=\"82\" y2=\"66\"/>\n    <line x1=\"30\" y1=\"14\" x2=\"30\" y2=\"82\"/>\n    <line x1=\"48\" y1=\"14\" x2=\"48\" y2=\"82\"/>\n    <line x1=\"66\" y1=\"14\" x2=\"66\" y2=\"82\"/>\n  </g>\n\n  <circle cx=\"30\" cy=\"66\" r=\"9.2\" fill=\"url(#black)\"/>\n  <circle cx=\"39\" cy=\"57\" r=\"9.2\" fill=\"url(#white)\" stroke=\"#c9b797\" stroke-width=\"0.8\"/>\n  <circle cx=\"48\" cy=\"48\" r=\"9.2\" fill=\"url(#black)\"/>\n  <circle cx=\"57\" cy=\"39\" r=\"9.2\" fill=\"url(#white)\" stroke=\"#c9b797\" stroke-width=\"0.8\"/>\n  <circle cx=\"66\" cy=\"30\" r=\"9.2\" fill=\"url(#black)\"/>\n\n  <path d=\"M20 12 L27 20 L13 20 Z\" fill=\"#2a2622\" opacity=\"0.9\"/>\n  <path d=\"M76 12 L83 20 L69 20 Z\" fill=\"#2a2622\" opacity=\"0.9\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1049,8 +1049,8 @@
    },
    "sourcePath": "skills/cat-gym",
    "packFile": "packs/cat-gym@1.0.0.kcskill.json",
-   "packSha256": "5e3a543f3bf83761b8bccad95b11f8965cb8ab17dd26a0e547b1ad897633de9b",
-   "packBytes": 68908,
+   "packSha256": "27457a76536e748194e292737aa942560398ed6ce9ef4dd74d9d77ad1e19ab3f",
+   "packBytes": 68961,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" width=\"256\" height=\"256\" role=\"img\" aria-label=\"Cat Gym\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFF7EF\" />\n      <stop offset=\"1\" stop-color=\"#FFE3EA\" />\n    </linearGradient>\n    <linearGradient id=\"fur\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#4A3B36\" />\n      <stop offset=\"1\" stop-color=\"#2C2422\" />\n    </linearGradient>\n  </defs>\n  <rect x=\"6\" y=\"6\" width=\"244\" height=\"244\" rx=\"60\" fill=\"url(#bg)\" stroke=\"#FFC9D6\" stroke-width=\"4\" />\n  <circle cx=\"70\" cy=\"62\" r=\"16\" fill=\"#FFD8A8\" opacity=\"0.55\" />\n  <circle cx=\"190\" cy=\"60\" r=\"10\" fill=\"#BFE9DA\" opacity=\"0.7\" />\n\n  <path d=\"M78 96 L74 58 L108 78 Z\" fill=\"url(#fur)\" />\n  <path d=\"M178 96 L182 58 L148 78 Z\" fill=\"url(#fur)\" />\n  <path d=\"M84 88 L82 68 L100 79 Z\" fill=\"#FF9DB4\" />\n  <path d=\"M172 88 L174 68 L156 79 Z\" fill=\"#FF9DB4\" />\n\n  <ellipse cx=\"128\" cy=\"112\" rx=\"56\" ry=\"48\" fill=\"url(#fur)\" />\n  <ellipse cx=\"108\" cy=\"106\" rx=\"7\" ry=\"9\" fill=\"#FFF7EF\" />\n  <ellipse cx=\"148\" cy=\"106\" rx=\"7\" ry=\"9\" fill=\"#FFF7EF\" />\n  <circle cx=\"109\" cy=\"107\" r=\"3.4\" fill=\"#2C2422\" />\n  <circle cx=\"149\" cy=\"107\" r=\"3.4\" fill=\"#2C2422\" />\n  <path d=\"M124 124 q4 5 8 0\" stroke=\"#FF9DB4\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" />\n  <path d=\"M96 128 l-20 -4 M96 136 l-20 4 M160 128 l20 -4 M160 136 l20 4\" stroke=\"#FFF7EF\" stroke-width=\"3.4\" stroke-linecap=\"round\" opacity=\"0.85\" />\n\n  <g stroke=\"#7A6A62\" stroke-width=\"7\" stroke-linecap=\"round\">\n    <line x1=\"86\" y1=\"196\" x2=\"170\" y2=\"196\" />\n    <line x1=\"72\" y1=\"181\" x2=\"72\" y2=\"211\" />\n    <line x1=\"184\" y1=\"181\" x2=\"184\" y2=\"211\" />\n  </g>\n  <rect x=\"56\" y=\"174\" width=\"18\" height=\"44\" rx=\"8\" fill=\"#5B4B44\" />\n  <rect x=\"182\" y=\"174\" width=\"18\" height=\"44\" rx=\"8\" fill=\"#5B4B44\" />\n  <rect x=\"60\" y=\"178\" width=\"10\" height=\"14\" rx=\"5\" fill=\"#FF9DB4\" opacity=\"0.9\" />\n  <rect x=\"186\" y=\"178\" width=\"10\" height=\"14\" rx=\"5\" fill=\"#FF9DB4\" opacity=\"0.9\" />\n  <circle cx=\"196\" cy=\"92\" r=\"5\" fill=\"#9AD9C4\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1133,8 +1133,8 @@
    },
    "sourcePath": "skills/cat-memo",
    "packFile": "packs/cat-memo@1.0.0.kcskill.json",
-   "packSha256": "979fb972a652a8cec73f5da63e6c2a112f6db270db669566708b35cf9f5b3db0",
-   "packBytes": 67145,
+   "packSha256": "b6530957fead90b7fb6f882525213a64e174051fc6583320ef465a4602564e13",
+   "packBytes": 67188,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.5 4.6h13a1.4 1.4 0 0 1 1.4 1.4v12a1.4 1.4 0 0 1-1.4 1.4h-13A1.4 1.4 0 0 1 4.1 18V6a1.4 1.4 0 0 1 1.4-1.4z\" fill=\"rgba(120,160,240,0.16)\"/>\n  <path d=\"M8.6 4.6V3.2M15.4 4.6V3.2\"/>\n  <path d=\"M7.6 9.2l1.7 1.6 3.1-3.4\" stroke-width=\"2.1\"/>\n  <path d=\"M13.4 11.1h3.4M13.4 15.1h3.4M7.7 15.1h3.4\"/>\n  <path d=\"M8.4 18.4l1.2-1.5M15.6 18.4l-1.2-1.5\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1219,8 +1219,8 @@
    },
    "sourcePath": "skills/cat-profile-card",
    "packFile": "packs/cat-profile-card@1.1.0.kcskill.json",
-   "packSha256": "f021e50488c1d955efbee00afe793fb6b1e1e99939e85db592af56e914faf288",
-   "packBytes": 64614,
+   "packSha256": "a8473c79acc80de10a9102336667f271079862ee61561f73435a6bc73276726f",
+   "packBytes": 64643,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.4 5.4 6.1 2.6l2.7 1.5\" />\n  <path d=\"M17.6 5.4l.3-2.8-2.7 1.5\" />\n  <path d=\"M5 6.8h14v11.4a2.4 2.4 0 0 1-2.4 2.4H7.4A2.4 2.4 0 0 1 5 18.2V6.8z\" fill=\"rgba(245,184,108,0.16)\" />\n  <circle cx=\"9.3\" cy=\"11.3\" r=\"1\" fill=\"currentColor\" stroke=\"none\" />\n  <circle cx=\"14.7\" cy=\"11.3\" r=\"1\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M10.4 14.4c.5.5 1 .7 1.6.7s1.1-.2 1.6-.7\" stroke=\"rgba(224,104,138,0.95)\" />\n  <path d=\"M12 20.6l.9 1.8 1.6-.3.7 1.5\" stroke=\"rgba(122,94,168,0.95)\" />\n  <circle cx=\"14.2\" cy=\"22.1\" r=\"1.5\" stroke=\"rgba(122,94,168,0.95)\" stroke-width=\"1.5\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1278,8 +1278,8 @@
    },
    "sourcePath": "skills/cat-racing",
    "packFile": "packs/cat-racing@1.0.1.kcskill.json",
-   "packSha256": "7c7ffe5f94a35fbe6e044ebc0901e96228a180b5a6776f099b32a5fdb9d37bec",
-   "packBytes": 145221,
+   "packSha256": "dc05909a1aa102b22ec49a83a6897b2e15a101d0ade7f84395bf5c11c087632d",
+   "packBytes": 145311,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"#142950\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\">\n  <path fill=\"#51ceff\" stroke=\"none\" d=\"M16 2h32q14 0 14 14v32q0 14-14 14H16Q2 62 2 48V16Q2 2 16 2Z\"/>\n  <path fill=\"#ffa942\" d=\"M15 29 14 10q1-5 13 4h11q14-11 13-3l-1 15q10 16-17 17T15 29Z\"/>\n  <path fill=\"#fff4db\" stroke=\"none\" d=\"M18 29q7-7 14-4 8-4 17 4l-2 10H20Z\"/>\n  <path d=\"M22 26v2m20-2v2M30 29h4m-2 0v2M29 15l1 3m6-3-1 3\"/>\n  <path stroke-width=\"6\" d=\"M11 41v12m42-12v12\"/>\n  <path fill=\"#ff4845\" d=\"M10 45q3-11 22-11t22 11v7H10Z\"/>\n  <path fill=\"#fff7e5\" stroke=\"none\" d=\"M28 36h8l3 14H25Z\"/>\n  <path stroke-width=\"5\" stroke=\"#ffdf51\" d=\"M17 44h4m22 0h4\"/>\n  <path d=\"M11 53h42M4 32h5m46 0h5\"/>\n</svg>"
   },
   {
@@ -1331,8 +1331,8 @@
    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/cat-rock-paper-scissors",
    "packFile": "packs/cat-rock-paper-scissors@1.0.0.kcskill.json",
-   "packSha256": "84dcd886a317c3185ba6c6360ecb403245f2cbaa64a5a1beab27b2cf4cffbd32",
-   "packBytes": 16783,
+   "packSha256": "6edbc17c0594169185edbbcf7a6475aa9a9522979a383dfcfeff994633f4a3d0",
+   "packBytes": 16793,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\">\n  <rect x=\"1\" y=\"1\" width=\"22\" height=\"22\" rx=\"6\" fill=\"#e5dbff\" />\n  <path d=\"M5 11 5.7 5.4 9.1 8.4a12 12 0 0 1 5.8 0l3.4-3 0.7 5.6c1 4.3-2.1 6.7-7 6.7S4 15.3 5 11Z\" fill=\"#432a72\" />\n  <circle cx=\"9\" cy=\"12.1\" r=\"1\" fill=\"#fff8fd\" />\n  <circle cx=\"15\" cy=\"12.1\" r=\"1\" fill=\"#fff8fd\" />\n  <path d=\"m10.8 14.1 1.2.8 1.2-.8\" fill=\"none\" stroke=\"#f0bdf4\" stroke-linecap=\"round\" />\n  <path d=\"M8 20h8\" stroke=\"#7b55b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1391,8 +1391,8 @@
    },
    "sourcePath": "skills/cat-sticky-notes",
    "packFile": "packs/cat-sticky-notes@1.0.0.kcskill.json",
-   "packSha256": "60599a02b695092b66a7ce16b2f0f787f35eb9e411b924b9f40d3143bb0c0b35",
-   "packBytes": 43856,
+   "packSha256": "026a8e6be184d6a27ba6240519c356355c4bfac162ccd0083cfdbb225b5302d4",
+   "packBytes": 43906,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8 5.5L6 2.8L4.8 6.4\" />\n  <path d=\"M16 5.5L18 2.8L19.2 6.4\" />\n  <rect x=\"3\" y=\"5\" width=\"18\" height=\"16.5\" rx=\"3.2\" />\n  <path d=\"M14.8 5.2L21 11.4V18.2\" />\n  <circle cx=\"9.4\" cy=\"13.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\" />\n  <circle cx=\"14.6\" cy=\"13.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M10.6 16.4c.5.7 2.3.7 2.8 0\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1455,8 +1455,8 @@
    },
    "sourcePath": "skills/cat-tail-bartender",
    "packFile": "packs/cat-tail-bartender@1.0.0.kcskill.json",
-   "packSha256": "8da1b6326e43c07557e7671ae7cd2d384000b943c83ab60230e58d28d0bbd8ff",
-   "packBytes": 66971,
+   "packSha256": "7d6b47c98d5a4ad7651e1d1db78fa87044eada37e9fea157c916e6aefa223923",
+   "packBytes": 66989,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 8.4 L4.6 4.4 L8.2 7.6\" />\n  <path d=\"M19 8.4 L19.4 4.4 L15.8 7.6\" />\n  <path d=\"M4.6 8.4 L19.4 8.4\" />\n  <path d=\"M5 8.4 C5 12.6 8 15.4 12 15.4 C16 15.4 19 12.6 19 8.4\" />\n  <path d=\"M7 11.6 C8.4 12.8 9.6 13.6 12 13.6 C14.4 13.6 15.6 12.8 17 11.6\" fill=\"currentColor\" opacity=\"0.22\" stroke=\"none\" />\n  <circle cx=\"12\" cy=\"10.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M12 15.4 L12 19.4\" />\n  <path d=\"M8.6 20.4 L15.4 20.4\" />\n  <path d=\"M17.8 7.4 C20.8 5.4 21.6 9.2 20 10\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1540,8 +1540,8 @@
    },
    "sourcePath": "skills/cat-vitals",
    "packFile": "packs/cat-vitals@1.1.0.kcskill.json",
-   "packSha256": "1a0781944296109315f5e182d1c90c9e036ecfcc9c3879eeab64b732b9666fb7",
-   "packBytes": 46865,
+   "packSha256": "9af9a536b2ba2fc31c324237c4e534d8e601c5227d1c537d477e516d6e0c9007",
+   "packBytes": 46886,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\r\n  <path d=\"M6.5 5.2 6.2 2.4l2.6 1.5\" />\r\n  <path d=\"M17.5 5.2l.3-2.8-2.6 1.5\" />\r\n  <path d=\"M5 6.6h14v12.2a2.2 2.2 0 0 1-2.2 2.2H7.2A2.2 2.2 0 0 1 5 18.8V6.6z\" fill=\"rgba(245,184,108,0.14)\" />\r\n  <path d=\"M8.2 10.4h7.6\" stroke=\"rgba(224,104,138,0.95)\" />\r\n  <path d=\"M8.2 13.8h5.4\" stroke=\"rgba(90,168,220,0.95)\" />\r\n  <path d=\"M8.2 17.2h6.6\" stroke=\"rgba(74,169,138,0.95)\" />\r\n  <circle cx=\"16.2\" cy=\"13.8\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\" />\r\n  <circle cx=\"16.6\" cy=\"17.2\" r=\"0.9\" fill=\"currentColor\" stroke=\"none\" />\r\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1620,8 +1620,8 @@
    },
    "sourcePath": "skills/clock-out-ritual",
    "packFile": "packs/clock-out-ritual@1.0.0.kcskill.json",
-   "packSha256": "350d6b7f53855d1c4f77919d9a052648ad5172e283509363a8f5ea8da4216829",
-   "packBytes": 102942,
+   "packSha256": "adf7b738be5e31bc3447a3ad0e8c8466f241d52167b41b85bd8ec534a2399221",
+   "packBytes": 102976,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"赵财猫值班 clock-out ritual icon\">\n  <rect width=\"64\" height=\"64\" fill=\"#171128\" />\n  <rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" fill=\"#1e1836\" />\n  <rect x=\"4\" y=\"4\" width=\"56\" height=\"2\" fill=\"#3a2c5c\" />\n  <rect x=\"4\" y=\"58\" width=\"56\" height=\"2\" fill=\"#3a2c5c\" />\n  <rect x=\"4\" y=\"4\" width=\"2\" height=\"56\" fill=\"#3a2c5c\" />\n  <rect x=\"58\" y=\"4\" width=\"2\" height=\"56\" fill=\"#3a2c5c\" />\n  <rect x=\"18\" y=\"13\" width=\"6\" height=\"7\" fill=\"#0e0b18\" />\n  <rect x=\"40\" y=\"13\" width=\"6\" height=\"7\" fill=\"#0e0b18\" />\n  <rect x=\"18\" y=\"18\" width=\"28\" height=\"24\" fill=\"#0e0b18\" />\n  <rect x=\"24\" y=\"20\" width=\"4\" height=\"2\" fill=\"#2a2140\" />\n  <rect x=\"36\" y=\"20\" width=\"4\" height=\"2\" fill=\"#2a2140\" />\n  <rect x=\"22\" y=\"27\" width=\"6\" height=\"2\" fill=\"#7ee0c0\" />\n  <rect x=\"36\" y=\"27\" width=\"6\" height=\"2\" fill=\"#7ee0c0\" />\n  <rect x=\"28\" y=\"33\" width=\"8\" height=\"3\" fill=\"#3a2c5c\" />\n  <rect x=\"8\" y=\"40\" width=\"48\" height=\"14\" fill=\"#f2b544\" />\n  <rect x=\"8\" y=\"44\" width=\"48\" height=\"3\" fill=\"#c98c2a\" />\n  <rect x=\"8\" y=\"50\" width=\"48\" height=\"2\" fill=\"#ffd27a\" />\n  <rect x=\"8\" y=\"54\" width=\"48\" height=\"2\" fill=\"#8b5cf6\" />\n  <rect x=\"46\" y=\"8\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n  <rect x=\"51\" y=\"12\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n  <rect x=\"55\" y=\"16\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1675,8 +1675,8 @@
    },
    "sourcePath": "skills/cyber-wooden-fish",
    "packFile": "packs/cyber-wooden-fish@1.0.0.kcskill.json",
-   "packSha256": "a38cf6587bcfc540975de58f6dd72676b5b1b7d4bfe58f3c10249e1c0e7c562e",
-   "packBytes": 80207,
+   "packSha256": "926a8b874a40bc367c6c7862b09b106830b768738e118bcc1192fc0ddcd66027",
+   "packBytes": 80281,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"11.8\" cy=\"21.3\" rx=\"7.4\" ry=\"1.25\" fill=\"#d05a4b\" stroke=\"none\" opacity=\"0.9\"/>\n  <path d=\"M4 15.5c0-4 3.4-7 7.8-7 4.4 0 7.7 2.9 7.7 6.7 0 3.2-2.7 5.4-6.5 5.9-3.6.4-6.9-.8-9-2.7Z\" fill=\"#d78950\" stroke=\"none\"/>\n  <path d=\"M4 15.5c0-4 3.4-7 7.8-7 4.4 0 7.7 2.9 7.7 6.7 0 3.2-2.7 5.4-6.5 5.9-3.6.4-6.9-.8-9-2.7Z\"/>\n  <path d=\"M4.8 16.2c3.4 1.2 8.2 1.2 12.4 0-1.4 2-4.1 3-7.1 3-2.8 0-5.1-1-5.3-3Z\" fill=\"#2a120b\" stroke=\"none\"/>\n  <path d=\"M15.2 5.1 20.9 2.5\" stroke=\"#a96133\" stroke-width=\"1.8\"/>\n  <circle cx=\"21.4\" cy=\"2.2\" r=\"1.45\" fill=\"#f3ddc1\" stroke=\"#8d512b\" stroke-width=\"0.85\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1761,8 +1761,8 @@
    },
    "sourcePath": "skills/daily-typing-report",
    "packFile": "packs/daily-typing-report@1.0.6.kcskill.json",
-   "packSha256": "134dd84dcdbdaf202122f7264ae656e03c435c91c4cc0cc5e0dd0e9133f13cc8",
-   "packBytes": 110721,
+   "packSha256": "1dac2d1fff06e9d9bb69e19ff2b1005c7ef8bda5a92e464a23628696311ca50a",
+   "packBytes": 110810,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"4\" />\n  <path d=\"M7 15.5l3-3.5 2.8 2.2L17 9.5\" />\n  <circle cx=\"17\" cy=\"9.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\" />\n</svg>"
   },
   {
@@ -1844,8 +1844,8 @@
    },
    "sourcePath": "skills/duck-ask-catch",
    "packFile": "packs/duck-ask-catch@1.0.0.kcskill.json",
-   "packSha256": "2bc26ba40a12c53bb8303220ba30732a312930388833625949ca1cddf302d283",
-   "packBytes": 73069,
+   "packSha256": "46b92ce8c650d2cf3e009710fb61b38195875b522725b62ba1626e02f50b2f06",
+   "packBytes": 73140,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96 96\" width=\"96\" height=\"96\">\n  <defs>\n    <linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#dcf3ff\"/>\n      <stop offset=\"0.62\" stop-color=\"#fff4e2\"/>\n      <stop offset=\"1\" stop-color=\"#e8f7d8\"/>\n    </linearGradient>\n    <linearGradient id=\"grass\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#a8e08a\"/>\n      <stop offset=\"1\" stop-color=\"#6cc46a\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"96\" height=\"96\" rx=\"22\" fill=\"url(#sky)\"/>\n  <path d=\"M10 76a38 38 0 0 1 76 0z\" fill=\"url(#grass)\" opacity=\"0.9\"/>\n  <g fill=\"none\" stroke-linecap=\"round\" stroke-width=\"4\">\n    <path d=\"M18 52a30 30 0 0 1 60 0\" stroke=\"#ff9aa2\"/>\n    <path d=\"M23 52a25 25 0 0 1 50 0\" stroke=\"#ffcf8b\"/>\n    <path d=\"M28 52a20 20 0 0 1 40 0\" stroke=\"#a6e3a1\"/>\n    <path d=\"M33 52a15 15 0 0 1 30 0\" stroke=\"#8ecae6\"/>\n  </g>\n  <g transform=\"translate(34 44)\">\n    <ellipse cx=\"14\" cy=\"24\" rx=\"17\" ry=\"11\" fill=\"#ffd76e\"/>\n    <ellipse cx=\"26\" cy=\"20\" rx=\"8\" ry=\"7\" fill=\"#ffe39a\" opacity=\"0.85\"/>\n    <circle cx=\"6\" cy=\"12\" r=\"9.5\" fill=\"#ffe07a\"/>\n    <path d=\"M-3 12h-8l8 3.6z\" fill=\"#f6a04d\"/>\n    <circle cx=\"3\" cy=\"10\" r=\"1.5\" fill=\"#4a4436\"/>\n    <path d=\"M12 22c5-3 12-3 16 0\" stroke=\"#e8b64f\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/>\n  </g>\n  <g fill=\"#3d3a44\">\n    <circle cx=\"70\" cy=\"58\" r=\"12\"/>\n    <path d=\"M60 50l-2-8 8 4z\"/>\n    <path d=\"M80 50l2-8-8 4z\"/>\n  </g>\n  <g fill=\"#8ef0d6\">\n    <circle cx=\"66\" cy=\"57\" r=\"2.4\"/>\n    <circle cx=\"74\" cy=\"57\" r=\"2.4\"/>\n  </g>\n  <path d=\"M70 64c1.6 2 3.4 2 5 0\" stroke=\"#f2a9a0\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"/>\n</svg>"
   },
   {
@@ -1926,8 +1926,8 @@
    },
    "sourcePath": "skills/fidget-spinner",
    "packFile": "packs/fidget-spinner@1.0.0.kcskill.json",
-   "packSha256": "49ca88e8b4e4ce4830c7f8d488ba65b4f293e60684a5bf47ce1dd31064e3e34d",
-   "packBytes": 118674,
+   "packSha256": "9cc061929ebd75bea718213f03c0811180c2df57a73838bf6dbec917a05e88d5",
+   "packBytes": 118756,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"12\" r=\"2.6\" />\n  <path d=\"M12 3.2v3.1M12 17.7v3.1M4.4 7.6l2.7 1.6M16.9 14.8l2.7 1.6M4.4 16.4l2.7-1.6M16.9 9.2l2.7-1.6\" />\n  <circle cx=\"12\" cy=\"12\" r=\"9.2\" stroke-dasharray=\"3 5\" opacity=\"0.55\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1989,8 +1989,8 @@
    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/fish-pond",
    "packFile": "packs/fish-pond@1.0.0.kcskill.json",
-   "packSha256": "0a57cab1d03a20731176556baca435a125a13238fad501743a329202d6e51874",
-   "packBytes": 31875,
+   "packSha256": "d7709be60e3d1718a19d8979fd4ad56512fdfcfdbddd9c85551080ecaabf7104",
+   "packBytes": 31896,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M3.5 14.5c2.2 1.6 4.6 1.6 6.8 0 2.2-1.6 4.6-1.6 6.8 0 1.1.8 2.2 1.2 3.4 1.2\" fill=\"rgba(63,169,224,0.16)\"/>\n  <path d=\"M6.2 9.6c1.8-2.2 4.6-3.1 7.2-2.4 1.5.4 2.7 1.3 3.6 2.6l2.5-1.2-1.1 2.7 1.9 1.6-2.9.1c-1.6 1.5-3.7 2.2-5.9 1.8-2.6-.5-4.6-2.6-5.3-5.2z\"/>\n  <circle cx=\"10.4\" cy=\"9.6\" r=\"0.55\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M13.4 7.6c.7.5 1.2 1.1 1.6 1.9\"/>\n  <path d=\"M3.5 17.6c2.2 1.5 4.6 1.5 6.8 0 2.2-1.5 4.6-1.5 6.8 0 1.1.8 2.2 1.2 3.4 1.2\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2045,8 +2045,8 @@
    },
    "sourcePath": "skills/hydration-reminder",
    "packFile": "packs/hydration-reminder@1.1.0.kcskill.json",
-   "packSha256": "7ba17fdad12c1aaedbefad96fd5b067acbe9a679c9276540f15244ed982d75d0",
-   "packBytes": 93029,
+   "packSha256": "29a85758429aab1a4951f52a2a5960ae941da5a9705d0df50c55660c2b8f7296",
+   "packBytes": 93111,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#eaf5ff\"/>\n  <path d=\"M20 23h24l-3.2 27.5h-17.6L20 23z\" fill=\"#c7e8fb\"/>\n  <path d=\"M23 30.5l1.5 20h15l1.5-20z\" fill=\"#7fc4ef\"/>\n  <path d=\"M25.4 20.5h13.2l-1.6 2.5H27l-1.6-2.5z\" fill=\"#e4f4fd\"/>\n  <path d=\"M44 9.5a5.6 5.6 0 0 1-5.6 6.6 5.6 5.6 0 0 0 5.6 6.6\" fill=\"none\" stroke=\"#3f9fe0\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"30\" cy=\"36\" r=\"2\" fill=\"#ffffff\" opacity=\"0.95\"/>\n  <circle cx=\"35\" cy=\"42\" r=\"1.6\" fill=\"#ffffff\" opacity=\"0.9\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2129,8 +2129,8 @@
    },
    "sourcePath": "skills/idle-cat-quest",
    "packFile": "packs/idle-cat-quest@1.0.0.kcskill.json",
-   "packSha256": "c2bf9dd3b7d760ad4c1b0c444aa611090378f51367bffff05567872e9ee07b44",
-   "packBytes": 145872,
+   "packSha256": "294b44ebe3f1d2853e4bcf8b3949cc76e72305d919a05ee074df1cbcebd4fe1b",
+   "packBytes": 145915,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path fill-rule=\"evenodd\" d=\"M3h2v1h-1zM4h2v1h-1zM19h2v1h-1zM20h2v1h-1zM3h3v1h-1zM4h3v1h-1zM5h3v1h-1zM18h3v1h-1zM19h3v1h-1zM20h3v1h-1zM3h4v1h-1zM4h4v1h-1zM5h4v1h-1zM6h4v1h-1zM17h4v1h-1zM18h4v1h-1zM19h4v1h-1zM20h4v1h-1zM3h5v1h-1zM4h5v1h-1zM5h5v1h-1zM6h5v1h-1zM7h5v1h-1zM16h5v1h-1zM17h5v1h-1zM18h5v1h-1zM19h5v1h-1zM20h5v1h-1zM3h6v1h-1zM4h6v1h-1zM5h6v1h-1zM6h6v1h-1zM7h6v1h-1zM9h6v1h-1zM10h6v1h-1zM11h6v1h-1zM12h6v1h-1zM13h6v1h-1zM14h6v1h-1zM16h6v1h-1zM17h6v1h-1zM18h6v1h-1zM19h6v1h-1zM20h6v1h-1zM2h7v1h-1zM3h7v1h-1zM7h7v1h-1zM8h7v1h-1zM9h7v1h-1zM10h7v1h-1zM11h7v1h-1zM12h7v1h-1zM13h7v1h-1zM14h7v1h-1zM15h7v1h-1zM16h7v1h-1zM20h7v1h-1zM21h7v1h-1zM5h8v1h-1zM6h8v1h-1zM7h8v1h-1zM8h8v1h-1zM9h8v1h-1zM10h8v1h-1zM11h8v1h-1zM12h8v1h-1zM13h8v1h-1zM14h8v1h-1zM15h8v1h-1zM16h8v1h-1zM17h8v1h-1zM18h8v1h-1zM5h9v1h-1zM6h9v1h-1zM7h9v1h-1zM8h9v1h-1zM9h9v1h-1zM10h9v1h-1zM11h9v1h-1zM12h9v1h-1zM13h9v1h-1zM14h9v1h-1zM15h9v1h-1zM16h9v1h-1zM17h9v1h-1zM18h9v1h-1zM4h10v1h-1zM5h10v1h-1zM6h10v1h-1zM7h10v1h-1zM8h10v1h-1zM9h10v1h-1zM10h10v1h-1zM11h10v1h-1zM12h10v1h-1zM13h10v1h-1zM14h10v1h-1zM15h10v1h-1zM16h10v1h-1zM17h10v1h-1zM18h10v1h-1zM19h10v1h-1zM4h11v1h-1zM5h11v1h-1zM6h11v1h-1zM9h11v1h-1zM10h11v1h-1zM11h11v1h-1zM12h11v1h-1zM13h11v1h-1zM14h11v1h-1zM17h11v1h-1zM18h11v1h-1zM19h11v1h-1zM3h12v1h-1zM4h12v1h-1zM5h12v1h-1zM6h12v1h-1zM9h12v1h-1zM10h12v1h-1zM11h12v1h-1zM12h12v1h-1zM13h12v1h-1zM14h12v1h-1zM17h12v1h-1zM18h12v1h-1zM19h12v1h-1zM20h12v1h-1zM3h13v1h-1zM4h13v1h-1zM5h13v1h-1zM6h13v1h-1zM7h13v1h-1zM8h13v1h-1zM9h13v1h-1zM10h13v1h-1zM11h13v1h-1zM12h13v1h-1zM13h13v1h-1zM14h13v1h-1zM15h13v1h-1zM16h13v1h-1zM17h13v1h-1zM18h13v1h-1zM19h13v1h-1zM20h13v1h-1zM3h14v1h-1zM4h14v1h-1zM5h14v1h-1zM6h14v1h-1zM7h14v1h-1zM8h14v1h-1zM9h14v1h-1zM10h14v1h-1zM11h14v1h-1zM12h14v1h-1zM13h14v1h-1zM14h14v1h-1zM15h14v1h-1zM16h14v1h-1zM17h14v1h-1zM18h14v1h-1zM19h14v1h-1zM20h14v1h-1zM4h15v1h-1zM5h15v1h-1zM6h15v1h-1zM7h15v1h-1zM8h15v1h-1zM9h15v1h-1zM10h15v1h-1zM13h15v1h-1zM14h15v1h-1zM15h15v1h-1zM16h15v1h-1zM17h15v1h-1zM18h15v1h-1zM19h15v1h-1zM4h16v1h-1zM5h16v1h-1zM6h16v1h-1zM7h16v1h-1zM8h16v1h-1zM9h16v1h-1zM10h16v1h-1zM11h16v1h-1zM12h16v1h-1zM13h16v1h-1zM14h16v1h-1zM15h16v1h-1zM16h16v1h-1zM17h16v1h-1zM18h16v1h-1zM19h16v1h-1zM5h17v1h-1zM6h17v1h-1zM7h17v1h-1zM8h17v1h-1zM9h17v1h-1zM10h17v1h-1zM11h17v1h-1zM12h17v1h-1zM13h17v1h-1zM14h17v1h-1zM15h17v1h-1zM16h17v1h-1zM17h17v1h-1zM18h17v1h-1zM6h18v1h-1zM7h18v1h-1zM8h18v1h-1zM9h18v1h-1zM10h18v1h-1zM11h18v1h-1zM12h18v1h-1zM13h18v1h-1zM14h18v1h-1zM15h18v1h-1zM16h18v1h-1zM17h18v1h-1zM8h19v1h-1zM9h19v1h-1zM10h19v1h-1zM11h19v1h-1zM12h19v1h-1zM13h19v1h-1zM14h19v1h-1zM15h19v1h-1zM7h11v1h-1zM8h11v1h-1zM7h12v1h-1zM8h12v1h-1zM15h11v1h-1zM16h11v1h-1zM15h12v1h-1zM16h12v1h-1zM11h15v1h-1zM12h15v1h-1z\"/></svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2215,8 +2215,8 @@
    },
    "sourcePath": "skills/key-badges",
    "packFile": "packs/key-badges@2.2.0.kcskill.json",
-   "packSha256": "8040afba02de7f9b7b096630ce24c82c1ba694a6daf99f081ebd79dd6f29802c",
-   "packBytes": 90133,
+   "packSha256": "1ff7db2700fe05636bc85d9797976fe06e8e1c72404ec26a40b6bbfc25af33c8",
+   "packBytes": 90154,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" width=\"512\" height=\"512\" role=\"img\" aria-label=\"Typing badge wall\">\r\n  <defs>\r\n    <linearGradient id=\"metal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\r\n      <stop offset=\"0\" stop-color=\"#f7e3a8\"/>\r\n      <stop offset=\"0.28\" stop-color=\"#d8a53c\"/>\r\n      <stop offset=\"0.5\" stop-color=\"#8f5f1c\"/>\r\n      <stop offset=\"0.72\" stop-color=\"#e8bf5c\"/>\r\n      <stop offset=\"1\" stop-color=\"#b3801f\"/>\r\n    </linearGradient>\r\n    <linearGradient id=\"inner\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\r\n      <stop offset=\"0\" stop-color=\"#fffaf0\"/>\r\n      <stop offset=\"1\" stop-color=\"#f4e6c8\"/>\r\n    </linearGradient>\r\n    <linearGradient id=\"tier\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\r\n      <stop offset=\"0\" stop-color=\"#8f98a4\"/>\r\n      <stop offset=\"0.25\" stop-color=\"#c98b52\"/>\r\n      <stop offset=\"0.5\" stop-color=\"#e8eef5\"/>\r\n      <stop offset=\"0.75\" stop-color=\"#f2cc63\"/>\r\n      <stop offset=\"1\" stop-color=\"#c78bff\"/>\r\n    </linearGradient>\r\n  </defs>\r\n  <circle cx=\"256\" cy=\"256\" r=\"196\" fill=\"url(#metal)\"/>\r\n  <circle cx=\"256\" cy=\"256\" r=\"170\" fill=\"url(#inner)\"/>\r\n  <circle cx=\"256\" cy=\"256\" r=\"170\" fill=\"none\" stroke=\"#c8952f\" stroke-opacity=\"0.35\" stroke-width=\"2\"/>\r\n  <g fill=\"#8a6524\">\r\n    <circle cx=\"212\" cy=\"196\" r=\"21\"/>\r\n    <circle cx=\"256\" cy=\"182\" r=\"22\"/>\r\n    <circle cx=\"300\" cy=\"196\" r=\"21\"/>\r\n    <circle cx=\"188\" cy=\"228\" r=\"17\"/>\r\n    <circle cx=\"324\" cy=\"228\" r=\"17\"/>\r\n    <path d=\"M256 228c-46 0-84 34-84 78 0 30 24 50 52 50 16 0 24-8 32-8s16 8 32 8c28 0 52-20 52-50 0-44-38-78-84-78z\"/>\r\n  </g>\r\n  <rect x=\"128\" y=\"368\" width=\"256\" height=\"14\" rx=\"7\" fill=\"url(#tier)\"/>\r\n  <g fill=\"url(#metal)\">\r\n    <rect x=\"136\" y=\"392\" width=\"40\" height=\"10\" rx=\"5\"/>\r\n    <rect x=\"192\" y=\"392\" width=\"40\" height=\"10\" rx=\"5\"/>\r\n    <rect x=\"248\" y=\"392\" width=\"40\" height=\"10\" rx=\"5\"/>\r\n    <rect x=\"304\" y=\"392\" width=\"40\" height=\"10\" rx=\"5\"/>\r\n    <rect x=\"360\" y=\"392\" width=\"40\" height=\"10\" rx=\"5\"/>\r\n  </g>\r\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2273,8 +2273,8 @@
    },
    "sourcePath": "skills/kitty-memo",
    "packFile": "packs/kitty-memo@1.0.0.kcskill.json",
-   "packSha256": "d72a46b81a355b12739aae13bf779885605fc5973c0f7e438b78473c67314b2a",
-   "packBytes": 87343,
+   "packSha256": "ada89869ec275e1f6f27bb8a2f9628261bb4abe00fc84420ca176b77a1dec990",
+   "packBytes": 87361,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect x=\"3\" y=\"3\" width=\"58\" height=\"58\" rx=\"16\" fill=\"#FBF7F1\" stroke=\"#E4DACA\" stroke-width=\"2\"/>\n  <path d=\"M16 26 L20 12 L29 20 M48 26 L44 12 L35 20\" fill=\"#2C2A27\" stroke=\"#2C2A27\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <path d=\"M32 18 C21 18 15 25 15 33 C15 42 21 47 32 47 C43 47 49 42 49 33 C49 25 43 18 32 18 Z\" fill=\"#3A3733\"/>\n  <circle cx=\"24.5\" cy=\"32\" r=\"3.6\" fill=\"#F6E7C9\"/>\n  <circle cx=\"39.5\" cy=\"32\" r=\"3.6\" fill=\"#F6E7C9\"/>\n  <circle cx=\"24.8\" cy=\"32.4\" r=\"1.7\" fill=\"#2C2A27\"/>\n  <circle cx=\"39.2\" cy=\"32.4\" r=\"1.7\" fill=\"#2C2A27\"/>\n  <path d=\"M28.5 38.5 L32 40.6 L35.5 38.5\" fill=\"none\" stroke=\"#F6E7C9\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>\n  <rect x=\"14\" y=\"50\" width=\"36\" height=\"6\" rx=\"3\" fill=\"#EDE4D6\"/>\n  <rect x=\"14\" y=\"50\" width=\"21\" height=\"6\" rx=\"3\" fill=\"#C9873F\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2358,8 +2358,8 @@
    },
    "sourcePath": "skills/live-typing-speed",
    "packFile": "packs/live-typing-speed@1.0.0.kcskill.json",
-   "packSha256": "fb0597b74f1e154efce2d7f4c77bdddc58ecaa306983d6d23d6a129feba5d32e",
-   "packBytes": 56584,
+   "packSha256": "d6aaa2826de032986bcc0a9e455bf75d82c9cb552c6994d8cd78d24e6b6c88dc",
+   "packBytes": 56645,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <!-- 猫耳朵 -->\n  <path d=\"M13 24 L8 7 L24 15 Z\" fill=\"#3b3b46\"/>\n  <path d=\"M51 24 L56 7 L40 15 Z\" fill=\"#3b3b46\"/>\n  <path d=\"M13.5 21.5 L10.5 11 L20 16 Z\" fill=\"#f2a541\"/>\n  <path d=\"M50.5 21.5 L53.5 11 L44 16 Z\" fill=\"#f2a541\"/>\n  <!-- 表盘主体 -->\n  <circle cx=\"32\" cy=\"35\" r=\"24\" fill=\"#fff6e8\" stroke=\"#3b3b46\" stroke-width=\"3\"/>\n  <!-- 速度弧：慢速段 -->\n  <path d=\"M13.5 41 A19.5 19.5 0 0 1 20.5 22.5\" fill=\"none\" stroke=\"#4aa3df\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <!-- 速度弧：中速段 -->\n  <path d=\"M22.5 20.8 A19.5 19.5 0 0 1 41.5 20.8\" fill=\"none\" stroke=\"#58b368\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <!-- 速度弧：高速段 -->\n  <path d=\"M43.5 22.5 A19.5 19.5 0 0 1 50.5 41\" fill=\"none\" stroke=\"#ef476f\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <!-- 指针 -->\n  <line x1=\"32\" y1=\"43\" x2=\"44\" y2=\"27\" stroke=\"#3b3b46\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"32\" cy=\"43\" r=\"4\" fill=\"#f2a541\" stroke=\"#3b3b46\" stroke-width=\"2\"/>\n  <!-- 胡须 -->\n  <line x1=\"3\" y1=\"33\" x2=\"11\" y2=\"35\" stroke=\"#3b3b46\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <line x1=\"3\" y1=\"40\" x2=\"11\" y2=\"40\" stroke=\"#3b3b46\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <line x1=\"61\" y1=\"33\" x2=\"53\" y2=\"35\" stroke=\"#3b3b46\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <line x1=\"61\" y1=\"40\" x2=\"53\" y2=\"40\" stroke=\"#3b3b46\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2415,8 +2415,8 @@
    },
    "sourcePath": "skills/luck-draw-poetry",
    "packFile": "packs/luck-draw-poetry@1.0.0.kcskill.json",
-   "packSha256": "90bb83d6f150bb4c2395747e6f20e953e1f6e5628ac562adda12b6ad797280e2",
-   "packBytes": 6321,
+   "packSha256": "4ba991e822d40dbed3b680b81c026c2ba36ef86f6c63a5e4f2410ed4660b2a72",
+   "packBytes": 6331,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"128\" height=\"128\" viewBox=\"0 0 128 128\">\n  <circle cx=\"64\" cy=\"64\" r=\"56\" fill=\"#946b3c\"/>\n  <text x=\"64\" y=\"76\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"48\">签</text>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2499,8 +2499,8 @@
    },
    "sourcePath": "skills/lucky-paw",
    "packFile": "packs/lucky-paw@1.1.0.kcskill.json",
-   "packSha256": "f5bf2408335ef9f02e5af4da10a49e431a26ea7203a092f92c4894f7e89be386",
-   "packBytes": 46184,
+   "packSha256": "dddb2471e20bed8aaf755b5036767799dbc1c9f62e29c07281d3b36f473f600e",
+   "packBytes": 46205,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Lucky Paw\">\n  <rect x=\"14\" y=\"24\" width=\"36\" height=\"30\" rx=\"10\" fill=\"#fff8ea\" stroke=\"#e2c789\" stroke-width=\"2.4\"/>\n  <rect x=\"22\" y=\"10\" width=\"6\" height=\"20\" rx=\"3\" fill=\"#f2d79b\" stroke=\"#d9b56b\" stroke-width=\"1.6\"/>\n  <rect x=\"29\" y=\"6\" width=\"6\" height=\"24\" rx=\"3\" fill=\"#f7e6b8\" stroke=\"#d9b56b\" stroke-width=\"1.6\"/>\n  <rect x=\"36\" y=\"12\" width=\"6\" height=\"18\" rx=\"3\" fill=\"#f2d79b\" stroke=\"#d9b56b\" stroke-width=\"1.6\"/>\n  <circle cx=\"32\" cy=\"41\" r=\"4.2\" fill=\"#e7a87e\"/>\n  <circle cx=\"25\" cy=\"37.6\" r=\"2.7\" fill=\"#e7a87e\"/>\n  <circle cx=\"32\" cy=\"35\" r=\"2.7\" fill=\"#e7a87e\"/>\n  <circle cx=\"39\" cy=\"37.6\" r=\"2.7\" fill=\"#e7a87e\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2583,8 +2583,8 @@
    },
    "sourcePath": "skills/mimi-garden",
    "packFile": "packs/mimi-garden@1.0.0.kcskill.json",
-   "packSha256": "db5ee7a06a6b11951d5f12a070480c530b2a55b3228d49792167294e053c13cf",
-   "packBytes": 94472,
+   "packSha256": "3a62d52d451c90b5fd5a69bf4d0deb07b6123bae15d983d9c6c9b15e88e9affa",
+   "packBytes": 94530,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"咪咪菜园\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#fdf6ec\"/>\n      <stop offset=\"1\" stop-color=\"#e6f6e9\"/>\n    </linearGradient>\n    <linearGradient id=\"pot\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\n      <stop offset=\"0\" stop-color=\"#e8a97e\"/>\n      <stop offset=\"1\" stop-color=\"#cf7f52\"/>\n    </linearGradient>\n    <linearGradient id=\"leaf\" x1=\"0\" y1=\"1\" x2=\"0\" y2=\"0\">\n      <stop offset=\"0\" stop-color=\"#4fae62\"/>\n      <stop offset=\"1\" stop-color=\"#8ed67a\"/>\n    </linearGradient>\n  </defs>\n\n  <rect x=\"1\" y=\"1\" width=\"62\" height=\"62\" rx=\"16\" fill=\"url(#bg)\"/>\n  <rect x=\"1\" y=\"1\" width=\"62\" height=\"62\" rx=\"16\" fill=\"none\" stroke=\"#e2ded3\" stroke-width=\"1.4\"/>\n\n  <g fill=\"#3a3a44\">\n    <path d=\"M12 17.5 L15.6 12.4 L19 17.2 Z\"/>\n    <path d=\"M45 17.2 L48.4 12.4 L52 17.5 Z\"/>\n  </g>\n\n  <path d=\"M22 34 h20 l-2.6 15.4 a3 3 0 0 1 -2.97 2.5 h-9.86 a3 3 0 0 1 -2.97 -2.5 Z\" fill=\"url(#pot)\"/>\n  <rect x=\"19.6\" y=\"29.6\" width=\"24.8\" height=\"5.6\" rx=\"2.2\" fill=\"#f0b98f\"/>\n  <path d=\"M22.4 33.2 h19.2 l-0.5 3.2 h-18.2 Z\" fill=\"#8b5a3c\" opacity=\"0.85\"/>\n\n  <path d=\"M32 30 C32 25.4 32 22 32 19.4\" stroke=\"#4fae62\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path d=\"M32 24.4 C27.4 24.4 24.2 21.6 23.6 17.4 C28.4 17.2 31.4 20 32 24.4 Z\" fill=\"url(#leaf)\"/>\n  <path d=\"M32 21.6 C32.6 17.6 35.4 14.8 40 14.4 C40.6 18.8 37.6 21.4 32 21.6 Z\" fill=\"url(#leaf)\"/>\n\n  <circle cx=\"48.5\" cy=\"42\" r=\"2.1\" fill=\"#ffd76e\"/>\n  <circle cx=\"15.5\" cy=\"45\" r=\"1.5\" fill=\"#ffd76e\" opacity=\"0.75\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2664,8 +2664,8 @@
    },
    "sourcePath": "skills/pay-ticker",
    "packFile": "packs/pay-ticker@1.0.0.kcskill.json",
-   "packSha256": "5f93ec539da60e74386ef257607774532290cd42059f7a480fa21e4e56adf8a3",
-   "packBytes": 101133,
+   "packSha256": "7a2ae1a77c723ccef23a54fb5825ddfab6564e8fb0f0686f162a2772b901d812",
+   "packBytes": 101151,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"64\" height=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Cat Pay Slip\">\n  <path d=\"M6 4.2 L12 12.2 L18 4.2\"/>\n  <path d=\"M12 12.2 V20.5\"/>\n  <path d=\"M7 13.6 H17\"/>\n  <path d=\"M7 17.2 H17\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2729,8 +2729,8 @@
    },
    "sourcePath": "skills/pixel-ball-breaker",
    "packFile": "packs/pixel-ball-breaker@1.4.0.kcskill.json",
-   "packSha256": "7be9bc320b8101f75a03978742b46cde61a65e67102d6736586e1709d720c1e2",
-   "packBytes": 114800,
+   "packSha256": "96fde4fc1406b79c0753f2ad3cdd881e28e21b789f6ce6a8bf2b9539ed76400b",
+   "packBytes": 114842,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\">\n  <rect x=\"2\" y=\"2\" width=\"6\" height=\"6\" fill=\"#a68cff\" stroke=\"#e3dbff\" stroke-width=\"1\" />\n  <rect x=\"9\" y=\"2\" width=\"6\" height=\"6\" fill=\"#37d6e0\" stroke=\"#d4faff\" stroke-width=\"1\" />\n  <rect x=\"16\" y=\"2\" width=\"6\" height=\"6\" fill=\"#ffcc4d\" stroke=\"#fff3c4\" stroke-width=\"1\" />\n  <rect x=\"2\" y=\"9\" width=\"6\" height=\"6\" fill=\"#57e389\" stroke=\"#e0ffec\" stroke-width=\"1\" />\n  <rect x=\"16\" y=\"9\" width=\"6\" height=\"6\" fill=\"#ff7a7a\" stroke=\"#ffdada\" stroke-width=\"1\" />\n  <rect x=\"9\" y=\"9\" width=\"6\" height=\"6\" fill=\"#f2568f\" stroke=\"#ffd6e6\" stroke-width=\"1\" />\n  <rect x=\"12\" y=\"15\" width=\"3\" height=\"3\" fill=\"#ffffff\" />\n  <rect x=\"15\" y=\"18\" width=\"3\" height=\"3\" fill=\"#ffffff\" />\n  <rect x=\"7\" y=\"19\" width=\"10\" height=\"3\" fill=\"#6f7dff\" />\n  <rect x=\"10\" y=\"16\" width=\"4\" height=\"3\" fill=\"#a6b0ff\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -2815,8 +2815,8 @@
    },
    "sourcePath": "skills/potty-buddy",
    "packFile": "packs/potty-buddy@1.1.0.kcskill.json",
-   "packSha256": "a9204df7b91cff5b0e9345b0747ac19bfba0d7836124d0a53063fe1c905ae72f",
-   "packBytes": 273323,
+   "packSha256": "f018a83f47776f9317f0bd08640f60cce8195ebb7e4a41d8264d15025e2d5350",
+   "packBytes": 273415,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.6 3.8h10.8v13.4l-1.8 1.3-1.8-1.3-1.8 1.3-1.8-1.3-1.8 1.3-1.8-1.3z\" fill=\"rgba(194,80,60,0.14)\"/>\n  <path d=\"M9.4 8.5 8.6 6.2l2.4.9M14.6 8.5l.8-2.3-2.4.9\"/>\n  <path d=\"M9.4 12.4h5.2M9.4 15.2h3.2\"/>\n</svg>"
   },
   {
@@ -2877,8 +2877,8 @@
    },
    "sourcePath": "skills/salary-report",
    "packFile": "packs/salary-report@2.6.0.kcskill.json",
-   "packSha256": "961e26592a9ce2f6f4b1b6f95e13df901bbd7a2c58f473c374827f7f0c0bc777",
-   "packBytes": 72001,
+   "packSha256": "430968f5cd63653340183b3f777952387598fede4828ef61eca6b090e1fe484e",
+   "packBytes": 72028,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Salary\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#d9ff5e\"/>\n      <stop offset=\"100%\" stop-color=\"#7ce38b\"/>\n    </linearGradient>\n  </defs>\n  <circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"url(#g)\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"23\" fill=\"#16181f\"/>\n  <path d=\"M20 20 L32 34 L44 20\" fill=\"none\" stroke=\"#c8f538\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M32 34 L32 48\" stroke=\"#c8f538\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n  <path d=\"M23 37 L41 37\" stroke=\"#c8f538\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <path d=\"M23 43 L41 43\" stroke=\"#c8f538\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n</svg>"
   },
   {
@@ -2944,8 +2944,8 @@
    },
    "sourcePath": "skills/salary-ticker",
    "packFile": "packs/salary-ticker@1.0.0.kcskill.json",
-   "packSha256": "d8778e37039fc96af50647dd44bee98ef4e63ba5bf500182fa1f55de402d1a6a",
-   "packBytes": 30080,
+   "packSha256": "e8389a274fe1e5bb6e5cb63b9640dc5a966a3ba29d95c7667f32dd68b4f1263c",
+   "packBytes": 30127,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Salary Ticker\">\r\n  <defs>\r\n    <linearGradient id=\"st-bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\r\n      <stop offset=\"0\" stop-color=\"#182238\"/>\r\n      <stop offset=\"1\" stop-color=\"#0a0f1c\"/>\r\n    </linearGradient>\r\n    <linearGradient id=\"st-gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\r\n      <stop offset=\"0\" stop-color=\"#ffe08a\"/>\r\n      <stop offset=\"1\" stop-color=\"#f5a623\"/>\r\n    </linearGradient>\r\n  </defs>\r\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"16\" fill=\"url(#st-bg)\" stroke=\"#33415f\" stroke-width=\"2\"/>\r\n  <circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"#263253\" stroke-width=\"4\"/>\r\n  <path d=\"M32 12a20 20 0 0 1 17.3 10\" fill=\"none\" stroke=\"url(#st-gold)\" stroke-width=\"4\" stroke-linecap=\"round\"/>\r\n  <path d=\"M32 20v13l9 5\" fill=\"none\" stroke=\"url(#st-gold)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\r\n  <circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#ffe08a\"/>\r\n  <path d=\"M44 46l5-5 5 5-5 5z\" fill=\"#f5a623\" opacity=\"0.9\"/>\r\n</svg>"
   },
   {
@@ -3032,8 +3032,8 @@
    },
    "sourcePath": "skills/skyweave-isles",
    "packFile": "packs/skyweave-isles@1.0.0.kcskill.json",
-   "packSha256": "bc882e9538e96ccf8d3810845e26fe4caa275ea2f440e77f285b91f167484962",
-   "packBytes": 231610,
+   "packSha256": "811b20b0bb6bb2225d49f7c11ec41ed01b58d786a2c8c6d05a77a37e4eaa2182",
+   "packBytes": 231708,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\">\n  <defs>\n    <linearGradient id=\"skyBg\" x1=\"8\" y1=\"4\" x2=\"56\" y2=\"60\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0%\" stop-color=\"#1e293b\"/>\n      <stop offset=\"55%\" stop-color=\"#0f172a\"/>\n      <stop offset=\"100%\" stop-color=\"#1e1b4b\"/>\n    </linearGradient>\n    <linearGradient id=\"rockGrad\" x1=\"16\" y1=\"32\" x2=\"48\" y2=\"54\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0%\" stop-color=\"#475569\"/>\n      <stop offset=\"100%\" stop-color=\"#1e293b\"/>\n    </linearGradient>\n    <linearGradient id=\"turfGrad\" x1=\"12\" y1=\"22\" x2=\"52\" y2=\"38\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0%\" stop-color=\"#34d399\"/>\n      <stop offset=\"55%\" stop-color=\"#22d3ee\"/>\n      <stop offset=\"100%\" stop-color=\"#818cf8\"/>\n    </linearGradient>\n    <linearGradient id=\"spireGrad\" x1=\"30\" y1=\"10\" x2=\"42\" y2=\"30\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0%\" stop-color=\"#e0f2fe\"/>\n      <stop offset=\"50%\" stop-color=\"#7dd3fc\"/>\n      <stop offset=\"100%\" stop-color=\"#a78bfa\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"16\" fill=\"url(#skyBg)\" stroke=\"#38bdf8\" stroke-opacity=\"0.35\" stroke-width=\"1.5\"/>\n  <circle cx=\"15\" cy=\"14\" r=\"1.4\" fill=\"#fde047\"/>\n  <circle cx=\"49\" cy=\"13\" r=\"1.1\" fill=\"#7dd3fc\"/>\n  <circle cx=\"51\" cy=\"24\" r=\"0.9\" fill=\"#c4b5fd\"/>\n  <ellipse cx=\"32\" cy=\"49\" rx=\"18\" ry=\"4.5\" fill=\"#7dd3fc\" fill-opacity=\"0.18\"/>\n  <path d=\"M14 33 L32 41 L50 33 L42 47 L32 53 L22 47 Z\" fill=\"url(#rockGrad)\" stroke=\"#94a3b8\" stroke-opacity=\"0.35\" stroke-width=\"1.2\"/>\n  <path d=\"M12 31 L32 22 L52 31 L32 40 Z\" fill=\"url(#turfGrad)\" stroke=\"#ecfeff\" stroke-opacity=\"0.5\" stroke-width=\"1.2\"/>\n  <path d=\"M40 34.5 L45 32.2 L45 45 C45 47.5 41 49.5 40 46.5 Z\" fill=\"#38bdf8\" fill-opacity=\"0.72\"/>\n  <path d=\"M35 12 L41 25 L35 28 L29 25 Z\" fill=\"url(#spireGrad)\"/>\n  <path d=\"M19 26 L26 22.5 L31 26.5 L31 33 L24 35.5 L19 32 Z\" fill=\"#f59e0b\"/>\n  <path d=\"M18 26.5 L25 20.5 L32 25.5\" stroke=\"#fef3c7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <rect x=\"24\" y=\"28\" width=\"3.5\" height=\"4\" rx=\"0.8\" fill=\"#fef08a\"/>\n  <circle cx=\"43\" cy=\"24\" r=\"4.5\" fill=\"#f472b6\" fill-opacity=\"0.88\"/>\n  <circle cx=\"46\" cy=\"26.5\" r=\"3.5\" fill=\"#34d399\" fill-opacity=\"0.9\"/>\n</svg>"
   },
   {
@@ -3116,8 +3116,8 @@
    },
    "sourcePath": "skills/slack-countdown",
    "packFile": "packs/slack-countdown@1.2.0.kcskill.json",
-   "packSha256": "672a39475305f7a50820e0da3237b4e747e21049cd0061ab5b3d579d8a01106c",
-   "packBytes": 56957,
+   "packSha256": "90463f67fd76c849057bcd74fc8a67811a1fb2fcef02d0963e7cdb11188bcc0c",
+   "packBytes": 57002,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\r\n  <circle cx=\"12\" cy=\"11\" r=\"6.4\" fill=\"rgba(120,150,220,0.2)\" />\r\n  <path d=\"M12 6.6v4.6l3 1.8\" />\r\n  <path d=\"M8.4 3.6c-1.2-.8-1.5-2-1.4-2.8.9.1 2.1.6 2.9 1.5\" />\r\n  <path d=\"M15.6 3.6c1.2-.8 1.5-2 1.4-2.8-.9.1-2.1.6-2.9 1.5\" />\r\n  <path d=\"M4.6 20.4c1.6.9 3.5.9 5.1 0\" />\r\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3198,8 +3198,8 @@
    },
    "sourcePath": "skills/smoke-log",
    "packFile": "packs/smoke-log@1.0.0.kcskill.json",
-   "packSha256": "7eefca27dfc04c203b929670391092c440c28023784cea175580cf4f32e63dde",
-   "packBytes": 92835,
+   "packSha256": "057ae5895e7394fd91427d0a8a05d00ca58413e02cd68a654ed60680bb71b7d7",
+   "packBytes": 92909,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M2.5 16.2h12.2v3.3H2.5z\" />\n  <path d=\"M14.7 16.2h2.9v3.3h-2.9z\" />\n  <path d=\"M17.6 16.2h2.6\" />\n  <path d=\"M21.1 16.2h.4\" />\n  <path d=\"M6.6 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M10.4 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M14.2 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M18 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M3.4 20.9h17.2\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3283,8 +3283,8 @@
    },
    "sourcePath": "skills/starlight-pinball",
    "packFile": "packs/starlight-pinball@1.1.0.kcskill.json",
-   "packSha256": "c0148371794560a87aa2be5c98e13b4a66861497bf449125465934b5cbc598ce",
-   "packBytes": 199230,
+   "packSha256": "068daa6e59a1be4bcd7b77df51adbb844208b933e8802594240d8c9923f1383c",
+   "packBytes": 199408,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"12.5\" rx=\"9.2\" ry=\"4.1\" transform=\"rotate(-22 12 12.5)\" stroke-opacity=\"0.88\" />\n  <circle cx=\"12\" cy=\"12.5\" r=\"4.6\" fill=\"rgba(125,211,252,0.24)\" />\n  <path d=\"M12 9.4l.85 1.85 2 .28-1.45 1.38.35 2-1.75-.96-1.75.96.35-2-1.45-1.38 2-.28z\" fill=\"rgba(253,224,71,0.55)\" stroke-width=\"1.35\" />\n  <circle cx=\"19.1\" cy=\"8.1\" r=\"1.65\" fill=\"rgba(253,224,71,0.9)\" stroke-width=\"1.3\" />\n  <circle cx=\"5.2\" cy=\"16.4\" r=\"1.15\" fill=\"rgba(196,181,253,0.85)\" stroke-width=\"1.2\" />\n  <circle cx=\"17.8\" cy=\"18.2\" r=\"1.05\" fill=\"rgba(125,211,252,0.85)\" stroke-width=\"1.2\" />\n</svg>"
   },
   {
@@ -3366,8 +3366,8 @@
    },
    "sourcePath": "skills/toilet-slack-bot",
    "packFile": "packs/toilet-slack-bot@1.0.0.kcskill.json",
-   "packSha256": "e8f84fbbb651dfb337218a31da812ff93dcea9c5453179529289c43d61eaf3a0",
-   "packBytes": 60009,
+   "packSha256": "7f05f20374fb26857cd77deeed66cd4fed3894ea38db19db49291257f4a0c987",
+   "packBytes": 60038,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"6.2\" y=\"2.8\" width=\"11.6\" height=\"4.6\" rx=\"1.5\" fill=\"rgba(120,150,220,0.2)\" />\n  <circle cx=\"14.6\" cy=\"5.1\" r=\"1\" fill=\"currentColor\" stroke=\"none\" />\n  <ellipse cx=\"12\" cy=\"9.1\" rx=\"6.4\" ry=\"1.7\" fill=\"rgba(120,150,220,0.2)\" />\n  <path d=\"M5.6 9.2c0 4.1 2.3 7.6 6.4 7.6s6.4-3.5 6.4-7.6\" />\n  <path d=\"M8.6 10.6c1.1.9 2.2 1.3 3.4 1.3s2.3-.4 3.4-1.3\" />\n  <path d=\"M9.7 16.8v2.1M14.3 16.8v2.1\" />\n  <path d=\"M8.6 19.9h6.8\" />\n  <path d=\"M9.2 7.9V5.6\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3451,8 +3451,8 @@
    },
    "sourcePath": "skills/tomato-clock",
    "packFile": "packs/tomato-clock@1.2.0.kcskill.json",
-   "packSha256": "7b06e70032e9bcf6205d9dfd82aedab13167ed68c9f89aea4e6e1409bc23707f",
-   "packBytes": 57259,
+   "packSha256": "024f659b05d93caa949da6c4e000970f5c82af22b984a6fe8d1d999f30ba83ed",
+   "packBytes": 57360,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"14\" rx=\"7.2\" ry=\"6.4\" fill=\"rgba(235,112,124,0.22)\" />\n  <path d=\"M8.6 7.4c-1.7-1.1-2.4-3-2.3-4.1 1.2.1 2.9.9 3.9 2.1\" />\n  <path d=\"M15.4 7.4c1.7-1.1 2.4-3 2.3-4.1-1.2.1-2.9.9-3.9 2.1\" />\n  <path d=\"M12 4.6c1.5 0 2.7.9 3.4 2.2\" />\n  <circle cx=\"9.4\" cy=\"13.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\" />\n  <circle cx=\"14.6\" cy=\"13.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M10.6 16.2c.7.9 2.1.9 2.8 0\" />\n  <path d=\"M5 19.4h14\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3537,8 +3537,8 @@
    },
    "sourcePath": "skills/travel-cat",
    "packFile": "packs/travel-cat@1.5.0.kcskill.json",
-   "packSha256": "45f299e118f4b9457cdd84cfbf80501fda8273cdad1fbe3c058bed6d5b566f3c",
-   "packBytes": 176093,
+   "packSha256": "75b239dccb2a13317895bd5ae930daf0c8a0a7d43dd150f17ded4aacebd04a3d",
+   "packBytes": 176106,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\r\n  <rect x=\"3.2\" y=\"6.4\" width=\"17.6\" height=\"12.4\" rx=\"2.4\" fill=\"rgba(45,74,99,0.1)\" />\r\n  <path d=\"M3.2 10.2h17.6\" />\r\n  <path d=\"M9.6 6.4V4.6c0-.7.6-1.3 1.3-1.3h2.2c.7 0 1.3.6 1.3 1.3v1.8\" />\r\n  <circle cx=\"9\" cy=\"14.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\" />\r\n  <circle cx=\"15\" cy=\"14.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\" />\r\n  <path d=\"M10.8 17.2c.7.7 1.7.7 2.4 0\" />\r\n  <path d=\"M15.4 20.4l2.6 2.2-2.6 2.2\" opacity=\"0\" />\r\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3621,8 +3621,8 @@
    },
    "sourcePath": "skills/typing-mouse-hunt",
    "packFile": "packs/typing-mouse-hunt@1.0.0.kcskill.json",
-   "packSha256": "f074fbba287a86873d5cf30498ec15d40873649a9b9055afdd9e45fa2e491650",
-   "packBytes": 75607,
+   "packSha256": "652ed0455e3aba97c6d949bcc9df10ca8b17fd5fce0a656580a34c554f71d78c",
+   "packBytes": 75649,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.2 10.4 5.6 4.6l4 3.1a8.2 8.2 0 0 1 4.8 0l4-3.1 1.4 5.8a7.1 7.1 0 1 1-15.6 0Z\" />\n  <circle cx=\"9.3\" cy=\"11\" r=\"1\" fill=\"currentColor\" stroke=\"none\" />\n  <circle cx=\"14.7\" cy=\"11\" r=\"1\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M12 13.2v1.1M10.7 15.1c.8.6 1.8.6 2.6 0\" />\n  <path d=\"M18.6 18.7c1.9 0 2.6 1 2.6 2.1\" />\n  <circle cx=\"17.2\" cy=\"20.6\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3705,8 +3705,8 @@
    },
    "sourcePath": "skills/water-reminder",
    "packFile": "packs/water-reminder@1.2.0.kcskill.json",
-   "packSha256": "8dd33422a544be3fd95856dc3310bf0fea3906626402b8e427412cf61add8c15",
-   "packBytes": 161867,
+   "packSha256": "f0c063bd1f262eff457b22d638eaa281ef9f1032a264778388edf42f478296e2",
+   "packBytes": 161949,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M12 3.2c2.9 3.4 5.6 6.4 5.6 9.7A5.6 5.6 0 0 1 12 18.5a5.6 5.6 0 0 1-5.6-5.6C6.4 9.6 9.1 6.6 12 3.2z\" fill=\"rgba(63,169,224,0.18)\"/>\n  <path d=\"M8.6 7.1 7.4 4.6l3 1.1M15.4 7.1l1.2-2.5-3 1.1\"/>\n  <path d=\"M9.7 19.4h4.6a1.9 1.9 0 0 0 1.9-1.9v-2.1H7.8v2.1a1.9 1.9 0 0 0 1.9 1.9z\"/>\n  <path d=\"M7.8 16.6h8.4\"/>\n</svg>"
   },
   {
@@ -3772,8 +3772,8 @@
    },
    "sourcePath": "skills/wooden-fish",
    "packFile": "packs/wooden-fish@1.0.0.kcskill.json",
-   "packSha256": "b64055507f9729935e82f606b060263057957e465a1cb98eb293da6d20e377b5",
-   "packBytes": 39608,
+   "packSha256": "d46f6b7cb9d259fceb11595260e16ba6d41b7f04d83d1b96647afabe8e9cc6df",
+   "packBytes": 39754,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#f6efe2\"/>\n  <path d=\"M14 35c0-8 8.1-14 18-14s18 6 18 14v6c0 3-2.7 5-6 5H20c-3.3 0-6-2-6-5v-6z\" fill=\"#b57f4a\"/>\n  <path d=\"M15 35c0-7 7.6-12.5 17-12.5S49 28 49 35c0 2-1 3.5-3 3.5H18c-2 0-3-1.5-3-3.5z\" fill=\"#c99560\"/>\n  <path d=\"M22 30c3-2.5 7-3.6 10-3.6s7 1.1 10 3.6\" fill=\"none\" stroke=\"#8e5f34\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\n  <circle cx=\"25\" cy=\"38\" r=\"2.4\" fill=\"#7d5230\"/>\n  <circle cx=\"39\" cy=\"38\" r=\"2.4\" fill=\"#7d5230\"/>\n  <path d=\"M30 42c1.3 1.2 2.7 1.2 4 0\" fill=\"none\" stroke=\"#7d5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>\n  <path d=\"M46 18l9-9\" stroke=\"#8e5f34\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"47.5\" cy=\"16.5\" r=\"4\" fill=\"#d9a76b\" stroke=\"#8e5f34\" stroke-width=\"1.6\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3854,8 +3854,8 @@
    },
    "sourcePath": "skills/word-tower",
    "packFile": "packs/word-tower@1.0.0.kcskill.json",
-   "packSha256": "af303c73a19e31c6027c7331fc1e206140a2d713eb752cd341ac4cd808ba98b5",
-   "packBytes": 146432,
+   "packSha256": "f10508a1f5425664a90e2ae5f5baad6985a877fd1f7580cc566cc68f25594ab1",
+   "packBytes": 146442,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#FBF7F1\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"24\" fill=\"#FDF0E1\" stroke=\"#EADCC6\" stroke-width=\"1\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"15\" fill=\"none\" stroke=\"#EFE4D2\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n  <circle cx=\"32\" cy=\"11\" r=\"2\" fill=\"#C8C0B4\"/>\n  <circle cx=\"52\" cy=\"26\" r=\"2.4\" fill=\"#B4A894\"/>\n  <circle cx=\"47\" cy=\"47\" r=\"2\" fill=\"#E17B6A\"/>\n  <circle cx=\"18\" cy=\"47\" r=\"2\" fill=\"#C8C0B4\"/>\n  <circle cx=\"12\" cy=\"26\" r=\"2\" fill=\"#B4A894\"/>\n  <path d=\"M26.5 28 L24.5 21 L30.5 24.5 Z\" fill=\"#F2A65A\"/>\n  <path d=\"M37.5 28 L39.5 21 L33.5 24.5 Z\" fill=\"#F2A65A\"/>\n  <circle cx=\"32\" cy=\"32.5\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#F2A65A\" stroke-width=\"1.8\"/>\n  <circle cx=\"28.8\" cy=\"31\" r=\"1.3\" fill=\"#3B3532\"/>\n  <circle cx=\"35.2\" cy=\"31\" r=\"1.3\" fill=\"#3B3532\"/>\n  <path d=\"M30.3 35.2 Q32 36.8 33.7 35.2\" stroke=\"#3B3532\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3918,8 +3918,8 @@
    },
    "sourcePath": "skills/work-countdown",
    "packFile": "packs/work-countdown@1.1.0.kcskill.json",
-   "packSha256": "e0c807fc96e85417723de49faa2c24f6a42d2e2474afbfda7e0d2d4ef3d786ef",
-   "packBytes": 35971,
+   "packSha256": "b91b727f8636a1662ae2651672db780659638cb5bf3bf08d405086b820983315",
+   "packBytes": 36029,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"16\" fill=\"#12160f\"/>\n  <circle cx=\"32\" cy=\"30\" r=\"17\" fill=\"none\" stroke=\"#2c3527\" stroke-width=\"4\"/>\n  <path d=\"M32 13a17 17 0 0 1 14.7 8.5\" fill=\"none\" stroke=\"#c7f24a\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path d=\"M32 21v10l7 4\" fill=\"none\" stroke=\"#f7f4ed\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <rect x=\"16\" y=\"51\" width=\"32\" height=\"6\" rx=\"3\" fill=\"#2c3527\"/>\n  <rect x=\"16\" y=\"51\" width=\"22\" height=\"6\" rx=\"3\" fill=\"#c7f24a\"/>\n</svg>"
   }
  ]

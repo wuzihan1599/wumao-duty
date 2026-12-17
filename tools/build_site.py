@@ -8,6 +8,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import debrand  # noqa: E402  站点去第三方化（文案/链接/署名统一成赵财猫值班）
+import debrand_packs  # noqa: E402  技能包内容去第三方化 + 包哈希刷新
 
 # JS 语法自检要用 node：本机 sandbox 里那份优先，没有就靠 PATH
 _NODE_CANDIDATES = (
@@ -393,6 +394,10 @@ with open(os.path.join(ASSETS, "site.css"), "w", encoding="utf-8", newline="\n")
 
 # ---------- 站点去第三方化：文案、链接、署名全部改成自己的 ----------
 report += debrand.run(SITE)
+
+# ---------- 技能包内容去第三方化（改完重算包哈希回写 registry） ----------
+_report_packs = debrand_packs.run(SITE)
+report += _report_packs
 
 # 首屏「registry.json · N 个技能」里的 N 按实际条数回填（上游写的 54 是含隐藏条目的）
 _idx = os.path.join(SITE, "index.html")

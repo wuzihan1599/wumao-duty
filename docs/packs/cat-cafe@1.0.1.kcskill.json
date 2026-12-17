@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "cat-cafe",
+  "code": "KCS-CAT-CAFE",
+  "version": "1.0.1",
+  "apiVersion": 1,
+  "minClientVersion": "5.2.3",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "cat-cafe",
+    "code": "KCS-CAT-CAFE",
+    "version": "1.0.1",
+    "apiVersion": 1,
+    "minClientVersion": "5.2.3",
+    "author": "赵财猫值班",
+    "authorUrl": "https://github.com/wuzihan1599/wumao-duty",
+    "license": "MIT",
+    "official": true,
+    "featured": true,
+    "category": "companion",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "offlineOnly": true,
+    "permissions": [
+      "pet.meta",
+      "pet.snapshot",
+      "storage.local"
+    ],
+    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty/wumao-duty/tree/main/skills/cat-cafe",
+    "window": {
+      "width": 460,
+      "height": 640,
+      "resizable": true,
+      "minWidth": 380,
+      "minHeight": 520
+    },
+    "name": {
+      "zh-CN": "猫猫咖啡厅",
+      "zh-TW": "貓貓咖啡廳",
+      "en-US": "Cat Café Barista",
+      "ja-JP": "ねこカフェバリスタ",
+      "ko-KR": "고양이 카페 바리스타",
+      "es-ES": "Cafetería de Gatos",
+      "pt-BR": "Cafeteria do Gato",
+      "ru-RU": "Котокафе Бариста",
+      "de-DE": "Katzen-Café Barista"
+    },
+    "tagline": {
+      "zh-CN": "无缝切入 3D 透明木质吧台挂机手冲，5 款招牌拉花可放大亲手画，右侧 3 杯点哪杯喝哪杯",
+      "zh-TW": "無縫切入 3D 透明木質吧台掛機手沖，5 款招牌拉花可放大親手畫，右側 3 杯點哪杯喝哪杯",
+      "en-US": "Seamless 3D desktop café counter: idle pour-over, 5 interactive zoomed latte arts & 3 clickable cups to sip",
+      "ja-JP": "3D透過カウンターで自動ハンドドリップ＆拡大ラテアート体験、右トレイの3杯をクリックで試飲",
+      "ko-KR": "3D 투명 바 테이블 자동 핸드드립 · 5종 확대 라떼아트 · 오른쪽 3잔 클릭 시음",
+      "es-ES": "Barra 3D transparente en tu escritorio: café automático, 5 artes latte interactivos y 3 tazas para beber",
+      "pt-BR": "Balcão 3D transparente no desktop: preparo automático, 5 latte arts interativas e 3 xícaras clicáveis",
+      "ru-RU": "Прозрачная 3D-кофейня на рабочем столе: автоприготовление, 5 латте-артов и 3 чашки для дегустации",
+      "de-DE": "Transparente 3D-Desktop-Kaffeebar: entspanntes Aufbrühen, 5 interaktive Latte-Arts & 3 klickbare Tassen"
+    },
+    "description": {
+      "zh-CN": "点击即可收起桌面键盘，让你当前正在养的 3D 猫咪戴上贝雷帽与猫爪围裙，站在透明木质吧台后自动慢享磨豆、手冲与拉花（打字轻度加速，不打字也能安心挂机）。包含 12 款特调与 5 款高辨识度招牌拉花（肉垫猫爪、小黑猫、双层甜心、金桂郁金香、星月猫咪），拉花期间点击可放大杯面亲手倒奶泡/雕花并直接印到 3D 杯子上；做好的咖啡自动摆到右侧木托盘（最多 3 杯），点哪一杯小猫就双爪端起来喝哪一杯，喝完继续做！内置纯离线细雨/呼噜/壁炉白噪音。",
+      "zh-TW": "點擊即可收起桌面鍵盤，讓你目前正在養的 3D 貓咪戴上貝雷帽與貓爪圍裙，站在透明木質吧台後自動慢享磨豆、手沖與拉花。內含 12 款特調與 5 款招牌拉花，拉花期間可放大親手畫並直接印在 3D 杯子上；做好的咖啡擺到右側木托盤（最多 3 杯），點哪杯就端起來喝哪杯。",
+      "en-US": "Replaces your desktop keyboard with a transparent 3D wooden café counter where your active cat wears a plush beret & paw apron to autonomously grind, pour, and create latte art. Features 12 specialty drinks, 5 vivid signature latte arts with an optional zoomed-in interactive pouring studio whose artwork bakes straight onto the 3D mug, a right-side 3-cup serving tray (click any cup to watch your cat sip it!), and pure offline rain/purr/fire ambience.",
+      "ja-JP": "キーボードを隠して3D木製カウンターを展開。愛猫がベレー帽とエプロン姿で自動的に豆挽き・ハンドドリップ・ラテアートを行います。12種のドリンクと5種の特製ラテアート（拡大手描き対応）、右トレイ最大3杯のクリック試飲、オフライン環境音付き。",
+      "ko-KR": "데스크톱 키보드를 숨기고 3D 원목 바 테이블을 펼쳐 내 고양이가 베레모와 앞치마를 쓰고 12종 특제 음료를 자동 추출합니다. 5종 시그니처 라떼아트 확대 손그림과 오른쪽 3잔 클릭 시음, 오프라인 백색소음을 지원합니다.",
+      "es-ES": "Oculta el teclado y despliega una barra 3D transparente donde tu gato prepara 12 bebidas especiales, 5 diseños de arte latte con estudio interactivo ampliado, bandeja de 3 tazas clicables para que beba y sonido ambiente sin conexión.",
+      "pt-BR": "Esconde o teclado e abre um balcão 3D transparente onde seu gato prepara 12 bebidas especiais, 5 latte arts com estúdio ampliado interativo, bandeja direita com 3 xícaras clicáveis e ruído branco offline.",
+      "ru-RU": "Скрывает клавиатуру и открывает прозрачную 3D-кофейню: ваш кот сам готовит 12 напитков, 5 видов латте-арта с увеличенным интерактивным холстом, ставит до 3 чашек справа (нажмите на любую — кот выпьет её) и включает офлайн-амбиент.",
+      "de-DE": "Blendet die Tastatur aus und öffnet eine transparente 3D-Holztheke: Deine Katze brüht 12 Spezialitäten, erstellt 5 Latte-Arts mit vergrößertem Zeichenstudio, stellt bis zu 3 Tassen rechts bereit (anklicken zum Trinken) und bietet Offline-Ambience."
+    },
+    "privacyNote": {
+      "zh-CN": "100% 纯本地离线运行：零网络请求，所有饮品图鉴与托盘进度仅保存在本地，输密码时自动隐藏保护隐私，绝不记录任何按键内容。",
+      "zh-TW": "100% 純本地離線運行：零網路請求，所有飲品圖鑑與托盤進度僅保存在本地，輸密碼時自動隱藏保護隱私，絕不記錄任何按鍵內容。",
+      "en-US": "100% local & offline: zero network requests, all drink counts & tray slots stay locally on your device, auto-pauses in password fields, and never logs key contents.",
+      "ja-JP": "完全ローカル・オフライン動作：通信ゼロ、記録はすべてローカル保存、パスワード入力時は自動一時停止しキー内容は一切記録しません。",
+      "ko-KR": "100% 로컬 오프라인 실행: 네트워크 통신 없음, 모든 기록은 로컬에만 저장되며 비밀번호 입력 시 자동 일시정지됩니다.",
+      "es-ES": "100% local y sin conexión: cero solicitudes de red, todos los datos se guardan localmente y se pausa en campos de contraseña.",
+      "pt-BR": "100% local e offline: zero requisições de rede, dados salvos apenas localmente e pausa automática em campos de senha.",
+      "ru-RU": "100% локально и офлайн: никаких сетевых запросов, данные хранятся локально, автопауза при вводе паролей.",
+      "de-DE": "100% lokal & offline: keine Netzwerkverbindungen, alle Daten bleiben lokal und pausieren automatisch in Passwortfeldern."
+    },
+    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 10h11v5.5a4.5 4.5 0 0 1-4.5 4.5h-2A4.5 4.5 0 0 1 5 15.5V10z\" fill=\"rgba(245,184,108,0.22)\"/>\n  <path d=\"M16 11.5h2a2.5 2.5 0 0 1 0 5h-2\"/>\n  <path d=\"M4 21h14\"/>\n  <path d=\"M8.2 7c0-1.1.9-1.5.9-2.6\"/>\n  <path d=\"M12.2 7c0-1.1.9-1.5.9-2.6\"/>\n</svg>"
+  },
+  "bundleHtml": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>赵财猫值班猫咖 · 咖啡单与拉花图鉴</title>\n    <style>\n:root {\n  color-scheme: dark;\n  --bg: #17110d;\n  --card: #221811;\n  --border: rgba(242, 198, 125, 0.28);\n  --ink: #fff6e8;\n  --muted: #cbb499;\n  --accent: #f59e0b;\n}\n\n* {\n  box-sizing: border-box;\n  margin: 0;\n  padding: 0;\n}\n\nbody {\n  font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", sans-serif;\n  background: radial-gradient(circle at top, #2a1d14 0%, var(--bg) 72%);\n  color: var(--ink);\n  min-height: 100vh;\n  padding: 14px;\n}\n\n.cafe-card {\n  max-width: 440px;\n  margin: 0 auto;\n  display: flex;\n  flex-direction: column;\n  gap: 12px;\n}\n\n.cafe-head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  padding: 12px 14px;\n  border-radius: 16px;\n  background: var(--card);\n  border: 1px solid var(--border);\n}\n\n.cafe-pill {\n  display: inline-block;\n  font-size: 10px;\n  font-weight: 800;\n  letter-spacing: 0.04em;\n  color: #fde68a;\n  background: rgba(245, 158, 11, 0.16);\n  border: 1px solid rgba(245, 158, 11, 0.42);\n  border-radius: 999px;\n  padding: 2px 8px;\n  margin-bottom: 6px;\n}\n\nh1 {\n  font-size: 17px;\n  font-weight: 800;\n  margin-bottom: 4px;\n}\n\n.cafe-sub {\n  font-size: 11.5px;\n  line-height: 1.45;\n  color: var(--muted);\n}\n\n.cat-avatar-box {\n  width: 68px;\n  height: 68px;\n  flex-shrink: 0;\n  border-radius: 14px;\n  background: rgba(255, 245, 230, 0.06);\n  border: 1px solid var(--border);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  overflow: hidden;\n}\n\n.cat-avatar-box img {\n  width: 100%;\n  height: 100%;\n  object-fit: contain;\n}\n\n.cat-fallback {\n  font-size: 28px;\n}\n\n.guide-box {\n  padding: 11px 13px;\n  border-radius: 14px;\n  background: rgba(255, 244, 228, 0.04);\n  border: 1px solid rgba(242, 198, 125, 0.18);\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n  font-size: 11.5px;\n  line-height: 1.48;\n  color: #eedcc4;\n}\n\n.guide-row b {\n  color: #fde68a;\n}\n\n.menu-section {\n  padding: 12px;\n  border-radius: 16px;\n  background: var(--card);\n  border: 1px solid var(--border);\n}\n\n.menu-head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  font-size: 12px;\n  font-weight: 800;\n  color: #fde6be;\n  margin-bottom: 10px;\n}\n\n.menu-tag {\n  font-size: 10px;\n  font-weight: 700;\n  color: #c6f432;\n  background: rgba(198, 244, 50, 0.12);\n  border: 1px solid rgba(198, 244, 50, 0.35);\n  border-radius: 999px;\n  padding: 2px 8px;\n}\n\n.drink-grid {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 7px;\n}\n\n.drink-item {\n  display: flex;\n  flex-direction: column;\n  gap: 3px;\n  padding: 8px 9px;\n  border-radius: 11px;\n  background: rgba(255, 244, 230, 0.05);\n  border: 1px solid rgba(255, 236, 208, 0.1);\n}\n\n.drink-item.has-art {\n  border-color: rgba(245, 184, 108, 0.38);\n  background: rgba(245, 158, 11, 0.08);\n}\n\n.drink-top {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 4px;\n  font-size: 12px;\n  font-weight: 700;\n}\n\n.drink-art-badge {\n  font-size: 10px;\n  font-weight: 700;\n  color: #fbbf24;\n  white-space: nowrap;\n}\n\n.drink-note {\n  font-size: 10.5px;\n  color: var(--muted);\n  line-height: 1.35;\n}\n</style>\n  </head>\n  <body>\n    <main class=\"cafe-card\">\n      <header class=\"cafe-head\">\n        <div>\n          <span class=\"cafe-pill\">KCS-CAT-CAFE · 3D 透明吧台</span>\n          <h1 id=\"cafe-title\">猫猫咖啡厅配方图鉴</h1>\n          <p id=\"cafe-sub\" class=\"cafe-sub\">在右键「互动」→「✨ 互动技能」里直接点「猫猫咖啡厅」即可进入 3D 桌面吧台</p>\n        </div>\n        <div class=\"cat-avatar-box\">\n          <img id=\"cat-snap\" alt=\"Active 赵财猫值班\" hidden />\n          <span id=\"cat-fallback\" class=\"cat-fallback\">☕</span>\n        </div>\n      </header>\n\n      <section class=\"guide-box\">\n        <div class=\"guide-row\"><b>🪑 挂机手冲：</b>进入 3D 吧台后小猫自动慢享磨豆 → 手冲 → 拉花 → 出杯，打字轻度加速。</div>\n        <div class=\"guide-row\"><b>🎨 介入拉花：</b>带 🎨 的 5 款饮品拉花时点杯子或「🎨 拉花」按钮，放大亲手画并印到 3D 杯面。</div>\n        <div class=\"guide-row\"><b>😋 点杯品尝：</b>做好的咖啡自动摆到右侧木托盘（最多 3 杯），点哪杯小猫就端起喝哪杯，喝完继续做。</div>\n      </section>\n\n      <section class=\"menu-section\">\n        <div class=\"menu-head\">\n          <span id=\"menu-heading\">12 款特调饮品（含 5 款招牌拉花）</span>\n          <span class=\"menu-tag\">100% 离线</span>\n        </div>\n        <div id=\"drink-grid\" class=\"drink-grid\"></div>\n      </section>\n    </main>\n    <script>\n(function () {\n  const DRINKS = [\n    { emoji: '🐾', zh: '猫爪厚乳拿铁', en: 'Cat-Paw Latte', artZh: '🎨 肉垫猫爪', artEn: '🎨 Paw Art', noteZh: '绵密厚乳配小肉垫拉花', noteEn: 'Velvety milk with paw art' },\n    { emoji: '🍵', zh: '小黑猫抹茶', en: '赵财猫值班 Matcha', artZh: '🎨 小黑猫', artEn: '🎨 赵财猫值班', noteZh: '宇治微苦抹茶配荧光眼小黑猫', noteEn: 'Uji matcha with 赵财猫值班 face' },\n    { emoji: '🍓', zh: '草莓云朵奶盖', en: 'Strawberry Cloud', artZh: '🎨 双层甜心', artEn: '🎨 Sweet Heart', noteZh: '酸甜鲜草莓配双层奶泡爱心', noteEn: 'Berry foam layered heart' },\n    { emoji: '🌼', zh: '桂花燕麦拿铁', en: 'Osmanthus Oat', artZh: '🎨 金桂郁金香', artEn: '🎨 Tulip Art', noteZh: '三层咖啡郁金香撒金色桂花', noteEn: '3-tier tulip & osmanthus' },\n    { emoji: '🌙', zh: '星夜限定猫猫特调', en: 'Midnight Special', artZh: '🎨 星月猫咪', artEn: '🎨 Star Moon', noteZh: '隐藏限定弯月星光小猫拉花', noteEn: 'Secret star & crescent cat' },\n    { emoji: '🧊', zh: '早八冰美式', en: '8AM Iced Americano', artZh: '', artEn: '', noteZh: '一口清醒，灵魂瞬间开机', noteEn: 'Crisp wake-up espresso' },\n    { emoji: '🍫', zh: '焦糖布丁热可可', en: 'Caramel Hot Cocoa', artZh: '', artEn: '', noteZh: '冬夜窝沙发必备的暖甜', noteEn: 'Rich cozy winter cocoa' },\n    { emoji: '🌊', zh: '海盐芝士冷萃', en: 'Sea-Salt Cold Brew', artZh: '', artEn: '', noteZh: '微咸芝士奶盖碰撞冷萃香', noteEn: 'Savory cheese foam & brew' },\n    { emoji: '🍑', zh: '蜜桃乌龙气泡', en: 'Peach Oolong Fizz', artZh: '', artEn: '', noteZh: '咕嘟冒泡的清爽水蜜桃', noteEn: 'Sparkling white peach tea' },\n    { emoji: '🥥', zh: '生椰冰拿铁', en: 'Coconut Iced Latte', artZh: '', artEn: '', noteZh: '清甜厚椰乳，永远的神', noteEn: 'Sweet creamy coconut latte' },\n    { emoji: '🍰', zh: '提拉米苏摩卡', en: 'Tiramisu Mocha', artZh: '', artEn: '', noteZh: '可可粉撒满马斯卡彭奶霜', noteEn: 'Cocoa-dusted mascarpone' },\n    { emoji: '🧋', zh: '黑糖珍珠鲜奶', en: 'Brown Sugar Boba', artZh: '', artEn: '', noteZh: '软糯波霸配温热鲜奶', noteEn: 'Warm caramelized boba milk' },\n  ];\n\n  function renderDrinks(isEn) {\n    const grid = document.getElementById('drink-grid');\n    if (!grid) return;\n    grid.innerHTML = '';\n    for (const d of DRINKS) {\n      const card = document.createElement('div');\n      card.className = 'drink-item' + (d.artZh ? ' has-art' : '');\n      const top = document.createElement('div');\n      top.className = 'drink-top';\n      const name = document.createElement('span');\n      name.textContent = d.emoji + ' ' + (isEn ? d.en : d.zh);\n      top.appendChild(name);\n      const artLabel = isEn ? d.artEn : d.artZh;\n      if (artLabel) {\n        const badge = document.createElement('span');\n        badge.className = 'drink-art-badge';\n        badge.textContent = artLabel;\n        top.appendChild(badge);\n      }\n      const note = document.createElement('div');\n      note.className = 'drink-note';\n      note.textContent = isEn ? d.noteEn : d.noteZh;\n      card.append(top, note);\n      grid.appendChild(card);\n    }\n  }\n\n  async function init() {\n    let isEn = false;\n    const api = window.KuroSkill;\n    try {\n      if (api && api.pet && typeof api.pet.getMeta === 'function') {\n        const meta = await api.pet.getMeta();\n        if (meta && typeof meta.locale === 'string' && !meta.locale.toLowerCase().startsWith('zh')) {\n          isEn = true;\n        }\n        const titleEl = document.getElementById('cafe-title');\n        if (titleEl && meta && meta.catName) {\n          titleEl.textContent = isEn\n            ? meta.catName + \"'s Cat Café Menu\"\n            : meta.catName + ' 的猫猫咖啡单';\n        }\n      }\n    } catch {\n      // fallback default locale\n    }\n\n    if (isEn) {\n      const subEl = document.getElementById('cafe-sub');\n      const headEl = document.getElementById('menu-heading');\n      if (subEl) {\n        subEl.textContent = 'Click Cat Café inside Interact → Skills to launch the seamless 3D desktop counter.';\n      }\n      if (headEl) {\n        headEl.textContent = '12 Specialty Drinks (5 Signature Latte Arts)';\n      }\n    }\n\n    renderDrinks(isEn);\n\n    try {\n      if (api && api.pet && typeof api.pet.captureSnapshot === 'function') {\n        const snap = await api.pet.captureSnapshot();\n        const img = document.getElementById('cat-snap');\n        const fb = document.getElementById('cat-fallback');\n        if (snap && snap.dataUrl && img) {\n          img.src = snap.dataUrl;\n          img.hidden = false;\n          if (fb) fb.hidden = true;\n        }\n      }\n    } catch {\n      // ignore snapshot fallback\n    }\n  }\n\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', init);\n  } else {\n    void init();\n  }\n})();\n</script>\n  </body>\n</html>\n"
+}
