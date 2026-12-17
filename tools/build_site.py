@@ -362,6 +362,16 @@ if os.path.exists(_rb_path):
             if _s.get("author") != _rb_brand:
                 _s["author"] = _rb_brand
                 _rb_changed += 1
+        # 作者主页链接：上游/CNB 的一律换成本站仓库；白名单内的也统一成仓库
+        _au = _s.get("authorUrl") or ""
+        if _s.get("id") in _rb_ids or any(d in _au for d in ("qianyiai", "cnb.cool", "kurocat.org")):
+            _s["authorUrl"] = "https://github.com/wuzihan1599/wumao-duty"
+        _su = _s.get("sourceUrl")
+        if _su is not None and _su != "https://github.com/wuzihan1599/wumao-duty":
+            _s["sourceUrl"] = "https://github.com/wuzihan1599/wumao-duty"
+    # 注册表顶层的仓库/镜像字段
+    _rb_doc["repoUrl"] = "https://github.com/wuzihan1599/wumao-duty"
+    _rb_doc["cnbMirrorUrl"] = "https://wuzihan1599.github.io/wumao-duty"
     with open(_reg_path, "w", encoding="utf-8") as f:
         json.dump(_rb_doc, f, ensure_ascii=False, indent=1)
     report.append(("author rebrand", _rb_changed, _rb_hit, "OK"))
