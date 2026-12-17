@@ -21,9 +21,20 @@ for _n in _NODE_CANDIDATES:
 
 BASE = r"D:\五猫技能广场"
 # 三个路径都可用环境变量覆盖，供 sync_upstream.py 做「上游更新 → 立即重建」用
-SRC_HTML = os.environ.get("KC_SRC_HTML") or os.path.join(BASE, "kurocat_skills_原始.html")
-SRC_ASSETS = os.environ.get("KC_SRC_ASSETS") or os.path.join(BASE, "assets")
-SRC_REGISTRY = os.environ.get("KC_SRC_REGISTRY") or os.path.join(BASE, "registry_org.json")
+def _first(*paths):
+    for _p in paths:
+        if os.path.exists(_p):
+            return _p
+    return paths[-1]
+
+
+# 默认一律指向 upstream 快照；旧路径只在快照缺失时兜底（防止不带 KC_* 直接跑时用错旧文件）
+SRC_HTML = os.environ.get("KC_SRC_HTML") or _first(
+    os.path.join(BASE, "upstream", "index.html"), os.path.join(BASE, "kurocat_skills_原始.html"))
+SRC_ASSETS = os.environ.get("KC_SRC_ASSETS") or _first(
+    os.path.join(BASE, "upstream", "assets"), os.path.join(BASE, "assets"))
+SRC_REGISTRY = os.environ.get("KC_SRC_REGISTRY") or _first(
+    os.path.join(BASE, "upstream", "registry_org.json"), os.path.join(BASE, "registry_org.json"))
 SITE = os.environ.get("KC_OUT") or os.path.join(BASE, "site")
 ASSETS = os.path.join(SITE, "assets")
 os.makedirs(ASSETS, exist_ok=True)
@@ -286,8 +297,14 @@ html = html.replace('src="/assets/', 'src="assets/').replace('href="/assets/', '
 
 # ---------- 弱网兜底：4 秒掐断卡住的请求，让 registry 快速换到备用源 ----------
 FETCH_SHIM = (
-    '<script>/* zhaocaimao fetch timeout: 弱网 15s 掐断，registry 自动换备用源 */'
-    '(function(){var f=window.fetch;if(!f)return;window.fetch=function(u,o){'
+    '<script>/* zhaocaimao fetch shim: 弱网 15s 掐断 + Pages 上把 /api/* 打成空桩（避 404/405 报错） */'
+    '(function(){var f=window.fetch;if(!f)return;'
+    'var stub=function(){return Promise.resolve(new Response('
+    'JSON.stringify({ok:true,downloads:{},likes:{},liked:[],counts:{skin:{},accessory:{},skill:{}},pendingTotal:0}),'
+    '{status:200,headers:{"Content-Type":"application/json"}}))};'
+    'window.fetch=function(u,o){'
+    'var s=typeof u==="string"?u:(u&&u.url)||"";'
+    'if(/^\\/api\\//.test(s)&&/\\.github\\.io$/.test(location.hostname))return stub();'
     'o=o||{};if(!o.signal){try{var c=new AbortController();'
     'setTimeout(function(){c.abort()},15000);o.signal=c.signal}catch(e){}}'
     'return f.call(this,u,o)}})();</script>\n'
@@ -341,6 +358,14 @@ if os.path.exists(_rb_path):
     with open(_reg_path, "w", encoding="utf-8") as f:
         json.dump(_rb_doc, f, ensure_ascii=False, indent=1)
     report.append(("author rebrand", _rb_changed, _rb_hit, "OK"))
+
+    # 把上游的 unlisted（隐藏测试条目）直接剔除，让「registry.json · N 个技能」和广场实际数量一致
+    _before = len(_rb_doc.get("skills") or [])
+    _rb_doc["skills"] = [s for s in (_rb_doc.get("skills") or []) if not s.get("unlisted")]
+    _dropped = _before - len(_rb_doc["skills"])
+    with open(_reg_path, "w", encoding="utf-8") as f:
+        json.dump(_rb_doc, f, ensure_ascii=False, indent=1)
+    report.append(("drop unlisted", _dropped, _dropped, "OK"))
 if os.path.exists(os.path.join(SRC_ASSETS, "support-kurocat.webp")):
     shutil.copyfile(os.path.join(SRC_ASSETS, "support-kurocat.webp"), os.path.join(ASSETS, "support-kurocat.webp"))
 

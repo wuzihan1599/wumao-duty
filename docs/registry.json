@@ -27,7 +27,7 @@
     "pet.snapshot",
     "storage.local"
    ],
-   "sourceUrl": "",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 640,
@@ -92,7 +92,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-aquarium",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 500,
     "height": 780,
@@ -176,7 +176,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-band",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 500,
     "height": 840,
@@ -235,7 +235,7 @@
     "file.local",
     "activity.daily_stats"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-bianzhong",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 1152,
     "height": 708,
@@ -294,7 +294,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-billiards",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 580,
     "height": 780,
@@ -376,7 +376,7 @@
     "pet.snapshot",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-cafe",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 640,
@@ -509,7 +509,7 @@
     "ru-RU": "100% локально и офлайн: для расчёта монет читаются только обезличенные почасовые суммы нажатий, без доступа к символам, полям паролей и заголовкам окон; прогресс хранится в локальном изолированном хранилище (<64 КБ), сетевых запросов нет.",
     "de-DE": "100% lokal & offline: zur Berechnung der Münzen werden nur anonymisierte stündliche Tastensummen gelesen, kein Zugriff auf Zeichen, Passwortfelder oder Fenstertitel; Fortschritt liegt im lokalen isolierten Speicher (<64 KB), keine Netzwerkanfragen."
    },
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-card-gacha",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/cat-card-gacha",
    "packFile": "packs/cat-card-gacha@1.2.0.kcskill.json",
    "packSha256": "34c02ee05500ca5ebd18373b9b7c2f46c97ea020d977300821559cbcba48fdf7",
@@ -541,7 +541,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-catch-duck",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 760,
@@ -622,7 +622,7 @@
     "pet.meta",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-christmas-tree",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 640,
@@ -704,7 +704,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-cook-pot",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 760,
@@ -808,7 +808,7 @@
     "zh-TW": "在本機離線產生結果，無權限申請，不收集或儲存資料。",
     "en-US": "Results are generated offline. No permissions, data collection, or storage."
    },
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-divination",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/cat-divination",
    "packFile": "packs/cat-divination@1.0.0.kcskill.json",
    "packSha256": "60fbc7f66bb1a5d2fac92bac9232e635ad39c52d7e38e60ad43e8073654445fd",
@@ -841,7 +841,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-farm",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 760,
@@ -923,7 +923,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-gomoku",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 560,
     "height": 780,
@@ -1006,7 +1006,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-gym",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 420,
     "height": 780,
@@ -1069,7 +1069,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-memo",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 540,
     "height": 780,
@@ -1154,7 +1154,7 @@
     "image.export",
     "system.status"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-profile-card",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 820,
@@ -1236,7 +1236,7 @@
     "pet.meta",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-racing",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 920,
     "height": 660,
@@ -1316,7 +1316,7 @@
     "zh-TW": "遊戲在本機離線執行，無權限申請，不收集或儲存資料。",
     "en-US": "The game runs offline and requests no permissions. It collects and stores no data."
    },
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-rock-paper-scissors",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/cat-rock-paper-scissors",
    "packFile": "packs/cat-rock-paper-scissors@1.0.0.kcskill.json",
    "packSha256": "84dcd886a317c3185ba6c6360ecb403245f2cbaa64a5a1beab27b2cf4cffbd32",
@@ -1348,7 +1348,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-sticky-notes",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 720,
@@ -1407,7 +1407,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-tail-bartender",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 860,
@@ -1471,7 +1471,7 @@
     "image.export",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-vitals",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 720,
@@ -1550,7 +1550,7 @@
    "permissions": [
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/clock-out-ritual",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 800,
@@ -1628,7 +1628,7 @@
     "activity.daily_stats",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cyber-wooden-fish",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 540,
     "height": 940,
@@ -1689,7 +1689,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/daily-typing-report",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 500,
     "height": 760,
@@ -1772,7 +1772,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/duck-ask-catch",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 720,
@@ -1854,7 +1854,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/fidget-spinner",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 500,
     "height": 720,
@@ -1967,7 +1967,7 @@
     "en-US": "100% local & offline: no keystroke-statistics permission, no key contents, window titles or password fields touched; coins and scores live only in isolated local storage with zero network requests; no ads, tips, or paid prompts.",
     "ja-JP": "完全ローカル・オフライン：キー統計権限は要求せず、入力内容・ウィンドウタイトル・パスワード欄に触れません。コインと成績は隔離ローカルストレージのみ、通信ゼロ。広告・投げ銭・課金誘導なし。"
    },
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/fish-pond",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "sourcePath": "skills/fish-pond",
    "packFile": "packs/fish-pond@1.0.0.kcskill.json",
    "packSha256": "0a57cab1d03a20731176556baca435a125a13238fad501743a329202d6e51874",
@@ -1999,7 +1999,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/hydration-reminder",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 420,
     "height": 800,
@@ -2054,7 +2054,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/idle-cat-quest",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 760,
@@ -2139,7 +2139,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/key-badges",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 560,
     "height": 780,
@@ -2220,7 +2220,7 @@
     "pet.snapshot",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/kitty-memo",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 420,
     "height": 760,
@@ -2280,7 +2280,7 @@
     "image.export",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/live-typing-speed",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 520,
     "height": 780,
@@ -2360,7 +2360,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/luck-draw-poetry",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 440,
     "height": 540,
@@ -2419,7 +2419,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/lucky-paw",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 470,
     "height": 720,
@@ -2502,7 +2502,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/mimi-garden",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 760,
@@ -2582,7 +2582,7 @@
     "pet.snapshot",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/pay-ticker",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 420,
     "height": 560,
@@ -2661,7 +2661,7 @@
    "permissions": [
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/pixel-ball-breaker",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 730,
@@ -2731,7 +2731,7 @@
     "file.local",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/potty-buddy",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 540,
     "height": 680,
@@ -2813,7 +2813,7 @@
     "pet.reminder",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/mizyukuatu/kurocat-salary",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 420,
     "height": 680,
@@ -2876,7 +2876,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/salary-ticker",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 820,
@@ -2948,7 +2948,7 @@
     "image.export",
     "file.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/skyweave-isles",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 500,
     "height": 760,
@@ -3032,7 +3032,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/slack-countdown",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 700,
@@ -3113,7 +3113,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/smoke-log",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 660,
     "height": 800,
@@ -3197,7 +3197,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/starlight-pinball",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 760,
@@ -3280,7 +3280,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/toilet-slack-bot",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 420,
     "height": 660,
@@ -3364,7 +3364,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/tomato-clock",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 480,
     "height": 700,
@@ -3449,7 +3449,7 @@
     "pet.reminder",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/travel-cat",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 520,
     "height": 780,
@@ -3532,7 +3532,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/typing-mouse-hunt",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 540,
     "height": 820,
@@ -3615,7 +3615,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/water-reminder",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 620,
     "height": 730,
@@ -3698,7 +3698,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/wooden-fish",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 720,
@@ -3763,7 +3763,7 @@
     "pet.react",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/word-tower",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 560,
     "height": 800,
@@ -3846,7 +3846,7 @@
     "storage.local",
     "pet.meta"
    ],
-   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/work-countdown",
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
     "width": 460,
     "height": 680,
@@ -3883,151 +3883,6 @@
    "packSha256": "e0c807fc96e85417723de49faa2c24f6a42d2e2474afbfda7e0d2d4ef3d786ef",
    "packBytes": 35971,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"16\" fill=\"#12160f\"/>\n  <circle cx=\"32\" cy=\"30\" r=\"17\" fill=\"none\" stroke=\"#2c3527\" stroke-width=\"4\"/>\n  <path d=\"M32 13a17 17 0 0 1 14.7 8.5\" fill=\"none\" stroke=\"#c7f24a\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path d=\"M32 21v10l7 4\" fill=\"none\" stroke=\"#f7f4ed\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <rect x=\"16\" y=\"51\" width=\"32\" height=\"6\" rx=\"3\" fill=\"#2c3527\"/>\n  <rect x=\"16\" y=\"51\" width=\"22\" height=\"6\" rx=\"3\" fill=\"#c7f24a\"/>\n</svg>"
-  },
-  {
-   "schemaVersion": 1,
-   "id": "hydrate-reminder",
-   "code": "KCS-HYDRATE-BX-TEST",
-   "version": "1.0.0",
-   "apiVersion": 1,
-   "minClientVersion": "5.2.3",
-   "author": "赵财猫值班",
-   "authorUrl": "",
-   "license": "MIT",
-   "official": false,
-   "featured": false,
-   "unlisted": true,
-   "category": "health",
-   "platforms": [
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "offlineOnly": true,
-   "permissions": [
-    "pet.snapshot",
-    "pet.meta",
-    "storage.local",
-    "image.export",
-    "pet.reminder"
-   ],
-   "window": {
-    "width": 460,
-    "height": 680,
-    "resizable": true,
-    "minWidth": 390,
-    "minHeight": 580
-   },
-   "name": {
-    "zh-CN": "喝水久坐·半夏",
-    "zh-TW": "喝水久坐提醒",
-    "en-US": "Hydrate & Stretch",
-    "ja-JP": "水分・ストレッチ通知",
-    "ko-KR": "물 마시기 알림",
-    "es-ES": "Hidrátate y Estira",
-    "pt-BR": "Hidrate-se",
-    "ru-RU": "Вода и разминка",
-    "de-DE": "Trinken & Strecken"
-   },
-   "tagline": {
-    "zh-CN": "猫会盯着你：该喝水、该站起来走走了",
-    "zh-TW": "貓會盯著你：該喝水、該站起來走走了",
-    "en-US": "Your cat keeps an eye on you: drink water, stand up, stretch",
-    "ja-JP": "猫が見張っています：水分補給と立ち上がりの時間です",
-    "ko-KR": "고양이가 알려줘요: 물 마시고 일어나서 스트레칭할 시간",
-    "es-ES": "Tu gato te vigila: bebe agua y levanta a estirar",
-    "pt-BR": "Seu gato cuida de você: beba água e levante para alongar",
-    "ru-RU": "Кот следит: пей воду и вставай размяться",
-    "de-DE": "Deine Katze passt auf: trink Wasser und steh auf zum Strecken"
-   },
-   "description": {
-    "zh-CN": "设一个 30 / 45 / 60 分钟的间隔，倒计时走完就用本地轻提醒叫你去喝水、站起来走两步，并自动开始下一轮。点一下就把今天喝了几杯记下来，杯数存在隔离存储里，跨天自动归零。搭配你此刻正在养的猫做提示卡，还能把今天的水杯记录导出成 PNG。全部本地运行，零网络请求，不读取任何按键内容。",
-    "zh-TW": "設一個 30 / 45 / 60 分鐘的間隔，倒數走完就用本機輕提醒叫你去喝水、站起來走兩步，並自動開始下一輪。點一下就把今天喝了幾杯記下來，杯數存在隔離儲存裡，跨天自動歸零。搭配你此刻養的貓做提示卡，還能把今天的水杯記錄匯出成 PNG。全部本機執行，零網路請求，不讀取任何按鍵內容。",
-    "en-US": "Pick a 30, 45 or 60-minute interval; when the countdown ends a local nudge tells you to drink water and stand up, then the next round starts automatically. One tap logs a cup, and today's count lives in isolated storage that resets itself at midnight. Your own cat fronts the reminder card, and the day's cups export as a PNG. Fully local, no network, never reads what you type.",
-    "ja-JP": "30／45／60分の間隔を選ぶと、カウントダウン終了時にローカル通知で水分補給と立ち上がりを促し、次のラウンドが自動で始まります。ワンタップで今日の杯数を記録し、杯数は隔離ストレージに保存されて日付が変わると自動でリセット。いま飼っている猫がカードに登場し、今日の記録はPNGで書き出せます。すべてローカル動作、通信ゼロ、入力内容は読みません。",
-    "ko-KR": "30／45／60분 간격을 고르면 카운트다운이 끝날 때 로컬 알림으로 물을 마시고 일어나라고 알려 주고 다음 라운드가 자동 시작됩니다. 한 번 누르면 오늘 마신 잔 수가 기록되고 격리 저장소에 보관되어 날짜가 바뀌면 자동 초기화됩니다. 지금 키우는 고양이가 카드에 나오고 오늘 기록은 PNG로 내보낼 수 있습니다. 전부 로컬 실행, 네트워크 없음.",
-    "es-ES": "Elige 30, 45 o 60 minutos: al terminar el aviso local te recuerda beber agua y levantarte, y la siguiente ronda empieza sola. Un toque registra un vaso y el conteo del día vive en almacenamiento aislado que se reinicia a medianoche. Tu gato aparece en la tarjeta y los vasos del día se exportan en PNG. Todo local, sin red y sin leer lo que escribes.",
-    "pt-BR": "Escolha 30, 45 ou 60 minutos: ao fim do tempo um aviso local lembra você de beber água e levantar, e a próxima rodada começa sozinha. Um toque registra um copo e a contagem do dia fica em armazenamento isolado que zera na virada. Seu gato aparece no card e os copos do dia podem ser exportados em PNG. Tudo local, sem rede e sem ler o que você digita.",
-    "ru-RU": "Выберите интервал 30, 45 или 60 минут: по окончании локальное напоминание просит попить воды и встать, а следующий цикл стартует сам. Одно нажатие записывает стакан, счётчик дня хранится в изолированном хранилище и обнуляется в полночь. Ваш кот на карточке, а записи дня можно сохранить в PNG. Всё локально, без сети и без чтения ввода.",
-    "de-DE": "Wähle 30, 45 oder 60 Minuten: Läuft der Countdown ab, erinnert dich ein lokaler Hinweis ans Trinken und Aufstehen, die nächste Runde startet automatisch. Ein Tipp zählt einen Becher, der Tagesstand liegt im isolierten Speicher und wird um Mitternacht zurückgesetzt. Deine Katze steht auf der Karte, die Becher lassen sich als PNG exportieren. Alles lokal, kein Netzwerk, keine Tastatureingaben."
-   },
-   "privacyNote": {
-    "zh-CN": "100% 本地离线：不联网、不记录按键内容，只在自己的隔离存储里保存今天的杯数。",
-    "zh-TW": "100% 本機離線：不連網、不記錄按鍵內容，只在自己的隔離儲存裡保存今天的杯數。",
-    "en-US": "100% local and offline: no network, no keystroke contents, only your own cup counter.",
-    "ja-JP": "完全ローカル・オフライン：通信なし、入力内容の記録なし、今日の杯数のみ保存します。",
-    "ko-KR": "100% 로컬 오프라인: 네트워크 없음, 입력 내용 기록 없음, 오늘 잔 수만 저장합니다.",
-    "es-ES": "100% local y sin conexión: sin red, sin contenido de teclas, solo tu contador de vasos.",
-    "pt-BR": "100% local e offline: sem rede, sem conteúdo de teclas, apenas seu contador de copos.",
-    "ru-RU": "100% локально и офлайн: без сети, без записи ввода, только счётчик стаканов.",
-    "de-DE": "100% lokal & offline: kein Netzwerk, keine Tastatureingaben, nur dein Becherzähler."
-   },
-   "sourceUrl": "https://cnb.cool/kurocat/赵财猫值班/-/tree/skills-mirror/skills/hydrate-reminder",
-   "sourcePath": "skills/hydrate-reminder",
-   "packFile": "packs/hydrate-reminder@1.0.0.kcskill.json",
-   "packSha256": "6309c194fd317e17ed53d8e3621f86242c0587422adffd6542a14d6994fa6f0f",
-   "packBytes": 30350,
-   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6.5 8.5h11l-1.1 10.2a2.4 2.4 0 0 1-2.4 2.1h-3.9a2.4 2.4 0 0 1-2.4-2.1z\" fill=\"rgba(92,168,224,0.22)\" />\n  <path d=\"M5 8.5h14\" />\n  <path d=\"M9.6 5.2c-1.3-.9-1.6-2.3-1.5-3.1.9.1 2.2.7 3 1.7\" />\n  <path d=\"M14.4 5.2c1.3-.9 1.6-2.3 1.5-3.1-.9.1-2.2.7-3 1.7\" />\n  <path d=\"M12 12.6c.9 1 2.4.4 2.4-.7 0-.9-1.1-1.4-2.4-.3-1.3-1.1-2.4-.6-2.4.3 0 1.1 1.5 1.7 2.4.7z\" />\n</svg>"
-  },
-  {
-   "schemaVersion": 1,
-   "id": "cat-companion-time",
-   "code": "KCS-COMPANION-TIME-TEST",
-   "version": "1.0.0",
-   "apiVersion": 1,
-   "minClientVersion": "5.2.3",
-   "author": "赵财猫值班",
-   "authorUrl": "",
-   "license": "MIT",
-   "official": false,
-   "featured": false,
-   "unlisted": true,
-   "category": "companion",
-   "platforms": [
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "offlineOnly": true,
-   "permissions": [
-    "pet.meta",
-    "pet.snapshot",
-    "storage.local",
-    "image.export"
-   ],
-   "window": {
-    "width": 460,
-    "height": 660,
-    "resizable": true,
-    "minWidth": 380,
-    "minHeight": 540
-   },
-   "name": {
-    "zh-CN": "猫猫陪你度过的时光",
-    "zh-TW": "貓貓陪你度過的時光",
-    "en-US": "Time With My Cat"
-   },
-   "tagline": {
-    "zh-CN": "今日陪你几小时几分钟，历史总共陪你几天几小时几分钟",
-    "zh-TW": "今日陪你幾小時幾分鐘，累計陪你幾天幾小時幾分鐘",
-    "en-US": "Today's company time and your all-time total, floating right above your cat"
-   },
-   "description": {
-    "zh-CN": "打开技能后自动开始计时：统计今日猫猫陪你度过的小时与分钟，以及历史累计陪伴时长，跨自然日自动归档。以你此刻正在养的猫咪透明实拍图作底，可在互动界面手动开启或关闭猫猫头顶的时间气泡，开关状态本地记住。支持一键复制或保存透明 PNG 陪伴卡片。",
-    "zh-TW": "開啟技能後自動計時：統計今日貓貓陪你度過的小時與分鐘，以及歷史累計陪伴時長，跨自然日自動歸檔。以你目前正在養的貓咪透明實拍圖為底，可手動開啟或關閉貓貓頭頂的時間氣泡，開關狀態儲存在本機。支援一鍵複製或儲存透明 PNG 陪伴卡片。",
-    "en-US": "Starts counting as soon as the skill is enabled: today's company time plus an all-time total, archived automatically at midnight. Uses a transparent snapshot of the cat you are currently raising, with a manually toggleable time bubble above its head. One-click copy or save a transparent PNG card."
-   },
-   "privacyNote": {
-    "zh-CN": "100% 纯本地离线：只保存几个时长数字与气泡开关，不读取按键内容、窗口标题或剪贴板，零网络请求；数据仅存于技能隔离存储（远低于 64 KB）。计时依赖本机系统时钟，强关窗口最多可能少记 5 秒。",
-    "zh-TW": "100% 純本地離線：只保存幾個時長數字與氣泡開關，不讀取按鍵內容、視窗標題或剪貼簿，零網路請求；資料僅存於技能隔離儲存（遠低於 64 KB）。計時依賴本機系統時鐘，強關視窗最多可能少記 5 秒。",
-    "en-US": "100% local and offline: stores only a few duration numbers and the bubble toggle. No keystroke content, window titles or clipboard access, zero network requests. Data stays in isolated skill storage (far below 64 KB). Timing relies on the system clock; a forced kill may lose up to 5 seconds."
-   },
-   "sourceUrl": "https://cnb.cool/kurocat/wumao-duty/-/tree/main/skills/cat-companion-time",
-   "sourcePath": "skills/cat-companion-time",
-   "packFile": "packs/cat-companion-time@1.0.0.kcskill.json",
-   "packSha256": "22e9f6ef3cc5e0ab1a7783850c0d27681f6a0a5e1f11d7f355ad5b7243da1e9a",
-   "packBytes": 35869,
-   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5.2 9.1 5.9 4.2 9.7 6.6\" />\n  <path d=\"M18.8 9.1 18.1 4.2 14.3 6.6\" />\n  <circle cx=\"12\" cy=\"13.3\" r=\"7.6\" fill=\"rgba(167,139,214,0.16)\" />\n  <path d=\"M12 9.3v4.3l2.9 1.8\" />\n  <path d=\"M9.4 20.9c.9.6 1.7.6 2.6 0 .9.6 1.7.6 2.6 0\" />\n</svg>"
   }
  ]
 }

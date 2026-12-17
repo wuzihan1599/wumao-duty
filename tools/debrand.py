@@ -201,6 +201,11 @@ def run(site):
         js, n_brand = _rebrand_text(js)
         report.append(("js: brand words", n_brand, n_brand, "OK"))
 
+        # 4b) 卡片上的「源码」链接：上游仓库并不存在对应的 skills 目录，统一指到我们自己的仓库
+        js, n_src = re.subn(r'sourceUrl:"https?://(?:github\.com|cnb\.cool)/[^"]*"',
+                            'sourceUrl:"%s"' % REPO, js)
+        report.append(("js: sourceUrl", n_src, n_src, "OK" if n_src else "SKIP"))
+
         open(path, "w", encoding="utf-8", newline="\n").write(js)
     report.append(("js: i18n values", js_hit, js_hit, "OK" if js_hit else "!! CHECK"))
 
@@ -227,7 +232,15 @@ def run(site):
     if os.path.exists(reg):
         txt = open(reg, encoding="utf-8").read()
         txt, n_reg = _rebrand_text(txt)
-        if n_reg:
+        txt, n_src_reg = re.subn(r'"sourceUrl"\s*:\s*"https?://github\.com/[^"]*"',
+                                 '"sourceUrl": "%s"' % REPO, txt)
+        txt, n_cnb_reg = re.subn(r'"sourceUrl"\s*:\s*"https?://cnb\.cool/[^"]*"',
+                                 '"sourceUrl": "%s"' % REPO, txt)
+        txt, n_empty_src = re.subn(r'"sourceUrl"\s*:\s*""',
+                                   '"sourceUrl": "%s"' % REPO, txt)
+        n_src_reg += n_cnb_reg + n_empty_src
+        report.append(("registry: sourceUrl", n_src_reg, n_src_reg, "OK" if n_src_reg else "SKIP"))
+        if n_reg or n_src_reg:
             open(reg, "w", encoding="utf-8", newline="\n").write(txt)
         report.append(("registry: brand words", n_reg, n_reg, "OK" if n_reg else "SKIP"))
 
