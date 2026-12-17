@@ -1,0 +1,66 @@
+[
+ {
+  "schemaVersion": 1,
+  "id": "zhaocaimao-kids",
+  "code": "WMS-ZHAOCAIMAO",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minClientVersion": "5.2.3",
+  "author": "五猫值班",
+  "authorUrl": "",
+  "license": "Proprietary",
+  "official": false,
+  "featured": true,
+  "category": "companion",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "offlineOnly": true,
+  "permissions": [
+   "pet.meta",
+   "pet.snapshot",
+   "storage.local"
+  ],
+  "sourceUrl": "",
+  "window": {
+   "width": 460,
+   "height": 640,
+   "resizable": true,
+   "minWidth": 400,
+   "minHeight": 560
+  },
+  "name": {
+   "zh-CN": "赵财猫的毛孩子们",
+   "zh-TW": "趙財貓的毛孩子們",
+   "en-US": "Zhao Cat's Fur Kids",
+   "ja-JP": "趙財猫の毛むくじゃら家族",
+   "ko-KR": "자오채묘의 털복숭이들",
+   "es-ES": "Los peludos de Zhao Cat",
+   "pt-BR": "Os peludos do Zhao Cat",
+   "ru-RU": "Пушистики Чжао Кота",
+   "de-DE": "Zhao Kätzchens Fellkinder"
+  },
+  "tagline": {
+   "zh-CN": "五只毛孩子的值班表：喂饭、撸猫、派班，饿着回来它们会变瘦",
+   "zh-TW": "五隻毛孩子的值班表：餵飯、撸貓、派班，餓著回來牠們會變瘦",
+   "en-US": "Duty roster for five fur kids: feed, pet, assign shifts — they thin out while you're away"
+  },
+  "description": {
+   "zh-CN": "五只毛孩子一人一张卡：饱食、心情、精神三条状态条按真实时间衰减，关掉窗口过几小时再打开，它们会饿瘦一点、精神反而更足。喂饭、撸一撸、点「让它值班」都能立刻看到数值变化，今天的值班猫会高亮，默认按日期轮换，也可以手动改。猫名点一下就能改成你自己家里的名字，累计撸猫次数会一直记着。100% 本地运行，不联网、不上传。",
+   "zh-TW": "五隻毛孩子一人一張卡：飽食、心情、精神三條狀態條依真實時間衰减，關掉視窗幾小時再打開，牠們會餓瘦一點。餵飯、撸一撸、派班都即時生效，今天的值班貓會高亮。貓名點一下就能改成自己家的名字。",
+   "en-US": "Five cats, five cards. Hunger, mood and energy decay in real time while the window is closed. Feed, pet, or assign the shift — the duty cat is highlighted and rotates by date. Rename any cat inline. Fully local, no network."
+  },
+  "privacyNote": {
+   "zh-CN": "100% 纯本地：零网络请求，状态只写在本机技能存储里，不采集任何键盘或屏幕内容。",
+   "zh-TW": "100% 純本地：零網路請求，狀態只寫在本機技能儲存裡。",
+   "en-US": "100% local: zero network requests, state stored on this device only."
+  },
+  "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9.5c0-2 1.6-3.5 3.5-3.5h9C18.4 6 20 7.5 20 9.5V15a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9.5z\" fill=\"rgba(245,184,108,0.22)\"/><path d=\"M8 6 7 3.2 10 5\"/><path d=\"M16 6l1-2.8L14 5\"/><circle cx=\"9.6\" cy=\"12\" r=\".9\" fill=\"currentColor\"/><circle cx=\"14.4\" cy=\"12\" r=\".9\" fill=\"currentColor\"/><path d=\"M10.6 15.2c.9.7 1.9.7 2.8 0\"/></svg>",
+  "sourcePath": "",
+  "packFile": "packs/zhaocaimao-kids@1.0.0.kcskill.json",
+  "packSha256": "3f7992cb9fc90e1e70eb8be4206cf9c02b4e41c6d558506f952fa403eb4eca85",
+  "packBytes": 13966
+ }
+]

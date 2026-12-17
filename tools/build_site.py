@@ -1,0 +1,276 @@
+# -*- coding: utf-8 -*-
+"""把 kurocat.org/skills/ 的静态页复刻成本地站点：资源相对化 + 品牌换成「五猫值班」+ 赞赏码留占位"""
+import json
+import os
+import re
+import shutil
+
+BASE = r"D:\五猫技能广场"
+# 三个路径都可用环境变量覆盖，供 sync_upstream.py 做「上游更新 → 立即重建」用
+SRC_HTML = os.environ.get("KC_SRC_HTML") or os.path.join(BASE, "kurocat_skills_原始.html")
+SRC_ASSETS = os.environ.get("KC_SRC_ASSETS") or os.path.join(BASE, "assets")
+SRC_REGISTRY = os.environ.get("KC_SRC_REGISTRY") or os.path.join(BASE, "registry_org.json")
+SITE = os.environ.get("KC_OUT") or os.path.join(BASE, "site")
+ASSETS = os.path.join(SITE, "assets")
+os.makedirs(ASSETS, exist_ok=True)
+
+report = []
+
+
+# 上游改版后可能整块消失的元素：缺了不算异常，出现时照常替换
+OPTIONAL = {"version pill"}
+
+
+def rep(text, old, new, label, expect=1):
+    n = text.count(old)
+    if label in OPTIONAL and n == 0:
+        report.append((label, 0, 0, "SKIP(上游已移除)"))
+        return text
+    report.append((label, n, expect, "OK" if n == expect else "!! CHECK"))
+    return text.replace(old, new)
+
+
+def cut_block(text, start_marker, tag="div", label=""):
+    """从 start_marker 开始，按标签配对切掉整块"""
+    i = text.find(start_marker)
+    if i < 0:
+        report.append((label or start_marker[:30], 0, 1, "!! NOT FOUND"))
+        return text
+    j = i
+    depth = 0
+    open_re = re.compile(r"<%s\b" % tag, re.I)
+    close_re = re.compile(r"</%s>" % tag, re.I)
+    while j < len(text):
+        no = open_re.search(text, j)
+        nc = close_re.search(text, j)
+        if nc is None:
+            break
+        if no is not None and no.start() < nc.start():
+            depth += 1
+            j = no.end()
+        else:
+            depth -= 1
+            j = nc.end()
+            if depth == 0:
+                break
+    # 连同该行缩进一起删
+    line_start = text.rfind("\n", 0, i) + 1
+    report.append((label or start_marker[:30], 1, 1, "OK"))
+    return text[:line_start] + text[j:]
+
+
+html = open(SRC_HTML, encoding="utf-8").read()
+
+# 上游打包文件名带哈希（index-xxxx.js/css），版本一变名字就变 → 从 HTML 里动态识别
+_mj = re.search(r'/skills/assets/(index-[A-Za-z0-9_-]+\.js)', html)
+JS_NAME = _mj.group(1) if _mj else "index-GqyVXlhM.js"
+_mc = re.search(r'/skills/assets/(index-[A-Za-z0-9_-]+\.css)', html)
+CSS_NAME = _mc.group(1) if _mc else "index-CdwsGkFm.css"
+
+# ---------- head ----------
+html = rep(html, "<title>KuroCat 技能广场 · 开源桌宠技能库</title>",
+           "<title>五猫值班 · 技能广场</title>", "title")
+html = rep(html,
+           'content="KuroCat 技能广场：一键复制技能码安装今日打字战绩、24小时效率曲线、下班打卡与专属猫咪战绩图。100% 源码公开、纯本地零外网沙箱运行。"',
+           'content="五猫值班技能广场：一键复制技能码，在你的桌面橘猫身上安装打字战绩、喝水提醒、番茄钟与陪伴小游戏。100% 源码公开、纯本地沙箱运行。"',
+           "meta description")
+html = rep(html, '  <link rel="canonical" href="https://kurocat.org/skills/" />\n', "", "canonical")
+html = rep(html, '<link rel="icon" href="/favicon.ico" />',
+           '<link rel="icon" href="assets/brand-icon.png" />', "favicon")
+html = rep(html, 'content="KuroCat 技能广场 · 开源桌宠技能库"',
+           'content="五猫值班 · 技能广场"', "og:title")
+html = rep(html,
+           'content="复制技能码即刻安装今日打字战绩与 24 小时效率曲线，展示你正在养的专属猫咪，100% 开源纯本地运行。"',
+           'content="复制技能码即刻安装，桌面胖橘陪你值班。100% 开源、纯本地运行。"',
+           "og:description")
+html = rep(html, '  <meta property="og:url" content="https://kurocat.org/skills/" />\n', "", "og:url")
+
+ld_start = html.find('  <script type="application/ld+json">')
+ld_end = html.find("</script>", ld_start) + len("</script>")
+if ld_start > 0:
+    html = html[:ld_start] + """  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "五猫值班 技能广场",
+      "description": "五猫值班桌面宠物自制技能广场，技能内容来自 KuroCat 开源社区。"
+    }
+  </script>""" + html[ld_end:]
+
+html = rep(html, 'src="/skills/assets/%s"' % JS_NAME, 'src="assets/%s"' % JS_NAME, "main js")
+html = rep(html, 'href="/skills/assets/%s"' % CSS_NAME, 'href="assets/%s"' % CSS_NAME, "main css")
+html = rep(html, '</head>', '  <link rel="stylesheet" href="assets/site.css">\n</head>', "site.css")
+
+# ---------- 顶栏品牌 ----------
+html = rep(html, 'href="https://kurocat.org/"\n            title="返回 KuroCat 官网"\n            aria-label="返回 KuroCat 官网"',
+           'href="./"\n            title="返回五猫值班首页"\n            aria-label="返回五猫值班首页"', "brand href")
+html = rep(html, '<img class="brand-icon" src="/assets/kurocat-icon.png" alt="" width="20" height="20" />',
+           '<img class="brand-icon" src="assets/brand-icon.png" alt="" width="20" height="20" />', "brand icon")
+html = rep(html, '<span class="brand-name">KuroCat</span>', '<span class="brand-name">五猫值班</span>', "brand name")
+html = rep(html, '<span class="brand-home-pill" data-i18n="nav.backHome">返回主页</span>',
+           '<span class="brand-home-pill">返回主页</span>', "home pill")
+html = rep(html, '<span class="brand-sub">Skills</span>', '<span class="brand-sub">技能广场</span>', "brand sub")
+
+# 删掉皮肤广场外链 tab
+html = cut_block(html, '<a class="nav-tab nav-tab-link" href="https://kurocat.org/skins/">', "a", "skins tab")
+# 删掉语言下拉（英文词条仍是原作者品牌，直接去掉切语言）
+html = cut_block(html, '<div class="lang-dropdown" id="lang-dropdown">', "div", "lang dropdown")
+
+# ---------- hero ----------
+html = rep(html, '<span class="hero-eyebrow">KUROCAT OPEN SKILLS PLAZA</span>',
+           '<span class="hero-eyebrow">WUMAO OPEN SKILLS PLAZA</span>', "eyebrow")
+html = rep(html, '<h1 data-i18n="hero.title">开源技能广场</h1>',
+           '<h1>五猫值班 · 开源技能广场</h1>', "hero h1")
+html = rep(html,
+           '''<p class="sub" data-i18n="hero.sub">
+              一键复制技能码，在客户端「互动」里粘贴下载。100% 源码公开、纯本地零外网沙箱运行，客户端内自动使用你当前正在养的猫咪展示。
+            </p>''',
+           '''<p class="sub">
+              一键复制技能码，在桌面猫「互动 → + 添加技能」里粘贴下载。100% 源码公开、纯本地零外网沙箱运行，技能会自动套用你当前正在养的那只橘猫。
+            </p>''', "hero sub")
+html = rep(html, '<span data-i18n="hero.mirrorLabel">三源容灾镜像</span>',
+           '<span>本地技能库</span>', "mirror label")
+# 技能数从 registry 现算，避免上游加技能后这里写死的数字过期
+# 站点自有的技能（site\_own\own_entries.json，由 build_own_skills.py 生成）要算进去
+OWN_ENTRIES_FILE = os.path.join(SITE, "_own", "own_entries.json")
+
+
+def load_own_entries():
+    try:
+        with open(OWN_ENTRIES_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return []
+
+
+try:
+    N_SKILLS = len(json.load(open(SRC_REGISTRY, encoding="utf-8")).get("skills") or [])
+except Exception:
+    N_SKILLS = 0
+N_SKILLS += len(load_own_entries())
+html = rep(html, '<strong class="plaza-hero-dl-val" id="hero-mirror-val" data-i18n="hero.mirrorVal">官方 · 腾讯云 CNB · GitHub</strong>',
+           '<strong class="plaza-hero-dl-val" id="hero-mirror-val">registry.json · %d 个技能</strong>' % N_SKILLS, "mirror val")
+
+# 版本胶囊：外链改成本地说明
+html = rep(html,
+           '''<a
+                class="plaza-hero-ver-pill"
+                href="https://kurocat.org/download/"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="plaza-hero-ver-badge">v5.2.3+</span>
+                <span data-i18n="hero.verHint">支持 v5.2.3+ · 推荐更新至 v5.2.5 解锁 Skill API v2 与关窗倒数（右键小猫检查更新）</span>
+                <span class="plaza-hero-ver-cta" data-i18n="hero.verCta">去更新 ↗</span>
+              </a>''',
+           '''<span class="plaza-hero-ver-pill">
+                <span class="plaza-hero-ver-badge">v2.0</span>
+                <span>五猫值班桌面端 · 支持 Skill API v2 与关窗倒数（右键小猫即可检查更新）</span>
+              </span>''', "version pill")
+
+# 钢琴小黑猫：去掉外部升级链接，整块保持隐藏（site.css 强制隐藏）
+html = rep(html, '<a class="plaza-piano-upgrade-tip" id="plaza-piano-upgrade-tip" href="https://kurocat.org/download/" target="_blank" rel="noopener">✨ 升级 v5.2.4 即可获得钢琴 Skill</a>',
+           '<span class="plaza-piano-upgrade-tip" id="plaza-piano-upgrade-tip">✨ 钢琴 Skill</span>', "piano tip")
+
+# ---------- banner ----------
+html = rep(html, '<span class="plaza-ai-pill" data-i18n="banner.pill">✦ 代码完全公开</span>',
+           '<span class="plaza-ai-pill">✦ 代码完全公开</span>', "banner pill")
+html = rep(html, '<strong data-i18n="banner.title">所有技能均纯本地沙箱运行（connect-src \'none\'），客户端安装时强制 SHA-256 校验</strong>',
+           '<strong>所有技能均纯本地沙箱运行（connect-src \'none\'），客户端安装时强制 SHA-256 校验</strong>', "banner title")
+html = rep(html, '<span data-i18n="banner.desc">输密码自动暂停计数 · 绝不记录按键内容 · 主源异常自动切换腾讯云 CNB 国内镜像与 GitHub 兜底</span>',
+           '<span>输密码自动暂停计数 · 绝不记录按键内容 · 技能包下载全程 SHA-256 校验</span>', "banner desc")
+
+# ---------- 赞赏卡片 ----------
+html = rep(html, '<span class="support-author-pill" data-i18n="support.pill">☕ 请作者喝杯奶茶</span>',
+           '<span class="support-author-pill">☕ 请我喝杯奶茶</span>', "support pill")
+html = rep(html, '<span class="support-author-tag" data-i18n="support.tag">开源免费 · 自愿打赏</span>',
+           '<span class="support-author-tag">开源免费 · 自愿打赏</span>', "support tag")
+html = rep(html, '<span class="support-author-accent" data-i18n="support.titleAccent">小猫都会钓鱼、换装、咖啡拉花、打字统计…了，作者还没钓到晚饭</span>',
+           '<span class="support-author-accent">胖橘天天陪班、打字报数、提醒喝水，罐头钱还得自己挣</span>', "support title")
+html = rep(html, '<p class="support-author-desc" data-i18n="support.desc">KuroCat 完全免费开源。如果这只桌面小黑猫陪你写代码、办公或直播时带来过好心情，可以用微信扫一扫请作者喝杯奶茶，帮小猫和作者续上更新动力！</p>',
+           '<p class="support-author-desc">五猫值班完全免费、永久开源。如果这只桌面橘猫陪你写代码、看店、剪视频时带来过好心情，可以微信扫一扫请我喝杯奶茶，帮胖橘续上更新动力。</p>', "support desc")
+html = rep(html, '<img src="/assets/support-kurocat.webp?v=1" width="204" height="204" loading="lazy" decoding="async" alt="KuroCat 端着小猫碗水汪汪大眼睛求投喂" />',
+           '<img src="assets/mascot.png" width="204" height="204" loading="lazy" decoding="async" alt="胖橘捧着小猫碗，水汪汪大眼睛求投喂" />', "mascot")
+html = rep(html, '<img src="/assets/wechat-reward-qr.png?v=2" width="140" height="140" loading="lazy" decoding="async" alt="WeChat Reward QR Code" />',
+           '<img src="assets/reward-qr.png" width="140" height="140" loading="lazy" decoding="async" alt="赞赏二维码（待替换为小吴哥本人的赞赏码）" />', "reward qr")
+html = rep(html, '<span data-i18n="support.qrCaption">微信扫一扫赞赏</span>',
+           '<span>微信扫一扫赞赏</span>', "qr caption")
+html = rep(html, '<div class="support-author-qr-sub" data-i18n="support.qrSub">谦一的赞赏码</div>',
+           '<div class="support-author-qr-sub">小吴哥的赞赏码</div>', "qr sub")
+
+# 删第三方广告位 / 别家收款 / 他人个人二维码抽屉
+html = cut_block(html, '<div class="support-author-actions support-bmc-inline">', "div", "qwen+bmc block")
+html = cut_block(html, '<div class="support-author-right support-author-bmc-col">', "div", "bmc col")
+html = cut_block(html, '<button type="button" class="support-douyin-bar" id="btn-toggle-support-douyin"', "button", "douyin bar")
+html = cut_block(html, '<div class="support-douyin-drawer" id="support-douyin-drawer"', "div", "douyin drawer")
+
+# ---------- footer ----------
+html = rep(html, '<span>© 2026 KuroCat · <a href="https://kurocat.org/">kurocat.org</a></span>',
+           '<span>© 2026 五猫值班 · 小吴哥</span>', "footer left")
+html = rep(html, '<span data-i18n="footer.note">唯一官方站点 kurocat.org · 谨防仿冒站 kurocat.net</span>',
+           '<span>本站为自制技能广场 · 技能内容来自 KuroCat 开源社区，遵循 MIT 许可</span>', "footer note")
+
+# ---------- 安装说明弹窗 ----------
+html = rep(html, '<h3 data-i18n="howto.title">如何在 KuroCat 中安装技能</h3>',
+           '<h3>如何在五猫值班里安装技能</h3>', "howto title")
+html = rep(html, '<li data-i18n-html="howto.s1">确认已安装或更新至 <strong>KuroCat v5.2.3+</strong> 桌面端（推荐最新 <strong>v5.2.5</strong> 解锁 Skill API v2 与关窗原生倒数，可前往下载页或右键小猫检查更新）。</li>',
+           '<li>确认桌面上的 <strong>五猫值班</strong> 已在运行（右键小猫 → 检查更新，保持最新版）。</li>', "howto s1")
+html = rep(html, '<li data-i18n-html="howto.s2">在技能广场点击「复制技能码」（例如 <code>KCS-DAILY-STATS</code>）。</li>',
+           '<li>在本站技能卡片上点击「复制技能码」（例如 <code>KCS-CAT-CAFE</code>）。</li>', "howto s2")
+html = rep(html, '<li data-i18n-html="howto.s3">右键桌面小猫 → 切换到顶部 <strong>「互动」</strong> 标签页 → 点击 <strong>「+ 添加技能」</strong>。</li>',
+           '<li>右键桌面胖橘 → 切到顶部 <strong>「互动」</strong> 标签页 → 点击 <strong>「+ 添加技能」</strong>。</li>', "howto s3")
+html = rep(html, '<li data-i18n-html="howto.s4">粘贴技能码并点击「下载」，客户端自动校验 SHA-256 并开启，点击技能卡片即可随时体验！</li>',
+           '<li>粘贴技能码并点击「下载」，客户端自动校验 SHA-256 后开启，点技能卡片即可随时体验。</li>', "howto s4")
+html = rep(html, '<strong data-i18n="versionTip.badge">✨ v5.2.5 已升级 Skill API v2</strong>',
+           '<strong>✨ 已支持 Skill API v2</strong>', "versionTip badge")
+html = rep(html, '<span data-i18n-html="versionTip.text">全新支持<strong>关窗照常贴猫原生倒数</strong>、自由拖拽上/下方 Skill Dock、发光进度条与快捷按钮、桌宠动作与内置音效联动（<code>pet.react</code>）、后台托管提醒及 200% 大尺寸缩放；建议前往下载页或<strong>右键小猫检查更新</strong>至 v5.2.5。</span>',
+           '<span>支持<strong>关窗照常贴猫原生倒数</strong>、自由拖拽 Skill Dock、发光进度条与快捷按钮、桌宠动作与音效联动（<code>pet.react</code>）、后台提醒以及 200% 大尺寸缩放。</span>', "versionTip text")
+html = rep(html, '<a class="btn btn-primary btn-pill" href="https://kurocat.org/download/" target="_blank" rel="noopener" data-i18n="howto.dlBtn">下载最新 KuroCat v5.2.5 ↗</a>',
+           '', "howto dl button")
+html = rep(html, '<button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok" data-i18n="howto.okBtn">我知道了</button>',
+           '<button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok">我知道了</button>', "howto ok btn")
+
+# ---------- 删掉阿里/千问推广侧边栏 + Cloudflare 统计 ----------
+html = cut_block(html, '<aside class="aliyun-edge-drawer unified-edge-drawer"', "aside", "aliyun drawer")
+html = re.sub(r"\n<script type=\"module\" src=\"https://static\.cloudflareinsights\.com[^>]*></script>\n", "\n", html)
+
+# 收尾：所有残留的 /assets/ 绝对路径改相对
+html = html.replace('src="/assets/', 'src="assets/').replace('href="/assets/', 'href="assets/')
+
+open(os.path.join(SITE, "index.html"), "w", encoding="utf-8", newline="\n").write(html)
+
+# ---------- JS ----------
+js = open(os.path.join(SRC_ASSETS, JS_NAME), encoding="utf-8").read()
+js, _n_reg = re.subn(r'\["/skills-cdn/registry\.json"[^\]]*\]', '["registry.json"]', js)
+report.append(("registry source", _n_reg, 1, "OK" if _n_reg == 1 else "!! CHECK"))
+open(os.path.join(ASSETS, JS_NAME), "w", encoding="utf-8", newline="\n").write(js)
+
+# ---------- 静态资源 ----------
+shutil.copyfile(os.path.join(SRC_ASSETS, CSS_NAME), os.path.join(ASSETS, CSS_NAME))
+shutil.copyfile(SRC_REGISTRY, os.path.join(SITE, "registry.json"))
+
+# 并入站点自有技能条目（否则每次同步都会被上游 registry 覆盖掉）
+_own = load_own_entries()
+if _own:
+    _reg_path = os.path.join(SITE, "registry.json")
+    with open(_reg_path, encoding="utf-8") as f:
+        _doc = json.load(f)
+    _own_ids = {e.get("id") for e in _own}
+    _doc["skills"] = _own + [s for s in (_doc.get("skills") or []) if s.get("id") not in _own_ids]
+    with open(_reg_path, "w", encoding="utf-8") as f:
+        json.dump(_doc, f, ensure_ascii=False, indent=1)
+    report.append(("own skills merged", len(_own), len(_own), "OK"))
+if os.path.exists(os.path.join(SRC_ASSETS, "support-kurocat.webp")):
+    shutil.copyfile(os.path.join(SRC_ASSETS, "support-kurocat.webp"), os.path.join(ASSETS, "support-kurocat.webp"))
+
+with open(os.path.join(ASSETS, "site.css"), "w", encoding="utf-8", newline="\n") as f:
+    f.write("/* 五猫值班 站点覆盖样式 */\n#plaza-piano-cat{display:none!important}\n")
+
+print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
+for label, n, e, st in report:
+    print("%-22s %6d %6d  %s" % (label, n, e, st))
+bad = [r for r in report if r[3] != "OK" and not r[3].startswith("SKIP")]
+print("\n异常项:", len(bad))
+for b in bad:
+    print("  ", b)
+print("\nHTML 大小:", os.path.getsize(os.path.join(SITE, "index.html")))

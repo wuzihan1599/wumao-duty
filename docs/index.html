@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>五猫值班 · 技能广场</title>
+  <meta
+    name="description"
+    content="五猫值班技能广场：一键复制技能码，在你的桌面橘猫身上安装打字战绩、喝水提醒、番茄钟与陪伴小游戏。100% 源码公开、纯本地沙箱运行。"
+  />
+  <link rel="icon" href="assets/brand-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="五猫值班 · 技能广场" />
+  <meta
+    property="og:description"
+    content="复制技能码即刻安装，桌面胖橘陪你值班。100% 开源、纯本地运行。"
+  />
+  <meta name="theme-color" content="#06070a" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "五猫值班 技能广场",
+      "description": "五猫值班桌面宠物自制技能广场，技能内容来自 KuroCat 开源社区。"
+    }
+  </script>
+  <script type="module" crossorigin src="assets/index-DWq8gw9D.js"></script>
+  <link rel="stylesheet" crossorigin href="assets/index-tQF9cmMq.css">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header (Matches kurocat.org/skins/ design language) -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-group">
+          <a
+            class="brand brand-home-link"
+            id="brand-home"
+            href="./"
+            title="返回五猫值班首页"
+            aria-label="返回五猫值班首页"
+          >
+            <span class="brand-back-arrow" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12.5 8H3.5" />
+                <path d="M7.5 4L3.5 8l4 4" />
+              </svg>
+            </span>
+            <img class="brand-icon" src="assets/brand-icon.png" alt="" width="20" height="20" />
+            <span class="brand-name">五猫值班</span>
+            <span class="brand-home-pill">返回主页</span>
+          </a>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">技能广场</span>
+        </div>
+
+        <nav class="nav-tabs" role="tablist" aria-label="主导航">
+          <button type="button" class="nav-tab active" data-tab="skills">
+            <span data-i18n="nav.skills">技能广场</span>
+            <span class="tab-count" id="cnt-skills">1</span>
+          </button>
+          <button type="button" class="nav-tab" data-tab="guide">
+            <span data-i18n="nav.guide">技能投稿</span>
+          </button>
+
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-ghost btn-sm btn-pill" id="btn-howto-open" data-i18n="nav.howto">怎么安装</button>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Views Container -->
+    <main class="main-wrap">
+      <!-- TAB 1: SKILLS PLAZA -->
+      <section class="view active" id="view-skills">
+        <div class="hero-strip plaza-hero">
+          <div class="hero-copy">
+            <span class="hero-eyebrow">WUMAO OPEN SKILLS PLAZA</span>
+            <h1>五猫值班 · 开源技能广场</h1>
+            <p class="sub">
+              一键复制技能码，在桌面猫「互动 → + 添加技能」里粘贴下载。100% 源码公开、纯本地零外网沙箱运行，技能会自动套用你当前正在养的那只橘猫。
+            </p>
+            <div class="plaza-hero-stats" aria-live="polite">
+              <span class="plaza-hero-live-dot" aria-hidden="true"></span>
+              <span class="plaza-hero-dl-pill" data-skills-dl-pill>
+                <span data-i18n="hero.totalDownloadsLabel">技能累计下载</span>
+                <strong class="plaza-hero-dl-val" id="hero-total-downloads" data-skills-total-downloads>—</strong>
+              </span>
+              <span class="plaza-hero-dl-pill">
+                <span>本地技能库</span>
+                <strong class="plaza-hero-dl-val" id="hero-mirror-val">registry.json · 54 个技能</strong>
+              </span>
+            </div>
+          </div>
+          <div class="hero-metrics hero-metrics-with-piano">
+            <div class="plaza-piano-cat is-hidden" id="plaza-piano-cat" aria-label="钢琴厅小黑猫">
+              <span class="plaza-piano-upgrade-tip" id="plaza-piano-upgrade-tip">✨ 钢琴 Skill</span>
+              <div class="plaza-piano-spotlight" aria-hidden="true">
+                <div class="plaza-piano-beam"></div>
+                <div class="plaza-piano-halo"></div>
+                <div class="plaza-piano-floor"></div>
+              </div>
+              <canvas id="plaza-piano-canvas" aria-hidden="true"></canvas>
+              <div class="plaza-piano-tools" aria-label="钢琴小猫控制">
+                <button class="plaza-piano-tool-btn" id="btn-plaza-piano-pause" type="button" title="暂停演奏" aria-label="暂停演奏">⏸</button>
+                <button class="plaza-piano-tool-btn" id="btn-plaza-piano-next" type="button" title="随机切换下一首名曲" aria-label="随机切换下一首名曲">⏭</button>
+                <button class="plaza-piano-tool-btn" id="btn-plaza-piano-attire" type="button" title="切换礼服" aria-label="切换礼服">🎩</button>
+              </div>
+              <button class="plaza-piano-close" id="btn-plaza-piano-close" type="button" title="关闭钢琴小猫" aria-label="关闭钢琴小猫">
+                <svg width="10" height="10" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 3.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </button>
+              <button class="plaza-piano-pill" id="btn-plaza-piano-sound" type="button">
+                <span class="plaza-piano-dot" aria-hidden="true"></span>
+                <span aria-hidden="true">🎹</span>
+                <span id="plaza-piano-label">随机演奏中…</span>
+              </button>
+            </div>
+            <button
+              type="button"
+              class="btn btn-secondary btn-pill"
+              id="btn-hero-goto-submit"
+              data-i18n="hero.repoBtn"
+            >技能投稿（GitHub / 腾讯云）→</button>
+          </div>
+        </div>
+
+        <div class="plaza-ai-banner" id="skills-open-banner">
+          <div class="plaza-ai-banner-main">
+            <span class="plaza-ai-pill">✦ 代码完全公开</span>
+            <div class="plaza-ai-copy">
+              <strong>所有技能均纯本地沙箱运行（connect-src 'none'），客户端安装时强制 SHA-256 校验</strong>
+              <span>输密码自动暂停计数 · 绝不记录按键内容 · 技能包下载全程 SHA-256 校验</span>
+            </div>
+          </div>
+          <div class="plaza-ai-actions">
+            <button type="button" class="btn btn-primary btn-sm btn-pill" id="btn-banner-copy-first" data-i18n="banner.copyFirst">复制首发技能码</button>
+            <button type="button" class="btn btn-ghost btn-sm btn-pill" id="btn-banner-goto-guide" data-i18n="banner.guide">技能投稿 →</button>
+            <button type="button" class="plaza-ai-dismiss" id="btn-banner-dismiss" title="收起提示" aria-label="收起提示">×</button>
+          </div>
+        </div>
+
+        <div class="toolbar toolbar-clean">
+          <div class="toolbar-primary">
+            <div class="search-box">
+              <span class="search-ico">⌕</span>
+              <input type="search" id="skill-search" placeholder="搜索技能名、作者或技能码 (KCS-)" />
+            </div>
+            <div class="filter-pills toolbar-slots" id="skill-cat-pills" role="group" aria-label="分类筛选">
+              <button type="button" class="pill active" data-cat="all" data-i18n="cat.all">全部技能</button>
+              <button type="button" class="pill" data-cat="productivity" data-i18n="cat.productivity">效率统计</button>
+              <button type="button" class="pill" data-cat="companion" data-i18n="cat.companion">桌面互动</button>
+              <button type="button" class="pill" data-cat="games">摸鱼小游戏</button>
+              <button type="button" class="pill" data-cat="lifestyle">健康生活</button>
+            </div>
+            <div class="skills-sort-wrap">
+              <label for="skill-sort" class="sr-only">排序方式</label>
+              <select id="skill-sort" class="skills-sort-select" aria-label="排序方式">
+                <option value="featured" selected>精选热门（新品轮播）</option>
+                <option value="newest">最新发布</option>
+                <option value="downloads">最多下载</option>
+                <option value="likes">最多喜欢</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="plaza-pagination plaza-pagination-top" id="skills-pagination-top" hidden></div>
+        <div class="skins-grid" id="skills-grid"></div>
+        <div class="empty-state" id="skills-empty" hidden data-i18n="empty.text">
+          没有找到匹配的技能，欢迎到「技能投稿」通过 GitHub 或腾讯云 CNB 提交你的开源技能~
+        </div>
+        <div class="plaza-pagination" id="skills-pagination" hidden></div>
+      </section>
+
+      <!-- TAB 2: AI SKILL SUBMISSION (Mirrors kurocat.org/skins/ AI prompt glass UI) -->
+      <section class="view" id="view-guide">
+        <div class="api-editorial-hero">
+          <span class="hero-eyebrow">KUROCAT SKILLS · AI 一键开发投稿</span>
+          <h1 class="api-display-title" data-i18n="guide.title">任何桌宠技能，一句话让 AI 写完投稿。</h1>
+          <p class="api-display-sub" data-i18n="guide.sub">
+            不用手动翻文档——复制指令发给 Cursor / Claude / Codex / DeepSeek / 豆包，AI 会按安全沙箱规范写好源码、跑通自检，并帮你走腾讯云 CNB（国内直连）或 GitHub 完成投稿。
+          </p>
+          <div class="api-subnav" id="skill-submit-subnav" role="tablist" aria-label="技能投稿分区">
+            <button type="button" class="api-subtab active" data-sub="start" data-i18n="submit.tabStart">三步投稿</button>
+            <button type="button" class="api-subtab" data-sub="rules" data-i18n="submit.tabRules">投稿规范</button>
+          </div>
+        </div>
+
+        <!-- SUB-VIEW 1: ONE-CLICK AI PROMPT SUBMISSION -->
+        <div class="api-subpane active" id="submit-pane-start">
+          <div class="api-focus-shell">
+            <ol class="api-steps-bar" aria-label="三步投稿流程">
+              <li class="api-step-item">
+                <span class="api-step-num">01</span>
+                <div class="api-step-copy">
+                  <strong data-i18n="submit.st1Title">选渠道复制指令</strong>
+                  <span data-i18n="submit.st1Sub">腾讯云 CNB（国内直连）或 GitHub 均可</span>
+                </div>
+              </li>
+              <li class="api-step-item">
+                <span class="api-step-num">02</span>
+                <div class="api-step-copy">
+                  <strong data-i18n="submit.st2Title">发给任意 AI 开发</strong>
+                  <span data-i18n="submit.st2Sub">Cursor · Claude · Codex · DeepSeek · 豆包</span>
+                </div>
+              </li>
+              <li class="api-step-item">
+                <span class="api-step-num">03</span>
+                <div class="api-step-copy">
+                  <strong data-i18n="submit.st3Title">自检通过提 PR / Issue</strong>
+                  <span data-i18n="submit.st3Sub">合入后自动 SHA-256 签名上架三源镜像</span>
+                </div>
+              </li>
+            </ol>
+
+            <div class="api-glass-card">
+              <div class="api-glass-top">
+                <div class="api-glass-top-row">
+                  <div class="api-glass-title-group">
+                    <h2 data-i18n="submit.cardTitle">复制给你的 AI</h2>
+                    <span class="api-compat-tag" data-i18n="submit.compatTag">Cursor · Claude · DeepSeek · 豆包等</span>
+                  </div>
+                  <div class="seg-group" id="submit-channel-seg" role="group" aria-label="选择投稿渠道">
+                    <button type="button" class="seg-btn active" data-channel="cnb" data-i18n="submit.chCnb">☁️ 腾讯云 CNB（国内直连）</button>
+                    <button type="button" class="seg-btn" data-channel="github" data-i18n="submit.chGithub">🐙 GitHub（国际主仓）</button>
+                  </div>
+                </div>
+                <p class="api-kind-blurb" id="submit-channel-blurb"></p>
+              </div>
+
+              <div class="api-prompt-shell">
+                <div class="api-prompt-bar">
+                  <span class="api-prompt-bar-label">
+                    <span class="api-prompt-dot" aria-hidden="true"></span>
+                    <span data-i18n="submit.promptBarLabel">PROMPT · 粘贴给 AI 并补全末尾技能想法</span>
+                  </span>
+                  <button type="button" class="api-prompt-mini-copy" id="btn-skill-copy-prompt-mini">
+                    <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <rect x="5.25" y="5.25" width="8.5" height="8.5" rx="2" stroke="currentColor" stroke-width="1.4" />
+                      <path d="M10.75 5.25V3.75C10.75 2.92 10.08 2.25 9.25 2.25H3.75C2.92 2.25 2.25 2.92 2.25 3.75V9.25C2.25 10.08 2.92 10.75 3.75 10.75H5.25" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                    </svg>
+                    <span id="lbl-mini-copy-prompt" data-i18n="submit.miniCopy">复制</span>
+                  </button>
+                </div>
+                <pre class="api-prompt-box" id="skill-prompt-preview"></pre>
+              </div>
+
+              <div class="api-glass-footer">
+                <div class="api-meta-links">
+                  <a href="https://cnb.cool/kurocat/KuroCat-Skills/-/pulls" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkCnbPr">腾讯云 CNB 提 PR ↗</a>
+                  <a href="https://cnb.cool/kurocat/KuroCat-Skills/-/issues" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkCnbIssue">CNB 提 Issue ↗</a>
+                  <a href="https://github.com/qianyiai/KuroCat-Skills/pulls" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkGhPr">GitHub 提 PR ↗</a>
+                  <a href="https://cnb.cool/kurocat/KuroCat-Skills/-/tree/main/skills/daily-typing-report" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkSample">参考示例源码 ↗</a>
+                </div>
+                <div class="api-cta-pair">
+                  <button type="button" class="btn btn-ghost btn-pill" id="btn-goto-rules" data-i18n="submit.gotoRules">投稿规范 →</button>
+                  <button type="button" class="btn btn-primary btn-pill" id="btn-skill-copy-prompt">
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <rect x="5.25" y="5.25" width="8.5" height="8.5" rx="2" stroke="currentColor" stroke-width="1.5" />
+                      <path d="M10.75 5.25V3.75C10.75 2.92 10.08 2.25 9.25 2.25H3.75C2.92 2.25 2.25 2.92 2.25 3.75V9.25C2.25 10.08 2.92 10.75 3.75 10.75H5.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                    <span id="lbl-main-copy-prompt" data-i18n="submit.mainCopyBtn">一键复制 AI 技能投稿指令</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB-VIEW 2: SUBMISSION RULES & AUDIT CHECKLIST -->
+        <div class="api-subpane" id="submit-pane-rules">
+          <div class="api-focus-shell">
+            <div class="guide-grid">
+              <article class="guide-card guide-card-redline">
+                <div class="rule-card-head">
+                  <span class="rule-badge rule-badge-warn" data-i18n="rules.redlineBadge">一票否决</span>
+                  <h3 data-i18n="guide.c2Title">1. 安全沙箱与隐私红线</h3>
+                </div>
+                <ul class="guide-list">
+                  <li data-i18n-html="guide.s1"><strong>100% 开源可读</strong>：采用 MIT 等开源协议，禁止提交混淆、加密或压缩后的不可读代码，须包含清晰 <code>README.md</code> 隐私说明。</li>
+                  <li data-i18n-html="guide.s2"><strong>严格零外网沙箱</strong>：运行于 <code>&lt;iframe sandbox="allow-scripts"&gt;</code>（无 <code>allow-same-origin</code>）及 <code>connect-src 'none'</code> CSP；自动拦截 <code>fetch</code> / <code>XMLHttpRequest</code> / <code>WebSocket</code> / <code>EventSource</code> / <code>sendBeacon</code> / 外链脚本样式。</li>
+                  <li data-i18n-html="guide.s3"><strong>禁止高危 API</strong>：严禁使用 <code>eval</code>、<code>new Function</code>、<code>__TAURI__</code>、<code>document.cookie</code>、<code>localStorage</code> / <code>sessionStorage</code>；<code>icon.svg</code> 禁止包含 <code>&lt;script&gt;</code> 或 <code>on*</code> 内联事件。</li>
+                  <li data-i18n-html="guide.s4"><strong>内容与合规底线</strong>：严禁记录按键内容、收集用户隐私、夹带广告推广、诱导打赏/付费或任何违规内容。</li>
+                </ul>
+              </article>
+
+              <article class="guide-card">
+                <div class="rule-card-head">
+                  <span class="rule-badge" data-i18n="rules.structBadge">格式校验</span>
+                  <h3 data-i18n="guide.c1Title">2. 目录结构、命名与体积限制</h3>
+                </div>
+                <ul class="guide-list">
+                  <li data-i18n-html="rules.f1"><strong>ID 与目录一致</strong>：目录 <code>skills/&lt;id&gt;/</code> 与 <code>manifest.id</code> 须完全一致，匹配 <code>^[a-z0-9][a-z0-9-]{2,48}$</code>。</li>
+                  <li data-i18n-html="rules.f2"><strong>语义技能码唯一</strong>：<code>code</code> 须符合 <code>^KCS-[A-Z0-9-]{3,32}$</code>（如 <code>KCS-DAILY-STATS</code>），不得与已有技能冲突。</li>
+                  <li data-i18n-html="rules.f3"><strong>协议与体积上限</strong>：<code>schemaVersion: 1</code>、<code>apiVersion: 1</code>、标准 SemVer <code>version</code> 与 <code>minClientVersion</code>（如 <code>5.2.3</code>）；单包上限 <strong>512 KB</strong>，单技能本地存储上限 <strong>64 KB</strong>。</li>
+                  <li data-i18n-html="rules.f4"><strong>静态引用约束</strong>：<code>index.html</code> 须显式引入 <code>./style.css</code> 与 <code>./skill.js</code>，由打包器内联生成单文件离线包。</li>
+                </ul>
+                <pre class="code-block"><code>KuroCat-Skills/skills/&lt;your-skill-id&gt;/
+├── manifest.json   # 技能码、最小权限、双语名称与 minClientVersion
+├── icon.svg        # 纯静态内联 SVG 图标（无 script/on*）
+├── index.html      # 引入 ./style.css 与 ./skill.js
+├── style.css       # 样式表（建议适配窄窗与浅/深主题）
+├── skill.js        # 技能逻辑（通过 window.KuroSkill 调用能力）
+└── README.md       # 功能说明与开源/隐私声明</code></pre>
+              </article>
+
+              <article class="guide-card">
+                <div class="rule-card-head">
+                  <span class="rule-badge" data-i18n="rules.permBadge">最小权限</span>
+                  <h3 data-i18n="rules.permTitle">3. 允许声明的权限与桥接 API</h3>
+                </div>
+                <p class="guide-p" data-i18n="rules.permDesc">仅可按需申请以下 6 项白名单权限，客户端将在详情页向用户完整公示：</p>
+                <ul class="guide-list">
+                  <li data-i18n-html="rules.p1"><code>activity.daily_stats</code> — 脱敏每小时键鼠计数与打卡配置（<code>KuroSkill.activity.*</code>）</li>
+                  <li data-i18n-html="rules.p2"><code>pet.snapshot</code> — 实拍用户当前 3D/2D 猫咪透明 PNG（<code>KuroSkill.pet.captureSnapshot()</code>）</li>
+                  <li data-i18n-html="rules.p3"><code>pet.meta</code> — 当前猫咪名称、品种与语言（<code>KuroSkill.pet.getMeta()</code>）</li>
+                  <li data-i18n-html="rules.p4"><code>storage.local</code> — 技能独立隔离存储，上限 64 KB（<code>KuroSkill.storage.get/set</code>）</li>
+                  <li data-i18n-html="rules.p5"><code>image.export</code> — 复制或保存生成的 PNG 图片（<code>KuroSkill.image.copyPng/savePng</code>）</li>
+                  <li data-i18n-html="rules.p6"><code>pet.reminder</code> — 定时轻提醒触发（如自定义下班时间弹窗提醒）</li>
+                  <li data-i18n-html="rules.p7"><strong>v5.2.4+ 猫头顶气泡（免额外权限）</strong> — <code>KuroSkill.bubble.show({ title, sub?, icon?, actionLabel?, accent?, ttlMs? })</code> / <code>dismiss()</code>，运行期间可在桌宠头顶冒出互动提醒气泡（<code>accent</code> 支持 <code>violet|sky|amber|lime|rose</code>，<code>ttlMs</code> 为 2500–60000 ms）</li>
+                  <li data-i18n-html="rules.p8"><strong>v5.2.4+ 贴猫 Skill Dock 槽位（免额外权限）</strong> — <code>KuroSkill.dock.set({ value, unit?, badge?, tooltip?, accent? })</code> / <code>clear()</code>，可在猫旁持久固定实时数值小条（<code>accent</code> 支持 <code>violet|lime|amber</code>）</li>
+                </ul>
+              </article>
+
+              <article class="guide-card">
+                <div class="rule-card-head">
+                  <span class="rule-badge rule-badge-lime" data-i18n="rules.flowBadge">4 步上架</span>
+                  <h3 data-i18n="guide.c3Title">4. 本地自检与双渠道投稿</h3>
+                </div>
+                <ol class="guide-ol">
+                  <li data-i18n-html="rules.step1">参考官方示例 <code>skills/daily-typing-report/</code> 编写技能，建议提供 <code>zh-CN</code> 与 <code>en-US</code> 双语文案并兼容 Win / macOS / Linux。</li>
+                  <li data-i18n-html="rules.step2">提交前在仓库根目录运行校验脚本，确保安全审计与体积检查零报错：</li>
+                </ol>
+                <pre class="code-block"><code>node scripts/build-skills.mjs --check
+npm run build</code></pre>
+                <ol class="guide-ol" start="3">
+                  <li data-i18n-html="rules.step3">向 <strong>腾讯云 CNB</strong>（<code>kurocat/KuroCat-Skills</code> PR / Issues）或 <strong>GitHub</strong>（<code>qianyiai/KuroCat-Skills</code> PR / Issues）提交，附上功能简介、截图及权限说明。</li>
+                  <li data-i18n-html="rules.step4">审核合入后自动生成 SHA-256 并同步推送至 <strong>官网 CDN → 腾讯云 CNB → GitHub Raw</strong>，用户在客户端一键即可安装。</li>
+                </ol>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Persistent Support Author Card (Mirrored from kurocat.org & /skins/) -->
+      <section class="plaza-support-section support-author-section" id="support-author" aria-label="支持作者">
+        <article class="support-author-card" id="support-author-card">
+          <button type="button" class="support-author-close" id="btn-dismiss-support-author" title="关闭赞赏卡片" aria-label="关闭赞赏卡片">×</button>
+          <div class="support-author-main">
+            <div class="support-author-left">
+              <div class="support-author-head">
+                <span class="support-author-pill">☕ 请我喝杯奶茶</span>
+                <span class="support-author-tag">开源免费 · 自愿打赏</span>
+              </div>
+              <div class="support-author-title-block">
+                <h2 class="support-author-title">
+                  <span class="support-author-accent">胖橘天天陪班、打字报数、提醒喝水，罐头钱还得自己挣</span>
+                </h2>
+                <p class="support-author-desc">五猫值班完全免费、永久开源。如果这只桌面橘猫陪你写代码、看店、剪视频时带来过好心情，可以微信扫一扫请我喝杯奶茶，帮胖橘续上更新动力。</p>
+              </div>
+
+            </div>
+
+            <div class="support-author-media">
+              <div class="support-author-mascot">
+                <img src="assets/mascot.png" width="204" height="204" loading="lazy" decoding="async" alt="胖橘捧着小猫碗，水汪汪大眼睛求投喂" />
+              </div>
+
+              <div class="support-author-right support-author-qr-col">
+                <div class="support-author-qr">
+                  <img src="assets/reward-qr.png" width="140" height="140" loading="lazy" decoding="async" alt="赞赏二维码（待替换为小吴哥本人的赞赏码）" />
+                </div>
+                <div class="support-author-qr-meta">
+                  <div class="support-author-qr-caption"><i class="partner-shentu-wx-dot" aria-hidden="true"></i><span>微信扫一扫赞赏</span></div>
+                  <div class="support-author-qr-sub">小吴哥的赞赏码</div>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+
+          <!-- Subtle Collapsible Douyin & Enterprise WeChat Drawer (zh-CN only; collapsed by default) -->
+
+
+
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 五猫值班 · 小吴哥</span>
+        <span>本站为自制技能广场 · 技能内容来自 KuroCat 开源社区，遵循 MIT 许可</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Skill Detail & Audit Modal -->
+  <div class="modal-backdrop" id="detail-modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <h3 id="modal-title">技能详情</h3>
+        <button type="button" class="modal-close" id="btn-modal-close" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- How-to-Install Modal -->
+  <div class="modal-backdrop" id="howto-modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>如何在五猫值班里安装技能</h3>
+        <button type="button" class="modal-close" id="btn-howto-close" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body">
+        <ol class="howto-steps">
+          <li>确认桌面上的 <strong>五猫值班</strong> 已在运行（右键小猫 → 检查更新，保持最新版）。</li>
+          <li>在本站技能卡片上点击「复制技能码」（例如 <code>KCS-CAT-CAFE</code>）。</li>
+          <li>右键桌面胖橘 → 切到顶部 <strong>「互动」</strong> 标签页 → 点击 <strong>「+ 添加技能」</strong>。</li>
+          <li>粘贴技能码并点击「下载」，客户端自动校验 SHA-256 后开启，点技能卡片即可随时体验。</li>
+        </ol>
+        <div class="howto-version-tip" role="note">
+          <strong>✨ 已支持 Skill API v2</strong>
+          <span>支持<strong>关窗照常贴猫原生倒数</strong>、自由拖拽 Skill Dock、发光进度条与快捷按钮、桌宠动作与音效联动（<code>pet.react</code>）、后台提醒以及 200% 大尺寸缩放。</span>
+        </div>
+        <div class="howto-actions">
+          
+          <button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok">我知道了</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden role="status"></div>
+
+  <!-- Right-Edge Unified Dual-Tab Partner Drawer: QwenWork + Aliyun (zh-CN desktop only) -->
+
+
+
+</body>
+</html>
