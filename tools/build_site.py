@@ -326,6 +326,13 @@ open(os.path.join(ASSETS, JS_NAME), "w", encoding="utf-8", newline="\n").write(j
 shutil.copyfile(os.path.join(SRC_ASSETS, CSS_NAME), os.path.join(ASSETS, CSS_NAME))
 shutil.copyfile(SRC_REGISTRY, os.path.join(SITE, "registry.json"))
 
+# 上游换版本号时会留下旧的 index-*.js/css（没被任何页面引用，只是白占体积）：清掉
+_keep = {JS_NAME, CSS_NAME}
+for _f in os.listdir(ASSETS):
+    if re.fullmatch(r"index-[A-Za-z0-9_]+\.(?:js|css)", _f) and _f not in _keep:
+        os.remove(os.path.join(ASSETS, _f))
+        report.append(("drop stale asset " + _f, 1, 1, "OK"))
+
 # 并入站点自有技能条目（否则每次同步都会被上游 registry 覆盖掉）
 _own = load_own_entries()
 if _own:
