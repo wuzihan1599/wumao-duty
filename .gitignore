@@ -28,3 +28,6 @@ Thumbs.db
 __pycache__/
 tools/_staging/
 tools/upstream/
+
+# 站点直链下载的安装包（例外）
+!docs/install/*.exe

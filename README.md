@@ -34,7 +34,12 @@ GitHub Pages 地址见仓库 Settings → Pages。
 
 ## 安装
 
-到本仓库 **Releases** 下载 `五猫值班_安装包_v2.0.exe`，双击安装即可。Windows 10/11 x64，需要 WebView2 运行时（Win11 自带，Win10 一般已随 Edge 安装）。
+两种方式任选：
+
+- 站内直链（快）：https://wuzihan1599.github.io/wumao-duty/install/Zhaocaimao-Duty-Setup.exe
+- GitHub Releases：https://github.com/wuzihan1599/wumao-duty/releases/latest
+
+Windows 10/11 x64，需要 WebView2 运行时（Win11 自带，Win10 一般已随 Edge 安装）。
 
 ## 构建（开发者）
 

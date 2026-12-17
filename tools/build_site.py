@@ -234,7 +234,8 @@ html = rep(html, '<button type="button" class="btn btn-secondary btn-pill" id="b
 REPO = "https://github.com/wuzihan1599/wumao-duty"
 html = rep(html, '<div class="plaza-hero-stats"',
            '<div class="wumao-cta">'
-           '<a class="btn btn-primary btn-pill" href="%s/releases/latest" target="_blank" rel="noopener">下载安装包（Windows）↓</a>'
+           '<a class="btn btn-primary btn-pill" href="install/Zhaocaimao-Duty-Setup.exe" download>下载安装包（Windows）↓</a>'
+           '<a class="btn btn-ghost btn-pill" href="%s/releases/latest" target="_blank" rel="noopener">GitHub 下载页 ↗</a>'
            '<a class="btn btn-ghost btn-pill" href="%s" target="_blank" rel="noopener">源码仓库 ↗</a>'
            '</div>\n            <div class="plaza-hero-stats"' % (REPO, REPO), "own hero cta")
 
