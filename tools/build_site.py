@@ -208,7 +208,7 @@ html = cut_block(html, '<div class="support-douyin-drawer" id="support-douyin-dr
 html = rep(html, '<span>© 2026 KuroCat · <a href="https://kurocat.org/">kurocat.org</a></span>',
            '<span>© 2026 赵财猫值班</span>', "footer left")
 html = rep(html, '<span data-i18n="footer.note">唯一官方站点 kurocat.org · 谨防仿冒站 kurocat.net</span>',
-           '<span>本站为自制技能广场 · 技能内容来自 KuroCat 开源社区，遵循 MIT 许可</span>', "footer note")
+           '<span>本站为自建技能广场 · 技能内容来自 <a href="https://github.com/qianyiai/KuroCat" target="_blank" rel="noopener">KuroCat</a>（MIT）· 源码与安装包见 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a></span>', "footer note")
 
 # ---------- 安装说明弹窗 ----------
 html = rep(html, '<h3 data-i18n="howto.title">如何在 KuroCat 中安装技能</h3>',
@@ -229,6 +229,23 @@ html = rep(html, '<a class="btn btn-primary btn-pill" href="https://kurocat.org/
            '', "howto dl button")
 html = rep(html, '<button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok" data-i18n="howto.okBtn">我知道了</button>',
            '<button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok">我知道了</button>', "howto ok btn")
+
+# ---------- 自己的仓库入口：下载安装包 + 源码 ----------
+REPO = "https://github.com/wuzihan1599/wumao-duty"
+html = rep(html, '<div class="plaza-hero-stats"',
+           '<div class="wumao-cta">'
+           '<a class="btn btn-primary btn-pill" href="%s/releases/latest" target="_blank" rel="noopener">下载安装包（Windows）↓</a>'
+           '<a class="btn btn-ghost btn-pill" href="%s" target="_blank" rel="noopener">源码仓库 ↗</a>'
+           '</div>\n            <div class="plaza-hero-stats"' % (REPO, REPO), "own hero cta")
+
+# 把「技能投稿」里的上游仓库地址换成自己的仓库
+for _old, _new, _lbl in (
+        ("https://cnb.cool/kurocat/KuroCat-Skills/-/pulls", REPO + "/pulls", "submit cnb pr"),
+        ("https://cnb.cool/kurocat/KuroCat-Skills/-/issues", REPO + "/issues", "submit cnb issue"),
+        ("https://github.com/qianyiai/KuroCat-Skills/pulls", REPO + "/pulls", "submit gh pr"),
+        ("https://cnb.cool/kurocat/KuroCat-Skills/-/tree/main/skills/daily-typing-report",
+         REPO + "/blob/main/README.md", "submit sample")):
+    html = rep(html, _old, _new, _lbl)
 
 # ---------- 删掉阿里/千问推广侧边栏 + Cloudflare 统计 ----------
 html = cut_block(html, '<aside class="aliyun-edge-drawer unified-edge-drawer"', "aside", "aliyun drawer")
@@ -264,7 +281,9 @@ if os.path.exists(os.path.join(SRC_ASSETS, "support-kurocat.webp")):
     shutil.copyfile(os.path.join(SRC_ASSETS, "support-kurocat.webp"), os.path.join(ASSETS, "support-kurocat.webp"))
 
 with open(os.path.join(ASSETS, "site.css"), "w", encoding="utf-8", newline="\n") as f:
-    f.write("/* 赵财猫值班 站点覆盖样式 */\n#plaza-piano-cat{display:none!important}\n")
+    f.write("/* 赵财猫值班 站点覆盖样式 */\n#plaza-piano-cat{display:none!important}\n"
+            ".wumao-cta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}\n"
+            ".wumao-cta .btn{white-space:nowrap}\n")
 
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:
