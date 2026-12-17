@@ -384,6 +384,14 @@ with open(os.path.join(ASSETS, "site.css"), "w", encoding="utf-8", newline="\n")
 # ---------- 站点去第三方化：文案、链接、署名全部改成自己的 ----------
 report += debrand.run(SITE)
 
+# 首屏「registry.json · N 个技能」里的 N 按实际条数回填（上游写的 54 是含隐藏条目的）
+_idx = os.path.join(SITE, "index.html")
+_html = open(_idx, encoding="utf-8").read()
+_n_skills = len((json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8")).get("skills") or []))
+_html, _n_cnt = re.subn(r"(registry\.json · )\d+( 个技能)", r"\g<1>%d\g<2>" % _n_skills, _html)
+open(_idx, "w", encoding="utf-8", newline="\n").write(_html)
+report.append(("registry count label", _n_cnt, 1, "OK" if _n_cnt else "!! CHECK"))
+
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:
     print("%-22s %6d %6d  %s" % (label, n, e, st))
