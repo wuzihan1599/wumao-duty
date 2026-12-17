@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "repoUrl": "https://github.com/qianyiai/KuroCat-Skills",
- "cnbMirrorUrl": "https://cnb.cool/kurocat/KuroCat-Skills",
+ "repoUrl": "https://github.com/qianyiai/wumao-duty",
+ "cnbMirrorUrl": "https://cnb.cool/kurocat/wumao-duty",
  "skills": [
   {
    "schemaVersion": 1,
@@ -92,7 +92,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-aquarium",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-aquarium",
    "window": {
     "width": 500,
     "height": 780,
@@ -176,7 +176,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-band",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-band",
    "window": {
     "width": 500,
     "height": 840,
@@ -235,7 +235,7 @@
     "file.local",
     "activity.daily_stats"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-bianzhong",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-bianzhong",
    "window": {
     "width": 1152,
     "height": 708,
@@ -294,7 +294,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-billiards",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-billiards",
    "window": {
     "width": 580,
     "height": 780,
@@ -376,7 +376,7 @@
     "pet.snapshot",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-cafe",
    "window": {
     "width": 460,
     "height": 640,
@@ -509,7 +509,7 @@
     "ru-RU": "100% локально и офлайн: для расчёта монет читаются только обезличенные почасовые суммы нажатий, без доступа к символам, полям паролей и заголовкам окон; прогресс хранится в локальном изолированном хранилище (<64 КБ), сетевых запросов нет.",
     "de-DE": "100% lokal & offline: zur Berechnung der Münzen werden nur anonymisierte stündliche Tastensummen gelesen, kein Zugriff auf Zeichen, Passwortfelder oder Fenstertitel; Fortschritt liegt im lokalen isolierten Speicher (<64 KB), keine Netzwerkanfragen."
    },
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-card-gacha",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-card-gacha",
    "sourcePath": "skills/cat-card-gacha",
    "packFile": "packs/cat-card-gacha@1.2.0.kcskill.json",
    "packSha256": "34c02ee05500ca5ebd18373b9b7c2f46c97ea020d977300821559cbcba48fdf7",
@@ -541,7 +541,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-catch-duck",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-catch-duck",
    "window": {
     "width": 480,
     "height": 760,
@@ -622,7 +622,7 @@
     "pet.meta",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-christmas-tree",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-christmas-tree",
    "window": {
     "width": 460,
     "height": 640,
@@ -704,7 +704,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cook-pot",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-cook-pot",
    "window": {
     "width": 480,
     "height": 760,
@@ -760,7 +760,7 @@
    "packFile": "packs/cat-cook-pot@1.1.0.kcskill.json",
    "packSha256": "6e63dd687fe593cd72ba29fe5a84ac7aee05c79977b2107438964085af094992",
    "packBytes": 100301,
-   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"KuroCat 猫猫小厨神\">\n  <defs>\n    <linearGradient id=\"potBody\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFB877\"/>\n      <stop offset=\"1\" stop-color=\"#F0864A\"/>\n    </linearGradient>\n    <linearGradient id=\"bgWarm\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFF6E9\"/>\n      <stop offset=\"1\" stop-color=\"#FFE6CE\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx=\"16\" fill=\"url(#bgWarm)\"/>\n  <!-- steam -->\n  <path d=\"M25 17c0-3 3-3.5 3-6.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M33 16c0-3.5 3.5-4 3.5-7.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M40 18c0-2.5 2.5-3 2.5-5.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <!-- cat ears on pot -->\n  <path d=\"M16 26l2-8 7 5z\" fill=\"#F0864A\"/>\n  <path d=\"M48 26l-2-8-7 5z\" fill=\"#F0864A\"/>\n  <!-- pot body -->\n  <rect x=\"10\" y=\"24\" width=\"44\" height=\"27\" rx=\"9\" fill=\"url(#potBody)\"/>\n  <!-- lid rim -->\n  <rect x=\"13\" y=\"24\" width=\"38\" height=\"6\" rx=\"3\" fill=\"#FFD9B0\"/>\n  <!-- cat face on pot -->\n  <circle cx=\"26\" cy=\"38\" r=\"2.4\" fill=\"#4A3A2E\"/>\n  <circle cx=\"38\" cy=\"38\" r=\"2.4\" fill=\"#4A3A2E\"/>\n  <path d=\"M29 43q3 3 6 0\" fill=\"none\" stroke=\"#4A3A2E\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <circle cx=\"21\" cy=\"42\" r=\"2\" fill=\"#FF9F8E\" opacity=\"0.75\"/>\n  <circle cx=\"43\" cy=\"42\" r=\"2\" fill=\"#FF9F8E\" opacity=\"0.75\"/>\n  <!-- handles -->\n  <path d=\"M6 32c-4 0-4 8 0 8\" fill=\"none\" stroke=\"#E0763A\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <path d=\"M58 32c4 0 4 8 0 8\" fill=\"none\" stroke=\"#E0763A\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <!-- paw plate -->\n  <ellipse cx=\"32\" cy=\"55\" rx=\"9\" ry=\"2.6\" fill=\"#E8C6A6\" opacity=\"0.6\"/>\n</svg>"
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"赵财猫值班 猫猫小厨神\">\n  <defs>\n    <linearGradient id=\"potBody\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFB877\"/>\n      <stop offset=\"1\" stop-color=\"#F0864A\"/>\n    </linearGradient>\n    <linearGradient id=\"bgWarm\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFF6E9\"/>\n      <stop offset=\"1\" stop-color=\"#FFE6CE\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx=\"16\" fill=\"url(#bgWarm)\"/>\n  <!-- steam -->\n  <path d=\"M25 17c0-3 3-3.5 3-6.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M33 16c0-3.5 3.5-4 3.5-7.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M40 18c0-2.5 2.5-3 2.5-5.5\" fill=\"none\" stroke=\"#E8C6A6\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <!-- cat ears on pot -->\n  <path d=\"M16 26l2-8 7 5z\" fill=\"#F0864A\"/>\n  <path d=\"M48 26l-2-8-7 5z\" fill=\"#F0864A\"/>\n  <!-- pot body -->\n  <rect x=\"10\" y=\"24\" width=\"44\" height=\"27\" rx=\"9\" fill=\"url(#potBody)\"/>\n  <!-- lid rim -->\n  <rect x=\"13\" y=\"24\" width=\"38\" height=\"6\" rx=\"3\" fill=\"#FFD9B0\"/>\n  <!-- cat face on pot -->\n  <circle cx=\"26\" cy=\"38\" r=\"2.4\" fill=\"#4A3A2E\"/>\n  <circle cx=\"38\" cy=\"38\" r=\"2.4\" fill=\"#4A3A2E\"/>\n  <path d=\"M29 43q3 3 6 0\" fill=\"none\" stroke=\"#4A3A2E\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <circle cx=\"21\" cy=\"42\" r=\"2\" fill=\"#FF9F8E\" opacity=\"0.75\"/>\n  <circle cx=\"43\" cy=\"42\" r=\"2\" fill=\"#FF9F8E\" opacity=\"0.75\"/>\n  <!-- handles -->\n  <path d=\"M6 32c-4 0-4 8 0 8\" fill=\"none\" stroke=\"#E0763A\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <path d=\"M58 32c4 0 4 8 0 8\" fill=\"none\" stroke=\"#E0763A\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <!-- paw plate -->\n  <ellipse cx=\"32\" cy=\"55\" rx=\"9\" ry=\"2.6\" fill=\"#E8C6A6\" opacity=\"0.6\"/>\n</svg>"
   },
   {
    "schemaVersion": 1,
@@ -808,7 +808,7 @@
     "zh-TW": "在本機離線產生結果，無權限申請，不收集或儲存資料。",
     "en-US": "Results are generated offline. No permissions, data collection, or storage."
    },
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-divination",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-divination",
    "sourcePath": "skills/cat-divination",
    "packFile": "packs/cat-divination@1.0.0.kcskill.json",
    "packSha256": "60fbc7f66bb1a5d2fac92bac9232e635ad39c52d7e38e60ad43e8073654445fd",
@@ -841,7 +841,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-farm",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-farm",
    "window": {
     "width": 460,
     "height": 760,
@@ -923,7 +923,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-gomoku",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-gomoku",
    "window": {
     "width": 560,
     "height": 780,
@@ -1006,7 +1006,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-gym",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-gym",
    "window": {
     "width": 420,
     "height": 780,
@@ -1069,7 +1069,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-memo",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-memo",
    "window": {
     "width": 540,
     "height": 780,
@@ -1154,7 +1154,7 @@
     "image.export",
     "system.status"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-profile-card",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-profile-card",
    "window": {
     "width": 480,
     "height": 820,
@@ -1236,7 +1236,7 @@
     "pet.meta",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-racing",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-racing",
    "window": {
     "width": 920,
     "height": 660,
@@ -1252,7 +1252,7 @@
    "tagline": {
     "zh-CN": "让你的桌宠坐上小赛车，跑遍海湾、樱山和夜城。",
     "zh-TW": "讓你的桌寵坐上小賽車，跑遍海灣、櫻山和夜城。",
-    "en-US": "Put your own KuroCat behind the wheel, from the sunny bay to the neon city."
+    "en-US": "Put your own 赵财猫值班 behind the wheel, from the sunny bay to the neon city."
    },
    "description": {
     "zh-CN": "当前桌宠自动上车，支持内置及自定义猫咪的 2D、3D 形象。挑选赛车和原创配乐，与五位车手竞速。沿弯道收集小鱼，踩过加速带，在直道冲刺。支持键盘和屏幕按钮，按赛道、模式与圈数保存纪录，计时赛可与个人最佳影车同跑。",
@@ -1316,7 +1316,7 @@
     "zh-TW": "遊戲在本機離線執行，無權限申請，不收集或儲存資料。",
     "en-US": "The game runs offline and requests no permissions. It collects and stores no data."
    },
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-rock-paper-scissors",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-rock-paper-scissors",
    "sourcePath": "skills/cat-rock-paper-scissors",
    "packFile": "packs/cat-rock-paper-scissors@1.0.0.kcskill.json",
    "packSha256": "84dcd886a317c3185ba6c6360ecb403245f2cbaa64a5a1beab27b2cf4cffbd32",
@@ -1348,7 +1348,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-sticky-notes",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-sticky-notes",
    "window": {
     "width": 460,
     "height": 720,
@@ -1407,7 +1407,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-tail-bartender",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-tail-bartender",
    "window": {
     "width": 480,
     "height": 860,
@@ -1471,7 +1471,7 @@
     "image.export",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-vitals",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cat-vitals",
    "window": {
     "width": 480,
     "height": 720,
@@ -1550,7 +1550,7 @@
    "permissions": [
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/clock-out-ritual",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/clock-out-ritual",
    "window": {
     "width": 480,
     "height": 800,
@@ -1606,7 +1606,7 @@
    "packFile": "packs/clock-out-ritual@1.0.0.kcskill.json",
    "packSha256": "350d6b7f53855d1c4f77919d9a052648ad5172e283509363a8f5ea8da4216829",
    "packBytes": 102942,
-   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"KuroCat clock-out ritual icon\">\n  <rect width=\"64\" height=\"64\" fill=\"#171128\" />\n  <rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" fill=\"#1e1836\" />\n  <rect x=\"4\" y=\"4\" width=\"56\" height=\"2\" fill=\"#3a2c5c\" />\n  <rect x=\"4\" y=\"58\" width=\"56\" height=\"2\" fill=\"#3a2c5c\" />\n  <rect x=\"4\" y=\"4\" width=\"2\" height=\"56\" fill=\"#3a2c5c\" />\n  <rect x=\"58\" y=\"4\" width=\"2\" height=\"56\" fill=\"#3a2c5c\" />\n  <rect x=\"18\" y=\"13\" width=\"6\" height=\"7\" fill=\"#0e0b18\" />\n  <rect x=\"40\" y=\"13\" width=\"6\" height=\"7\" fill=\"#0e0b18\" />\n  <rect x=\"18\" y=\"18\" width=\"28\" height=\"24\" fill=\"#0e0b18\" />\n  <rect x=\"24\" y=\"20\" width=\"4\" height=\"2\" fill=\"#2a2140\" />\n  <rect x=\"36\" y=\"20\" width=\"4\" height=\"2\" fill=\"#2a2140\" />\n  <rect x=\"22\" y=\"27\" width=\"6\" height=\"2\" fill=\"#7ee0c0\" />\n  <rect x=\"36\" y=\"27\" width=\"6\" height=\"2\" fill=\"#7ee0c0\" />\n  <rect x=\"28\" y=\"33\" width=\"8\" height=\"3\" fill=\"#3a2c5c\" />\n  <rect x=\"8\" y=\"40\" width=\"48\" height=\"14\" fill=\"#f2b544\" />\n  <rect x=\"8\" y=\"44\" width=\"48\" height=\"3\" fill=\"#c98c2a\" />\n  <rect x=\"8\" y=\"50\" width=\"48\" height=\"2\" fill=\"#ffd27a\" />\n  <rect x=\"8\" y=\"54\" width=\"48\" height=\"2\" fill=\"#8b5cf6\" />\n  <rect x=\"46\" y=\"8\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n  <rect x=\"51\" y=\"12\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n  <rect x=\"55\" y=\"16\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n</svg>"
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" shape-rendering=\"crispEdges\" role=\"img\" aria-label=\"赵财猫值班 clock-out ritual icon\">\n  <rect width=\"64\" height=\"64\" fill=\"#171128\" />\n  <rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" fill=\"#1e1836\" />\n  <rect x=\"4\" y=\"4\" width=\"56\" height=\"2\" fill=\"#3a2c5c\" />\n  <rect x=\"4\" y=\"58\" width=\"56\" height=\"2\" fill=\"#3a2c5c\" />\n  <rect x=\"4\" y=\"4\" width=\"2\" height=\"56\" fill=\"#3a2c5c\" />\n  <rect x=\"58\" y=\"4\" width=\"2\" height=\"56\" fill=\"#3a2c5c\" />\n  <rect x=\"18\" y=\"13\" width=\"6\" height=\"7\" fill=\"#0e0b18\" />\n  <rect x=\"40\" y=\"13\" width=\"6\" height=\"7\" fill=\"#0e0b18\" />\n  <rect x=\"18\" y=\"18\" width=\"28\" height=\"24\" fill=\"#0e0b18\" />\n  <rect x=\"24\" y=\"20\" width=\"4\" height=\"2\" fill=\"#2a2140\" />\n  <rect x=\"36\" y=\"20\" width=\"4\" height=\"2\" fill=\"#2a2140\" />\n  <rect x=\"22\" y=\"27\" width=\"6\" height=\"2\" fill=\"#7ee0c0\" />\n  <rect x=\"36\" y=\"27\" width=\"6\" height=\"2\" fill=\"#7ee0c0\" />\n  <rect x=\"28\" y=\"33\" width=\"8\" height=\"3\" fill=\"#3a2c5c\" />\n  <rect x=\"8\" y=\"40\" width=\"48\" height=\"14\" fill=\"#f2b544\" />\n  <rect x=\"8\" y=\"44\" width=\"48\" height=\"3\" fill=\"#c98c2a\" />\n  <rect x=\"8\" y=\"50\" width=\"48\" height=\"2\" fill=\"#ffd27a\" />\n  <rect x=\"8\" y=\"54\" width=\"48\" height=\"2\" fill=\"#8b5cf6\" />\n  <rect x=\"46\" y=\"8\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n  <rect x=\"51\" y=\"12\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n  <rect x=\"55\" y=\"16\" width=\"3\" height=\"3\" fill=\"#a78bfa\" />\n</svg>"
   },
   {
    "schemaVersion": 1,
@@ -1628,7 +1628,7 @@
     "activity.daily_stats",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cyber-wooden-fish",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/cyber-wooden-fish",
    "window": {
     "width": 540,
     "height": 940,
@@ -1647,13 +1647,13 @@
     "en-US": "Keys and clicks both count — off-work countdown, lunch-aware pay, merit diary, and cultivation from Qi Refining to Dao Ancestor on one page."
    },
    "description": {
-    "zh-CN": "打开赛博木鱼，键盘和鼠标都会记一笔功德。今日总结显示按键、鼠标和今日功德；底部有可设置上班/下班/午休/时薪的下班倒计时与工资计算器，以及可按最近/排行查看、点击日期看明细的功德日记。今日成就已移除，所有小阶段并入当前修为：从炼气、筑基、结丹、元婴、化神、炼虚、合体、大乘、渡劫、真仙、金仙、太乙、大罗到道祖，共 14 个境界；每境一层到圆满 10 个小阶段，共 140 重。10,000 次入筑基、50,000 次结丹、150,000 次元婴……最终 10,000,000 次道祖。进度条带 14 个境界节点，累计永不清零。只读取 KuroCat 脱敏后的按键/点击数字总次数，绝不记录内容，零网络请求；技能启用后窗口关闭也会在后台计数，下次打开自动补齐。",
-    "zh-TW": "打開賽博木魚，鍵盤和滑鼠都會記一筆功德。今日總結顯示按鍵、滑鼠和今日功德；底部有可設定上班/下班/午休/時薪的下班倒數與工資計算器，以及可按最近/排行查看、點擊日期看明細的功德日記。今日成就已移除，所有小階段併入當前修為：從煉氣、築基、結丹、元嬰、化神、煉虛、合體、大乘、渡劫、真仙、金仙、太乙、大羅到道祖，共 14 個境界；每境一層到圓滿 10 個小階段，共 140 重。10,000 次入築基、50,000 次結丹、150,000 次元嬰……最終 10,000,000 次道祖。進度條帶 14 個境界節點，累計永不清零。只讀取 KuroCat 脫敏後的按鍵/點擊數字總次數，絕不記錄內容，零網路請求；技能啟用後視窗關閉也會在後台計數，下次打開自動補齊。",
+    "zh-CN": "打开赛博木鱼，键盘和鼠标都会记一笔功德。今日总结显示按键、鼠标和今日功德；底部有可设置上班/下班/午休/时薪的下班倒计时与工资计算器，以及可按最近/排行查看、点击日期看明细的功德日记。今日成就已移除，所有小阶段并入当前修为：从炼气、筑基、结丹、元婴、化神、炼虚、合体、大乘、渡劫、真仙、金仙、太乙、大罗到道祖，共 14 个境界；每境一层到圆满 10 个小阶段，共 140 重。10,000 次入筑基、50,000 次结丹、150,000 次元婴……最终 10,000,000 次道祖。进度条带 14 个境界节点，累计永不清零。只读取 赵财猫值班 脱敏后的按键/点击数字总次数，绝不记录内容，零网络请求；技能启用后窗口关闭也会在后台计数，下次打开自动补齐。",
+    "zh-TW": "打開賽博木魚，鍵盤和滑鼠都會記一筆功德。今日總結顯示按鍵、滑鼠和今日功德；底部有可設定上班/下班/午休/時薪的下班倒數與工資計算器，以及可按最近/排行查看、點擊日期看明細的功德日記。今日成就已移除，所有小階段併入當前修為：從煉氣、築基、結丹、元嬰、化神、煉虛、合體、大乘、渡劫、真仙、金仙、太乙、大羅到道祖，共 14 個境界；每境一層到圓滿 10 個小階段，共 140 重。10,000 次入築基、50,000 次結丹、150,000 次元嬰……最終 10,000,000 次道祖。進度條帶 14 個境界節點，累計永不清零。只讀取 赵财猫值班 脫敏後的按鍵/點擊數字總次數，絕不記錄內容，零網路請求；技能啟用後視窗關閉也會在後台計數，下次打開自動補齊。",
     "en-US": "Open Cyber Wooden Fish and every key press and mouse click earns one tap. Today’s summary shows keys, clicks, and today’s merit; below it are a configurable off-work countdown and lunch-aware pay calculator, plus a merit diary with recent/ranking views and per-day details. Daily achievements are gone: every stage now belongs to cumulative cultivation, from Qi Refining and Foundation through Core Formation, Nascent Soul, Deity Transformation, Void Refinement, Body Integration, Mahayana, Tribulation, True Immortal, Golden Immortal, Taiyi, and Daluo to Dao Ancestor — 14 realms, each with 10 stages for 140 total. 10,000 taps reaches Foundation; 50,000 reaches Core Formation; 150,000 reaches Nascent Soul; the final 10,000,000 reaches Dao Ancestor. The progress bar marks all 14 realms, and cumulative merit never resets. Only anonymized numeric key/click totals are read — never content, zero network requests. Once enabled, counting continues in the background even when the window is closed and catches up next time."
    },
    "privacyNote": {
-    "zh-CN": "100% 纯本地离线：只读取 KuroCat 脱敏后的按键与点击数字总次数，不接触按键字符、密码框或窗口标题；累计与偏好仅写入 64 KB 隔离存储，零网络请求。",
-    "zh-TW": "100% 純本地離線：只讀取 KuroCat 脫敏後的按鍵與點擊數字總次數，不接觸按鍵字元、密碼框或視窗標題；累計與偏好僅寫入 64 KB 隔離儲存，零網路請求。",
+    "zh-CN": "100% 纯本地离线：只读取 赵财猫值班 脱敏后的按键与点击数字总次数，不接触按键字符、密码框或窗口标题；累计与偏好仅写入 64 KB 隔离存储，零网络请求。",
+    "zh-TW": "100% 純本地離線：只讀取 赵财猫值班 脫敏後的按鍵與點擊數字總次數，不接觸按鍵字元、密碼框或視窗標題；累計與偏好僅寫入 64 KB 隔離儲存，零網路請求。",
     "en-US": "100% local and offline: only anonymized numeric key and click totals are read; no key characters, password fields, or window titles are touched. Lifetime merit and preferences stay in the 64 KB sandbox storage, with zero network requests."
    },
    "sourcePath": "skills/cyber-wooden-fish",
@@ -1689,7 +1689,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/daily-typing-report",
    "window": {
     "width": 500,
     "height": 760,
@@ -1772,7 +1772,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/duck-ask-catch",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/duck-ask-catch",
    "window": {
     "width": 480,
     "height": 720,
@@ -1854,7 +1854,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/fidget-spinner",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/fidget-spinner",
    "window": {
     "width": 500,
     "height": 720,
@@ -1967,7 +1967,7 @@
     "en-US": "100% local & offline: no keystroke-statistics permission, no key contents, window titles or password fields touched; coins and scores live only in isolated local storage with zero network requests; no ads, tips, or paid prompts.",
     "ja-JP": "完全ローカル・オフライン：キー統計権限は要求せず、入力内容・ウィンドウタイトル・パスワード欄に触れません。コインと成績は隔離ローカルストレージのみ、通信ゼロ。広告・投げ銭・課金誘導なし。"
    },
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/fish-pond",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/fish-pond",
    "sourcePath": "skills/fish-pond",
    "packFile": "packs/fish-pond@1.0.0.kcskill.json",
    "packSha256": "0a57cab1d03a20731176556baca435a125a13238fad501743a329202d6e51874",
@@ -1999,7 +1999,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/hydration-reminder",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/hydration-reminder",
    "window": {
     "width": 420,
     "height": 800,
@@ -2016,8 +2016,8 @@
     "en-US": "20 drink types, volume tracking, water & stretch reminders, dark theme — with your cat"
    },
    "description": {
-    "zh-CN": "一个轻量的本地喝水记录与健康提醒助手：内置 20 种饮品与自定义容量（100–500ml）、每日饮水目标（可按体重估算）、浅色/深色主题与高清分享图导出。v1.1.0 全面适配 KuroCat v5.2.5 底部 Skill Dock 与后台托管提醒：猫旁小条常驻饮水发光进度条与免开窗一键「+1」记杯按钮（点一下直接记 250ml 并触发小猫开心与达标气泡），同时注册宿主后台「定时喝水（interval）」与「连续专注久坐起身（focus_streak）」双提醒，关掉大窗口照常在工作时段内喊你喝水和拉伸！全部数据只存本机隔离存储，纯离线零联网、不读取任何按键内容。",
-    "en-US": "A lightweight local hydration tracker and wellness reminder with 20 drink types, custom volumes (100–500ml), weight-based daily goals, dark/light themes, and HD share card export. Version 1.1.0 upgrades for KuroCat v5.2.5 Skill Dock & background reminders: a glowing hydration progress bar plus a window-closed '+1' quick button right beside your cat logs 250ml in one click (with live pet cheers & goal bubble), while host-managed interval (drink) and focus-streak (stand & stretch) reminders keep working during your set work hours even after closing the window. 100% local & offline."
+    "zh-CN": "一个轻量的本地喝水记录与健康提醒助手：内置 20 种饮品与自定义容量（100–500ml）、每日饮水目标（可按体重估算）、浅色/深色主题与高清分享图导出。v1.1.0 全面适配 本客户端 v5.2.5 底部 Skill Dock 与后台托管提醒：猫旁小条常驻饮水发光进度条与免开窗一键「+1」记杯按钮（点一下直接记 250ml 并触发小猫开心与达标气泡），同时注册宿主后台「定时喝水（interval）」与「连续专注久坐起身（focus_streak）」双提醒，关掉大窗口照常在工作时段内喊你喝水和拉伸！全部数据只存本机隔离存储，纯离线零联网、不读取任何按键内容。",
+    "en-US": "A lightweight local hydration tracker and wellness reminder with 20 drink types, custom volumes (100–500ml), weight-based daily goals, dark/light themes, and HD share card export. Version 1.1.0 upgrades for 本客户端 v5.2.5 Skill Dock & background reminders: a glowing hydration progress bar plus a window-closed '+1' quick button right beside your cat logs 250ml in one click (with live pet cheers & goal bubble), while host-managed interval (drink) and focus-streak (stand & stretch) reminders keep working during your set work hours even after closing the window. 100% local & offline."
    },
    "privacyNote": {
     "zh-CN": "100% 纯本地离线：仅保存提醒间隔、工作时段、主题与今日饮水/起身数字，猫的截图只在面板内显示、不落盘也不上传；不联网、不读取任何按键或窗口信息。",
@@ -2054,7 +2054,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/idle-cat-quest",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/idle-cat-quest",
    "window": {
     "width": 480,
     "height": 760,
@@ -2139,7 +2139,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/key-badges",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/key-badges",
    "window": {
     "width": 560,
     "height": 780,
@@ -2220,7 +2220,7 @@
     "pet.snapshot",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/kitty-memo",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/kitty-memo",
    "window": {
     "width": 420,
     "height": 760,
@@ -2280,7 +2280,7 @@
     "image.export",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/live-typing-speed",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/live-typing-speed",
    "window": {
     "width": 520,
     "height": 780,
@@ -2360,7 +2360,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/luck-draw-poetry",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/luck-draw-poetry",
    "window": {
     "width": 440,
     "height": 540,
@@ -2419,7 +2419,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/lucky-paw",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/lucky-paw",
    "window": {
     "width": 470,
     "height": 720,
@@ -2502,7 +2502,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/mimi-garden",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/mimi-garden",
    "window": {
     "width": 480,
     "height": 760,
@@ -2582,7 +2582,7 @@
     "pet.snapshot",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/pay-ticker",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/pay-ticker",
    "window": {
     "width": 420,
     "height": 560,
@@ -2661,7 +2661,7 @@
    "permissions": [
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/pixel-ball-breaker",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/pixel-ball-breaker",
    "window": {
     "width": 460,
     "height": 730,
@@ -2687,10 +2687,10 @@
     "ja-JP": "8-bit ブロック崩し · ステージなしの無限落下 + XP レベルアップの 3 択強化 + 6 種の特殊ブロック + 6 種のボール特性 + スコアで解放される 6 種の発射台"
    },
    "description": {
-    "zh-CN": "一个塞进桌宠窗口里的 8-bit 像素弹球消块小游戏。每回合选一个角度，小球依次从炮口打出去，在方块墙之间反复弹射，每撞一下把方块数字削掉「伤害 ×N」点，归零即炸开。这版没有关卡：小球全部回收后，没被消灭的方块整排下降 1 格、顶上补一行新方块，一直循环到方块压到底线为止，方块数字每下降 5 格整体翻倍（1-10 → 5-20 → 15-40 …）。为了降低开局压力，墙上每行会混进 1–2 个特殊方块：● 加 1 颗球、× 伤害 +1、✦ 经验 +25、↺ 存一次「方阵上移」（最多存 2 次，点炮位旁的上移键主动放）、♥ 护盾 +1（上限 1，压线时自动顶掉一次）、◎ 溅射 +2。每击碎 1 格 +1 经验，攒满就升级、全场暂停，从三个词条里挑一个：伤害 +2、球数 +1、穿透 +1、暴击 +2、体积 +1、分裂 +1、溅射 +1、赏金 +1，升级所需经验 = 10 × 当前等级。球属性里穿透最多 3 级、其余无上限，本局累积、失败清空。6 种发射器全部按分数解锁（20,000 / 80,000 / 250,000 / 600,000 / 1,200,000）：标准、扇形、克隆、单向挡板、镜像、连发重炮，一律一颗接一颗依次出手、不齐射，窗口顶部随时切换。全程鼠标/触控瞄准，点击或 Space 发射；炮台整体挪到虚线下方，旁边有一块会明暗闪动的装饰操控钮（纯装饰，按了什么也不会发生）和一只像素小黑猫：眼睛跟着瞄准角度瞟、每三秒眨一次、尾巴一直甩，你一发射它就抬起前爪朝炮口拍一下，球回收时跑过去捞，全清时眯眼笑、失败时耷拉眼。在 KuroCat v5.2.4+ 上还会把「累计下降格数 / 剩余球数 / 距失败格数」实时挂到桌宠旁的 Skill Dock 小条上，点一下就能回到游戏。最高分、解锁进度与音效开关只写进本技能自己的隔离存储，零网络请求、零广告、零收费，100% 纯本地离线沙箱运行。",
-    "zh-TW": "一個塞進桌寵視窗裡的 8-bit 像素彈球消塊小遊戲。每回合選一個角度，小球依次從砲口打出去，在方塊牆之間反覆彈射，每撞一下把方塊數字削掉「傷害 ×N」點，歸零即炸開。這版沒有關卡：小球全部回收後，沒被消滅的方塊整排下降 1 格、頂上補一行新方塊，一直循環到方塊壓到底線為止，方塊數字每下降 5 格整體翻倍（1-10 → 5-20 → 15-40 …）。為了降低開局壓力，牆上每行會混進 1–2 個特殊方塊：● 加 1 顆球、× 傷害 +1、✦ 經驗 +25、↺ 存一次「方陣上移」（最多存 2 次，點砲位旁的上移鍵主動放）、♥ 護盾 +1（上限 1，壓線時自動頂掉一次）、◎ 濺射 +2。每擊碎 1 格 +1 經驗，攢滿就升級、全場暫停，從三個詞條裡挑一個：傷害 +2、球數 +1、貫穿 +1、爆擊 +2、體積 +1、分裂 +1、濺射 +1、賞金 +1，升級所需經驗 = 10 × 當前等級。球屬性中貫穿最多 3 級、其餘無上限，本局累積、失敗清空。6 種發射器全部按分數解鎖（20,000 / 80,000 / 250,000 / 600,000 / 1,200,000）：標準、扇形、克隆、單向擋板、鏡像、連發重砲，一律一顆接一顆依次出手、不齊射，視窗頂部隨時切換。全程滑鼠/觸控瞄準，點擊或 Space 發射；砲台整體移到虛線下方，旁邊有一塊會明暗閃動的裝飾操控鈕與一隻像素小黑貓：眼睛跟著瞄準角度瞟、每三秒眨一次、尾巴一直甩，你一發射牠就抬起前爪朝砲口拍一下，球回收時跑過去撈，全清時瞇眼笑、失敗時垂眼。KuroCat v5.2.4+ 上會把「累計下降格數 / 剩餘球數 / 距失敗格數」即時掛到桌寵旁的 Skill Dock 小條。最高分、解鎖進度與音效開關只寫入本技能的隔離儲存，零網路、零廣告、100% 純本地離線。",
-    "en-US": "An 8-bit brick breaker living inside your desktop pet's window. Each turn you pick one launch angle and the balls leave the barrel one after another, ricocheting off the block wall and shaving 'damage x N' off every block's number; a block pops the moment its number hits zero. There are no levels here: once every ball is collected the surviving blocks drop one row and a fresh row slides in on top, looping until the wall reaches the bottom line, and block numbers double every 5 rows descended (1-10 → 5-20 → 15-40 ...). To keep the opening gentle, every row hides one or two special blocks: ● +1 ball, × +1 damage, ✦ +25 XP, ↺ store one wall-lift (max 2, release it with the LIFT button beside the turret), ♥ +1 shield (max 1, auto-saves you once at the line) and ◎ +2 splash. Every broken block gives 1 XP; when the bar fills the whole board pauses and you pick one of three cards — Damage +2, Ball +1, Pierce +1, Crit +2, Size +1, Split +1, Splash +1 or Bounty +1 (XP needed = 10 × current level). Pierce caps at 3, everything else stacks without limit, and perks last until the run ends. All six turrets unlock purely by score (20,000 / 80,000 / 250,000 / 600,000 / 1,200,000): Classic, Fan, Clone, Bumper, Mirror and Heavy, every one of them firing a single ball at a time, switchable from the chip bar on top. Aim with mouse or touch, click or press Space to fire. The turret now sits below the dashed line, next to a blinking decorative control knob that does absolutely nothing, and the pixel black cat: its eyes track the aim angle, it blinks every few seconds, its tail keeps swishing, it raises a paw toward the muzzle every time you fire, dashes over to scoop returned balls, squints happily on a board clear and droops when the run ends. On KuroCat v5.2.4+ the rows descended, ball count and rows-to-defeat distance ride along in the cat-side Skill Dock chip. High score, unlocks and sound preference stay in this skill's own isolated storage: zero network, zero ads, zero payment, 100% local and offline.",
-    "ja-JP": "デスクトップペットのウィンドウに収まった 8-bit ブロック崩し。毎ターン角度をひとつ選ぶと、ボールが砲口から 1 球ずつ打ち出され、ブロックの壁で反射しながら数字を「ダメージ ×N」ずつ削り、0 になったブロックは弾けます。このバージョンにステージはありません。全ボール回収後に残ったブロックが 1 段下がり、上にもっと大きな数字の列が入り、壁が下限に届くまでループします。数字は落下 5 段ごとに倍増（1-10 → 5-20 → 15-40 …）。序盤を軽くするため、各行に 1〜2 個の特殊ブロックが混ざります：● ボール +1、× ダメージ +1、✦ 経験値 +25、↺ 「壁押し上げ」を 1 回ストック（最大 2 回、砲台横の LIFT ボタンで発動）、♥ シールド +1（上限 1、下限で 1 回だけ自動救済）、◎ 拡散 +2。ブロックを 1 個壊すごとに経験値 +1、バーが溜まると全停止して 3 択から 1 つ選択：ダメージ +2、ボール +1、貫通 +1、会心 +2、サイズ +1、分裂 +1、拡散 +1、賞金 +1（必要経験値 = 10 × 現在レベル）。貫通のみ最大 3、それ以外は上限なしでそのラン中有効です。6 種の発射台はすべてスコアで解放（20,000 / 80,000 / 250,000 / 600,000 / 1,200,000）：標準・扇状・クローン・一方通行バンパー・ミラー・連射重砲、いずれも 1 球ずつ順番に発射します。マウス／タッチで照準、クリックか Space で発射。砲台は破線の下に移動し、隣には点滅するだけの飾りの操作ノブとピクセルの黒猫がいます。照準に合わせて瞳が動き、数秒おきにまばたきし、尻尾を振り続け、発射のたびに前脚を砲口へ振り上げ、ボール回収時には走って受け止め、全消しでは目を細めて喜び、ゲームオーバーでは目を伏せます。KuroCat v5.2.4+ では落下段数・ボール数・残り段数が猫の隣の Skill Dock に表示されます。最高スコア・解放状況・設定は本スキルの隔離ストレージのみに保存、ネットワーク・広告・課金は一切なしの完全ローカル動作です。"
+    "zh-CN": "一个塞进桌宠窗口里的 8-bit 像素弹球消块小游戏。每回合选一个角度，小球依次从炮口打出去，在方块墙之间反复弹射，每撞一下把方块数字削掉「伤害 ×N」点，归零即炸开。这版没有关卡：小球全部回收后，没被消灭的方块整排下降 1 格、顶上补一行新方块，一直循环到方块压到底线为止，方块数字每下降 5 格整体翻倍（1-10 → 5-20 → 15-40 …）。为了降低开局压力，墙上每行会混进 1–2 个特殊方块：● 加 1 颗球、× 伤害 +1、✦ 经验 +25、↺ 存一次「方阵上移」（最多存 2 次，点炮位旁的上移键主动放）、♥ 护盾 +1（上限 1，压线时自动顶掉一次）、◎ 溅射 +2。每击碎 1 格 +1 经验，攒满就升级、全场暂停，从三个词条里挑一个：伤害 +2、球数 +1、穿透 +1、暴击 +2、体积 +1、分裂 +1、溅射 +1、赏金 +1，升级所需经验 = 10 × 当前等级。球属性里穿透最多 3 级、其余无上限，本局累积、失败清空。6 种发射器全部按分数解锁（20,000 / 80,000 / 250,000 / 600,000 / 1,200,000）：标准、扇形、克隆、单向挡板、镜像、连发重炮，一律一颗接一颗依次出手、不齐射，窗口顶部随时切换。全程鼠标/触控瞄准，点击或 Space 发射；炮台整体挪到虚线下方，旁边有一块会明暗闪动的装饰操控钮（纯装饰，按了什么也不会发生）和一只像素小黑猫：眼睛跟着瞄准角度瞟、每三秒眨一次、尾巴一直甩，你一发射它就抬起前爪朝炮口拍一下，球回收时跑过去捞，全清时眯眼笑、失败时耷拉眼。在 本客户端 v5.2.4+ 上还会把「累计下降格数 / 剩余球数 / 距失败格数」实时挂到桌宠旁的 Skill Dock 小条上，点一下就能回到游戏。最高分、解锁进度与音效开关只写进本技能自己的隔离存储，零网络请求、零广告、零收费，100% 纯本地离线沙箱运行。",
+    "zh-TW": "一個塞進桌寵視窗裡的 8-bit 像素彈球消塊小遊戲。每回合選一個角度，小球依次從砲口打出去，在方塊牆之間反覆彈射，每撞一下把方塊數字削掉「傷害 ×N」點，歸零即炸開。這版沒有關卡：小球全部回收後，沒被消滅的方塊整排下降 1 格、頂上補一行新方塊，一直循環到方塊壓到底線為止，方塊數字每下降 5 格整體翻倍（1-10 → 5-20 → 15-40 …）。為了降低開局壓力，牆上每行會混進 1–2 個特殊方塊：● 加 1 顆球、× 傷害 +1、✦ 經驗 +25、↺ 存一次「方陣上移」（最多存 2 次，點砲位旁的上移鍵主動放）、♥ 護盾 +1（上限 1，壓線時自動頂掉一次）、◎ 濺射 +2。每擊碎 1 格 +1 經驗，攢滿就升級、全場暫停，從三個詞條裡挑一個：傷害 +2、球數 +1、貫穿 +1、爆擊 +2、體積 +1、分裂 +1、濺射 +1、賞金 +1，升級所需經驗 = 10 × 當前等級。球屬性中貫穿最多 3 級、其餘無上限，本局累積、失敗清空。6 種發射器全部按分數解鎖（20,000 / 80,000 / 250,000 / 600,000 / 1,200,000）：標準、扇形、克隆、單向擋板、鏡像、連發重砲，一律一顆接一顆依次出手、不齊射，視窗頂部隨時切換。全程滑鼠/觸控瞄準，點擊或 Space 發射；砲台整體移到虛線下方，旁邊有一塊會明暗閃動的裝飾操控鈕與一隻像素小黑貓：眼睛跟著瞄準角度瞟、每三秒眨一次、尾巴一直甩，你一發射牠就抬起前爪朝砲口拍一下，球回收時跑過去撈，全清時瞇眼笑、失敗時垂眼。本客户端 v5.2.4+ 上會把「累計下降格數 / 剩餘球數 / 距失敗格數」即時掛到桌寵旁的 Skill Dock 小條。最高分、解鎖進度與音效開關只寫入本技能的隔離儲存，零網路、零廣告、100% 純本地離線。",
+    "en-US": "An 8-bit brick breaker living inside your desktop pet's window. Each turn you pick one launch angle and the balls leave the barrel one after another, ricocheting off the block wall and shaving 'damage x N' off every block's number; a block pops the moment its number hits zero. There are no levels here: once every ball is collected the surviving blocks drop one row and a fresh row slides in on top, looping until the wall reaches the bottom line, and block numbers double every 5 rows descended (1-10 → 5-20 → 15-40 ...). To keep the opening gentle, every row hides one or two special blocks: ● +1 ball, × +1 damage, ✦ +25 XP, ↺ store one wall-lift (max 2, release it with the LIFT button beside the turret), ♥ +1 shield (max 1, auto-saves you once at the line) and ◎ +2 splash. Every broken block gives 1 XP; when the bar fills the whole board pauses and you pick one of three cards — Damage +2, Ball +1, Pierce +1, Crit +2, Size +1, Split +1, Splash +1 or Bounty +1 (XP needed = 10 × current level). Pierce caps at 3, everything else stacks without limit, and perks last until the run ends. All six turrets unlock purely by score (20,000 / 80,000 / 250,000 / 600,000 / 1,200,000): Classic, Fan, Clone, Bumper, Mirror and Heavy, every one of them firing a single ball at a time, switchable from the chip bar on top. Aim with mouse or touch, click or press Space to fire. The turret now sits below the dashed line, next to a blinking decorative control knob that does absolutely nothing, and the pixel black cat: its eyes track the aim angle, it blinks every few seconds, its tail keeps swishing, it raises a paw toward the muzzle every time you fire, dashes over to scoop returned balls, squints happily on a board clear and droops when the run ends. On 本客户端 v5.2.4+ the rows descended, ball count and rows-to-defeat distance ride along in the cat-side Skill Dock chip. High score, unlocks and sound preference stay in this skill's own isolated storage: zero network, zero ads, zero payment, 100% local and offline.",
+    "ja-JP": "デスクトップペットのウィンドウに収まった 8-bit ブロック崩し。毎ターン角度をひとつ選ぶと、ボールが砲口から 1 球ずつ打ち出され、ブロックの壁で反射しながら数字を「ダメージ ×N」ずつ削り、0 になったブロックは弾けます。このバージョンにステージはありません。全ボール回収後に残ったブロックが 1 段下がり、上にもっと大きな数字の列が入り、壁が下限に届くまでループします。数字は落下 5 段ごとに倍増（1-10 → 5-20 → 15-40 …）。序盤を軽くするため、各行に 1〜2 個の特殊ブロックが混ざります：● ボール +1、× ダメージ +1、✦ 経験値 +25、↺ 「壁押し上げ」を 1 回ストック（最大 2 回、砲台横の LIFT ボタンで発動）、♥ シールド +1（上限 1、下限で 1 回だけ自動救済）、◎ 拡散 +2。ブロックを 1 個壊すごとに経験値 +1、バーが溜まると全停止して 3 択から 1 つ選択：ダメージ +2、ボール +1、貫通 +1、会心 +2、サイズ +1、分裂 +1、拡散 +1、賞金 +1（必要経験値 = 10 × 現在レベル）。貫通のみ最大 3、それ以外は上限なしでそのラン中有効です。6 種の発射台はすべてスコアで解放（20,000 / 80,000 / 250,000 / 600,000 / 1,200,000）：標準・扇状・クローン・一方通行バンパー・ミラー・連射重砲、いずれも 1 球ずつ順番に発射します。マウス／タッチで照準、クリックか Space で発射。砲台は破線の下に移動し、隣には点滅するだけの飾りの操作ノブとピクセルの黒猫がいます。照準に合わせて瞳が動き、数秒おきにまばたきし、尻尾を振り続け、発射のたびに前脚を砲口へ振り上げ、ボール回収時には走って受け止め、全消しでは目を細めて喜び、ゲームオーバーでは目を伏せます。本客户端 v5.2.4+ では落下段数・ボール数・残り段数が猫の隣の Skill Dock に表示されます。最高スコア・解放状況・設定は本スキルの隔離ストレージのみに保存、ネットワーク・広告・課金は一切なしの完全ローカル動作です。"
    },
    "privacyNote": {
     "zh-CN": "100% 纯本地离线运行（connect-src 'none'）：不读键鼠内容、不读窗口标题、不抓拍屏幕、零网络请求。只申请 storage.local，用于在本技能自己的隔离存储（≤64 KB）里保存最高分、累计下降格数、已解锁发射器、击碎统计与音效开关。无广告、无打赏、无外链资源。",
@@ -2731,7 +2731,7 @@
     "file.local",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/potty-buddy",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/potty-buddy",
    "window": {
     "width": 540,
     "height": 680,
@@ -2876,7 +2876,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/salary-ticker",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/salary-ticker",
    "window": {
     "width": 480,
     "height": 820,
@@ -2948,7 +2948,7 @@
     "image.export",
     "file.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/skyweave-isles",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/skyweave-isles",
    "window": {
     "width": 500,
     "height": 760,
@@ -2981,7 +2981,7 @@
    "description": {
     "zh-CN": "把每日的敲键律动、专注凝晶与健康小憩化为一座亲手规划的 2.5D 等距六角浮空群岛！内置 37 格六角云端基座与真实 6 边契合度旋转策略（右键/滚轮/R 键旋转 60°）：键鼠活跃锻造「🔨 匠心砖」，专注凝晶（含关窗宿主原生倒计时）凝结「💎 星晶砖」，而下班小憩或完成专注后轻点猫旁 Skill Dock 一键「💧 收露」则会降下甘霖凝结「🌿 甘霖砖」——唯有打字、专注与休息三元平衡相连，才能在岛上合成《云隐听瀑山庄》《星穹哲人学院》等 6 座终极三元奇观！你当前养的真实猫咪/皮肤广场角色（3D/2D）会坐镇岛屿中央广场并自动提取同色系建筑釉彩，合成奇观时桌上的真猫还会同步欢呼、踩奶或伸懒腰，并在头顶弹出里程碑气泡；点击任意奇观或建筑即可镌刻「今日完成目标」里程碑铭牌，支持随时切换「🌿 心流筑岛」与「🎨 自由沙盒」、管理多达 12 座浮空群岛编年史、导出 960×640《建筑师纪念海报 PNG》与 Obsidian/Notion 兼容的 Markdown《心流筑岛编年史》。采用严格按需唤醒渲染（静止状态严格 0 FPS，关闭窗口即销毁 WebView 仅由宿主轻量化托管）。",
     "zh-TW": "將每日敲鍵律動、專注凝晶與健康小憩化作親手規劃的 2.5D 等距六角浮空群島！內建 37 格六角雲端基座與 6 邊契合旋轉策略：鍵鼠活躍鍛造「🔨 匠心磚」，專注凝晶（關窗由宿主原生倒數）凝結「💎 星晶磚」，而適時小憩或點擊貓旁 Dock 一鍵「💧 收露」則凝結「🌿 甘霖磚」——唯有三元平衡相連，方能合成 6 座終極奇觀！你養的桌寵會坐鎮中央廣場並同步抽出專屬色盤，合成奇觀時桌面真貓同步歡呼、伸懶腰與冒出氣泡；點擊建築可鐫刻里程碑銘牌，支援 12 座群島編年史、960×640 海報 PNG 與 Markdown 日誌匯出，靜止時嚴格 0 FPS 零負擔。",
-    "en-US": "Transform everyday typing flow, focus sessions, and healthy breaks into a living 2.5D isometric hexagonal sky-island! Spin and snap 37 hex tiles with directional edge matching (right-click, wheel, or R rotates 60°): typing & tablet strokes forge Craft tiles, Focus Crystal Condensers (with closed-window native Skill Dock countdowns) distill Astral tiles, and real rest breaks—or tapping the cat-side Dock QuickAction—gather Verdant Dew tiles. Only balancing all three rhythms unlocks the 6 Mythic Tri-Element Wonders! Your captured KuroCat or Skin Plaza companion lives on the Heartstone Plaza, drives Skin-Sync architecture colors, and reacts live via KuroSkill v2 pet actions, sound effects, overhead bubbles, and host-managed focus-streak rest reminders. Inscribe personal milestone plaques on Wonders, curate up to 12 islands in the Archipelago Atlas, switch freely between Flow and Sandbox modes, export a 960×640 PNG Architect Poster or Markdown Chronicle, and enjoy strict 0-FPS idle sleep with zero closed-window overhead.",
+    "en-US": "Transform everyday typing flow, focus sessions, and healthy breaks into a living 2.5D isometric hexagonal sky-island! Spin and snap 37 hex tiles with directional edge matching (right-click, wheel, or R rotates 60°): typing & tablet strokes forge Craft tiles, Focus Crystal Condensers (with closed-window native Skill Dock countdowns) distill Astral tiles, and real rest breaks—or tapping the cat-side Dock QuickAction—gather Verdant Dew tiles. Only balancing all three rhythms unlocks the 6 Mythic Tri-Element Wonders! Your captured 赵财猫值班 or Skin Plaza companion lives on the Heartstone Plaza, drives Skin-Sync architecture colors, and reacts live via KuroSkill v2 pet actions, sound effects, overhead bubbles, and host-managed focus-streak rest reminders. Inscribe personal milestone plaques on Wonders, curate up to 12 islands in the Archipelago Atlas, switch freely between Flow and Sandbox modes, export a 960×640 PNG Architect Poster or Markdown Chronicle, and enjoy strict 0-FPS idle sleep with zero closed-window overhead.",
     "ja-JP": "毎日のタイピング、集中セッション、そして健やかな小休憩を2.5Dアイソメトリック六角浮島に紡ごう！37マスの空島で6方向の辺マッチングと回転戦略を楽しみつつ、入力で「匠心」、集中コンデンサー（ウィンドウを閉じても猫のそばでカウントダウン継続）で「星晶」、休憩や猫横Dockのワンクリック「露」回収で「甘霖」タイルを生成。三元素の調和で6大奇観が誕生し、実写キャプチャした愛猫が中央広場に鎮座してリアクション＆祝福バブルを表示。記念銘板の刻印、最大12島のアトラス管理、960×640ポスターPNG・Markdown日誌書き出しに対応し、待機時は完全0-FPS省電力で動作します。",
     "ko-KR": "매일의 타이핑 리듬, 집중 세션, 건강한 휴식을 나만의 2.5D 아이소메트릭 육각 하늘섬으로 빚어 보세요! 37칸 하늘섬에서 6방향 모서리 매칭과 60° 회전 전략을 즐기며, 입력으로 '장인', 집중 응축기(창을 닫아도 고양이 옆 Dock에서 카운트다운 지속)로 '별수정', 휴식과 펫 옆 원클릭 이슬 버튼으로 '단비' 타일을 모읍니다. 세 리듬이 조화를 이룰 때만 6대 신화 경이가 탄생하며, 캡처한 내 고양이/스킨 캐릭터가 중앙 광장을 지키며 실시간 모션·말풍선·휴식 알림으로 호흡합니다. 기념 명판 각인, 12개 섬 연대기 관리, 960×640 포스터 PNG 및 Markdown 일지 내보내기를 지원하며 정지 시 0 FPS로 동작합니다.",
     "es-ES": "Convierte tu ritmo diario de escritura, bloques de enfoque y descansos saludables en archipiélagos hexagonales isométricos 2.5D. Coloca y gira 37 losetas con afinidades direccionales: el tecleo forja Arreglo, los Condensadores de Enfoque (con cuenta regresiva nativa junto al gato al cerrar) destilan Astral, y las pausas saludables o el botón rápido del Dock reúnen Rocío Verde. Solo equilibrando los tres surgen las 6 Maravillas Tri-Elemento, con reacciones reales de tu mascota, placas de hitos grabables, atlas de 12 islas, modo Sandbox, exportación PNG 960×640 y diario Markdown, todo a 0 FPS en reposo.",
@@ -3032,7 +3032,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/slack-countdown",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/slack-countdown",
    "window": {
     "width": 480,
     "height": 700,
@@ -3063,9 +3063,9 @@
     "de-DE": "Wie lange bis Feierabend und wie viel du heute schon verdient hast, auf den Cent"
    },
    "description": {
-    "zh-CN": "在本机设好上班时间、下班时间和日薪，界面一边倒计时到点，一边按「日薪 ÷ 当日工时秒数」算出每秒工资并结合今日键鼠总量计算 0-100 摸鱼指数，支持导出摸鱼战报 PNG。v1.2.0 基于半夏 v1.1.0 进一步适配 KuroCat v5.2.5 底部 Skill Dock：上班时段猫旁小条支持关窗原生下班倒数、工时发光进度条与今日已挣金额徽章（到点自动弹出日薪落袋气泡并切换为绿标「已下班」），摸鱼指数跨档同样会冒泡提醒，气泡与小条开关均可独立控制。全部本地离线，只读汇总数字，日薪仅存在本机隔离存储。",
-    "zh-TW": "在本機設好上班時間、下班時間和日薪，介面一邊倒數到點，一邊按秒累加今日已掙工資並計算 0-100 摸魚指數，支援匯出摸魚戰報 PNG。v1.2.0 全面適配 KuroCat v5.2.5 底部 Skill Dock：關窗照常下班倒數、工時發光進度條與已掙金額徽章，到點自動彈收工氣泡。全部本機離線，只讀匯總數字。",
-    "en-US": "Set your clock-in time, clock-out time and daily pay locally: counts down to clock-out, accrues per-second daily pay, computes a 0-100 slack index from daily input counts, and exports a PNG report. Version 1.2.0 builds on v1.1.0 for KuroCat v5.2.5 Skill Dock: live window-closed clock-out countdown, glowing workday progress bar, accrued pay badge, automatic clock-out celebration bubble & Off-Work handoff, plus slack-band bubbles (bubble & dock toggles at the bottom). 100% local & offline.",
+    "zh-CN": "在本机设好上班时间、下班时间和日薪，界面一边倒计时到点，一边按「日薪 ÷ 当日工时秒数」算出每秒工资并结合今日键鼠总量计算 0-100 摸鱼指数，支持导出摸鱼战报 PNG。v1.2.0 基于半夏 v1.1.0 进一步适配 本客户端 v5.2.5 底部 Skill Dock：上班时段猫旁小条支持关窗原生下班倒数、工时发光进度条与今日已挣金额徽章（到点自动弹出日薪落袋气泡并切换为绿标「已下班」），摸鱼指数跨档同样会冒泡提醒，气泡与小条开关均可独立控制。全部本地离线，只读汇总数字，日薪仅存在本机隔离存储。",
+    "zh-TW": "在本機設好上班時間、下班時間和日薪，介面一邊倒數到點，一邊按秒累加今日已掙工資並計算 0-100 摸魚指數，支援匯出摸魚戰報 PNG。v1.2.0 全面適配 本客户端 v5.2.5 底部 Skill Dock：關窗照常下班倒數、工時發光進度條與已掙金額徽章，到點自動彈收工氣泡。全部本機離線，只讀匯總數字。",
+    "en-US": "Set your clock-in time, clock-out time and daily pay locally: counts down to clock-out, accrues per-second daily pay, computes a 0-100 slack index from daily input counts, and exports a PNG report. Version 1.2.0 builds on v1.1.0 for 本客户端 v5.2.5 Skill Dock: live window-closed clock-out countdown, glowing workday progress bar, accrued pay badge, automatic clock-out celebration bubble & Off-Work handoff, plus slack-band bubbles (bubble & dock toggles at the bottom). 100% local & offline.",
     "ja-JP": "退勤時刻をローカルに設定すると、その時刻までカウントダウンし、終了時にローカル通知で「もう仕事を終えていい」と教えてくれます。さらにホストが集計した今日のキー入力・クリック合計から 0〜100 のサボり指数を算出。打鍵が少ないほど指数は上がり、猫の反応も「今日はかなり働いた」から「堂々とサボっている」まで変化します。出勤・退勤時刻と日給を入力すると、日給÷勤務秒数で1秒あたりの給与を計算し、出勤からの累積額を1円単位に四捨五入して毎秒更新、退勤時に日給で確定します。今日の数値もリアルタイム表示。戦報は PNG で書き出せます。",
     "ko-KR": "퇴근 시간을 로컬에 설정하면 그때까지 카운트다운하고, 종료 시 로컬 알림으로 일을 마치라고 알려 줍니다. 호스트가 집계한 오늘의 키 입력·클릭 합계로 0~100 몰래 쉬기 지수를 계산합니다. 입력이 적을수록 지수가 높아지고 고양이 반응도 \"오늘 많이 일했네\"에서 \"뻔뻔하게 놀고 있네\"까지 바뀝니다. 출근·퇴근 시각과 일당을 입력하면 초당 급여를 계산해 출근부터 누적 금액을 1원 단위로 반올림해 매초 보여 주고, 퇴근 시 일당으로 확정됩니다. 오늘 수치도 실시간 표시, 전적은 PNG로 내보낼 수 있습니다.",
     "es-ES": "Configura tu hora de salida en local y la app cuenta atrás hasta ella, con un aviso local para que dejes de trabajar. Mientras tanto, los totales diarios de teclas y clics del host se convierten en un índice de relax de 0 a 100: menos pulsaciones, más relax, y tu gato reacciona desde «hoy trabajaste de verdad» hasta «descanso descarado». Además, con tu hora de entrada, salida y el jornal diario, calcula el sueldo por segundo y muestra lo ya ganado redondeado al céntimo. Los números del día se muestran en vivo y el informe se exporta en PNG.",
@@ -3113,7 +3113,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/smoke-log",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/smoke-log",
    "window": {
     "width": 660,
     "height": 800,
@@ -3197,7 +3197,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/starlight-pinball",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/starlight-pinball",
    "window": {
     "width": 480,
     "height": 760,
@@ -3228,9 +3228,9 @@
     "de-DE": "Tipp- & Klick-Flipper · 4 Boards × 8 Relikte × Haustier-Halo & Trophäenkarten-Export"
    },
    "description": {
-    "zh-CN": "将日常打字与鼠标点击化作璀璨星轨弹珠！支持「伴随挂机」与「手动瞄准」双玩法、「休闲」与「专注（键鼠充能）」双规则，内置 4 张机制迥异的星盘（星辉拱廊、双子星盘、潮汐瀑布、王冠金库）、8 件可升级至 Lv.3 的肉鸽遗物、水晶宝箱彩蛋、头顶星环暴击、左右爪星轨拨片与第三只手尾击蓄力。自动抓拍你当前正在养的猫咪或皮肤广场角色（支持 3D/2D）坐镇星盘中央并提取同色系主题配色，随累计分数解锁 Lv.1–Lv.4 星环进化与 6 套配色主题，支持超大分值防溢出智能单位（万/亿/兆）与高清战绩卡 PNG 一键保存/复制。v1.1.0 新增适配 KuroCat v5.2.4+ 贴猫 Skill Dock 实时战绩/充能小条与猫头顶里程碑战报气泡（可选一键开关，向下兼容 v5.2.3）。纯前端零素材与 Web Audio 合成音效，100% 本地离线运行。源自 nix18/KuroCat 与上游 PR #274 开源改编。",
-    "zh-TW": "將日常打字與滑鼠點擊化作璀璨星軌彈珠！支援「伴隨掛機」與「手動瞄準」雙玩法、「休閒」與「專注」雙規則，內建 4 張特色星盤、8 件可升級肉鴿遺物、水晶寶箱、頭頂星環暴擊、左右爪撥片與尾擊蓄力。自動抓拍目前桌寵坐鎮中央並提取同色系主題，隨分數解鎖 Lv.1–Lv.4 星環進化與 6 套配色，支援防溢出智能單位（萬/億/兆）與高清戰績卡 PNG 匯出。純離線零素材，源自 nix18/KuroCat 開源改編。",
-    "en-US": "Turn everyday typing and mouse clicks into a luminous roguelike starlight pinball arena! Includes Companion (auto-launch from live activity counts) and Manual aim modes, Casual & Focus rules, 4 signature boards (Archway, Twin-Star Constellation, Moving Cascade, x2 Crown Vault), 8 upgradeable relics (Lv.1–3), Crystal Chest pinata, Pet Head-Bonk halo, Paw Star-Flippers, and Tail-Whip super-shots. Captures your active KuroCat or Skin Plaza pet in both idle and happy poses, auto-samples a matching Skin-Sync luminous palette, evolves your Starlight Orbit from Lv.1 to Lv.4, formats huge scores cleanly (K/M/B/T/Qa) without overflow, synthesizes all SFX via Web Audio with zero external assets, and exports a 960×640 PNG Trophy Card. v1.1.0 adds KuroCat v5.2.4+ cat-side Skill Dock live status chip and overhead milestone celebration bubbles (with a 1-click toggle and full v5.2.3 fallback). Adapted and open-sourced from nix18/KuroCat & PR #274.",
+    "zh-CN": "将日常打字与鼠标点击化作璀璨星轨弹珠！支持「伴随挂机」与「手动瞄准」双玩法、「休闲」与「专注（键鼠充能）」双规则，内置 4 张机制迥异的星盘（星辉拱廊、双子星盘、潮汐瀑布、王冠金库）、8 件可升级至 Lv.3 的肉鸽遗物、水晶宝箱彩蛋、头顶星环暴击、左右爪星轨拨片与第三只手尾击蓄力。自动抓拍你当前正在养的猫咪或皮肤广场角色（支持 3D/2D）坐镇星盘中央并提取同色系主题配色，随累计分数解锁 Lv.1–Lv.4 星环进化与 6 套配色主题，支持超大分值防溢出智能单位（万/亿/兆）与高清战绩卡 PNG 一键保存/复制。v1.1.0 新增适配 本客户端 v5.2.4+ 贴猫 Skill Dock 实时战绩/充能小条与猫头顶里程碑战报气泡（可选一键开关，向下兼容 v5.2.3）。纯前端零素材与 Web Audio 合成音效，100% 本地离线运行。源自 nix18/赵财猫值班 与上游 PR #274 开源改编。",
+    "zh-TW": "將日常打字與滑鼠點擊化作璀璨星軌彈珠！支援「伴隨掛機」與「手動瞄準」雙玩法、「休閒」與「專注」雙規則，內建 4 張特色星盤、8 件可升級肉鴿遺物、水晶寶箱、頭頂星環暴擊、左右爪撥片與尾擊蓄力。自動抓拍目前桌寵坐鎮中央並提取同色系主題，隨分數解鎖 Lv.1–Lv.4 星環進化與 6 套配色，支援防溢出智能單位（萬/億/兆）與高清戰績卡 PNG 匯出。純離線零素材，源自 nix18/赵财猫值班 開源改編。",
+    "en-US": "Turn everyday typing and mouse clicks into a luminous roguelike starlight pinball arena! Includes Companion (auto-launch from live activity counts) and Manual aim modes, Casual & Focus rules, 4 signature boards (Archway, Twin-Star Constellation, Moving Cascade, x2 Crown Vault), 8 upgradeable relics (Lv.1–3), Crystal Chest pinata, Pet Head-Bonk halo, Paw Star-Flippers, and Tail-Whip super-shots. Captures your active 赵财猫值班 or Skin Plaza pet in both idle and happy poses, auto-samples a matching Skin-Sync luminous palette, evolves your Starlight Orbit from Lv.1 to Lv.4, formats huge scores cleanly (K/M/B/T/Qa) without overflow, synthesizes all SFX via Web Audio with zero external assets, and exports a 960×640 PNG Trophy Card. v1.1.0 adds 本客户端 v5.2.4+ cat-side Skill Dock live status chip and overhead milestone celebration bubbles (with a 1-click toggle and full v5.2.3 fallback). Adapted and open-sourced from nix18/赵财猫值班 & PR #274.",
     "ja-JP": "毎日のタイピングとクリックを星軌ピンボールに変換！伴走オート＆手動狙撃の2モード、カジュアル＆集中ルール、4種の特色盤面、Lv.3まで強化可能な8種のローグライクレリック、クリスタル宝箱、ヘッドボンク、肉球フリッパー、尻尾アタックを搭載。現在飼育中の猫やスキン広場キャラを実写キャプチャして中央に配置し、同系色パレット自動抽出・スターオービットLv.1〜4進化・桁溢れ防止単位（万/億/兆）・戦績PNG書き出しに対応。完全オフライン動作。",
     "ko-KR": "일상 타이핑과 클릭을 반짝이는 별빛 핀볼로! 자동 동반·수동 조준 2모드, 캐주얼·집중 규칙, 4개 보드, Lv.3까지 강화되는 8종 로그라이크 유물, 크리스털 보물상자, 헤드봉크, 발바닥 플리퍼, 꼬리 강타를 지원합니다. 현재 키우는 펫 스냅샷을 중앙에 배치하고 스킨 맞춤 팔레트를 자동 추출하며, 스타라이트 오빗 Lv.1~4 진화, 오버플로 방지 스마트 단위(만/억/조), 전적 카드 PNG 저장을 모두 오프라인으로 제공합니다.",
     "es-ES": "Convierte tu escritura y clics diarios en un pinball estelar roguelike. Incluye modos Compañero y Manual, reglas Casual y Enfoque, 4 tableros únicos, 8 reliquias mejorables (Nv.1–3), cofre cristalino, rebote en halo, aletas de patita y golpe de cola. Captura a tu mascota actual, sincroniza su paleta luminosa, evoluciona la Órbita Estelar (Nv.1–4), formatea puntuaciones gigantes sin desbordamiento y exporta tarjetas trofeo PNG 100 % sin conexión.",
@@ -3239,9 +3239,9 @@
     "de-DE": "Verwandle tägliches Tippen und Klicken in einen funkelnden Roguelike-Flipper! Begleiter- & Zielmodus, Locker- & Fokus-Regeln, 4 einzigartige Boards, 8 aufwertbare Relikte (Lv.1–3), Kristalltruhe, Kopf-Halo-Abpraller, Pfoten-Flipper und Schweifschlag. Erfasst dein aktives Haustier samt passender Farbpalette, entwickelt den Sternenorbit (Lv.1–4), skaliert riesige Punktzahlen überlaufsicher und exportiert eine PNG-Trophäenkarte – 100 % offline."
    },
    "privacyNote": {
-    "zh-CN": "100% 纯本地离线运行（connect-src 'none'）：仅读取 KuroCat 内核脱敏后的今日击键/点击汇总次数用于充能与伴随起珠，绝不记录任何按键字符、密码框或窗口标题；抓拍图像与游戏进度仅保存在本技能隔离存储内（≤64 KB），绝不联网或上传。",
-    "zh-TW": "100% 純本地離線運行（connect-src 'none'）：僅讀取 KuroCat 內核脫敏後的今日擊鍵/點擊彙總次數用於充能與伴隨起珠，絕不記錄任何按鍵字元、密碼框或視窗標題；抓拍圖像與遊戲進度僅保存在本技能隔離儲存內，絕不連網。",
-    "en-US": "100% local & offline (connect-src 'none'): reads only desensitized daily keystroke/click count aggregates from the KuroCat kernel to charge marbles and auto-launch in Companion mode—never reads key characters, password fields, or window titles. Pet snapshots and game progress stay strictly in sandboxed local storage with zero network access.",
+    "zh-CN": "100% 纯本地离线运行（connect-src 'none'）：仅读取 赵财猫值班 内核脱敏后的今日击键/点击汇总次数用于充能与伴随起珠，绝不记录任何按键字符、密码框或窗口标题；抓拍图像与游戏进度仅保存在本技能隔离存储内（≤64 KB），绝不联网或上传。",
+    "zh-TW": "100% 純本地離線運行（connect-src 'none'）：僅讀取 赵财猫值班 內核脫敏後的今日擊鍵/點擊彙總次數用於充能與伴隨起珠，絕不記錄任何按鍵字元、密碼框或視窗標題；抓拍圖像與遊戲進度僅保存在本技能隔離儲存內，絕不連網。",
+    "en-US": "100% local & offline (connect-src 'none'): reads only desensitized daily keystroke/click count aggregates from the 赵财猫值班 kernel to charge marbles and auto-launch in Companion mode—never reads key characters, password fields, or window titles. Pet snapshots and game progress stay strictly in sandboxed local storage with zero network access.",
     "ja-JP": "100% ローカル・オフライン動作（connect-src 'none'）：チャージとオート発射のためにカーネルの匿名化済み日次入力回数のみを参照し、キー文字・パスワード欄・ウィンドウ名は一切読み取りません。進行データは本スキルの隔離ストレージのみに保存されます。",
     "ko-KR": "100% 로컬 오프라인 실행(connect-src 'none'): 구슬 충전과 자동 발사를 위해 커널의 익명화된 일일 키·클릭 합계만 읽으며 입력 문자·비밀번호·창 제목은 절대 수집하지 않습니다. 모든 진행 기록은 격리된 로컬 저장소에만 보관됩니다.",
     "es-ES": "100 % local y sin conexión (connect-src 'none'): solo lee conteos agregados anónimos de teclas/clics del núcleo para cargar canicas; nunca registra caracteres, contraseñas ni títulos de ventana. Todo progreso se guarda localmente en el sandbox.",
@@ -3280,7 +3280,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/toilet-slack-bot",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/toilet-slack-bot",
    "window": {
     "width": 420,
     "height": 660,
@@ -3364,7 +3364,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/tomato-clock",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/tomato-clock",
    "window": {
     "width": 480,
     "height": 700,
@@ -3395,15 +3395,15 @@
     "de-DE": "25 Min. Fokus-Countdown direkt an deiner Katze auch bei geschlossenem Fenster, mit Jubel-Reaktionen und 5 Min. Pause"
    },
    "description": {
-    "zh-CN": "选择 15 / 25 / 45 分钟专注时长，按下开始，进度环随倒计时收拢，你当前养的猫贴在环心陪你。v1.2.0 全面适配 KuroCat v5.2.5 Skill API v2：点开始后直接关掉大窗口，猫旁 Skill Dock 照常由客户端原生每秒精准倒数并显示发光进度条与快捷暂停/继续按钮；一轮专注归零自动弹出头顶提醒气泡、无缝衔接 5 分钟休息倒计时；开始专注、完成一轮与休息结束时，桌上的 2D/3D 猫还会同步做出欢呼、眨眼、伸懒腰等互动动作并播放内置提示音（气泡、小条与桌宠互动均可一键开关）。今日完成轮数与进行中的倒计时实时存入隔离存储，支持导出 720×900 战绩 PNG。100% 本地离线，零网络请求，绝不记录任何按键内容。",
-    "zh-TW": "選擇 15 / 25 / 45 分鐘專注時長，按下開始，進度環隨倒數收攏，你目前養的貓就在環心陪你。v1.2.0 全面適配 KuroCat v5.2.5 Skill API v2：點開始後直接關掉視窗，貓旁小條照常由主程式原生每秒精準倒數，附帶進度條與快捷暫停/繼續按鈕；專注歸零自動彈出頭頂氣泡並銜接 5 分鐘休息倒數；桌上的貓還會同步歡呼、伸懶腰與播放內建提示音（氣泡、小條與桌寵互動皆可獨立開關）。100% 本機離線，零網路請求，絕不記錄任何按鍵內容。",
-    "en-US": "Pick 15, 25, or 45 minutes of focus and start—your own desktop cat sits inside the shrinking ring. Version 1.2.0 is upgraded for KuroCat v5.2.5 Skill API v2: close the window anytime and your cat's Skill Dock keeps counting down natively every second with a glowing progress edge and quick pause/resume controls, pops an overhead celebration bubble at zero, and hands straight off to a 5-minute break countdown. Your live 2D/3D cat also reacts with cheers, stretches, and built-in chimes (bubble, dock, and pet reactions can each be toggled independently). Ongoing timers and daily stats persist in isolated local storage, with 720×900 PNG card export. 100% offline with zero network access and never reads what you type.",
-    "ja-JP": "15／25／45分から選んで開始すると、リングが残り時間に合わせて縮み、いま飼っている猫が中央で寄り添います。v1.2.0ではKuroCat v5.2.5のSkill API v2に対応し、ウィンドウを閉じても猫のそばのDockでネイティブに毎秒カウントダウン継続・プログレスバー＆一時停止ボタン表示・終了時の頭上バブルと5分休憩への自動引き継ぎ、さらに猫のリアクションと効果音にも対応。すべてローカル動作・通信ゼロ・入力内容は一切読みません。",
-    "ko-KR": "15／25／45분 중 골라 시작하면 링이 남은 시간에 맞춰 줄어들고 지금 키우는 고양이가 함께합니다. v1.2.0은 KuroCat v5.2.5 Skill API v2에 최적화되어 창을 닫아도 고양이 옆 Dock에서 매초 네이티브 카운트다운과 진행 바, 빠른 일시정지 버튼이 유지되며 종료 시 머리 위 말풍선과 5분 휴식으로 자동 전환되고 고양이 리액션·효과음까지 연동됩니다. 100% 로컬 오프라인이며 입력 내용은 읽지 않습니다.",
-    "es-ES": "Elige 15, 25 o 45 minutos y empieza junto a tu gato. La versión 1.2.0 aprovecha KuroCat v5.2.5 Skill API v2: al cerrar la ventana, el Skill Dock sigue contando segundo a segundo de forma nativa con barra de progreso y botón rápido de pausa/reanudar, lanza burbuja al terminar, enlaza automáticamente el descanso de 5 minutos y anima a tu gato con reacciones y sonidos integrados. 100% local, sin red y sin leer lo que escribes.",
-    "pt-BR": "Escolha 15, 25 ou 45 minutos e comece com seu gato. A v1.2.0 traz otimização completa para o KuroCat v5.2.5 Skill API v2: mesmo fechando a janela, o Skill Dock continua a contagem regressiva nativamente com barra de progresso e botão rápido de pausar/retomar, exibe bolha de conclusão, inicia automaticamente a pausa de 5 minutos e aciona reações e sons no gato. 100% offline, sem rede e sem registrar o que você digita.",
-    "ru-RU": "Выберите 15, 25 или 45 минут и запустите таймер вместе со своим котом. Версия 1.2.0 обновлена для KuroCat v5.2.5 Skill API v2: даже после закрытия окна Skill Dock нативно продолжает посекундный отсчёт с полосой прогресса и быстрой кнопкой паузы, показывает пузырь по завершении, автоматически запускает 5-минутный перерыв и включает реакции и звуки настольного кота. 100% офлайн, без сети и без чтения ввода.",
-    "de-DE": "Wähle 15, 25 oder 45 Minuten und starte mit deiner Katze. Version 1.2.0 nutzt die KuroCat v5.2.5 Skill API v2: Auch nach dem Schließen des Fensters zählt das Skill Dock nativ im Sekundentakt weiter, zeigt Fortschrittsbalken und Schnell-Pause-Button, blendet eine Abschluss-Blase ein, wechselt automatisch in die 5-Minuten-Pause und löst Reaktionen sowie Sounds der Desktop-Katze aus. 100% lokal, ohne Netzwerk und ohne Tastatur-Aufzeichnung."
+    "zh-CN": "选择 15 / 25 / 45 分钟专注时长，按下开始，进度环随倒计时收拢，你当前养的猫贴在环心陪你。v1.2.0 全面适配 本客户端 v5.2.5 Skill API v2：点开始后直接关掉大窗口，猫旁 Skill Dock 照常由客户端原生每秒精准倒数并显示发光进度条与快捷暂停/继续按钮；一轮专注归零自动弹出头顶提醒气泡、无缝衔接 5 分钟休息倒计时；开始专注、完成一轮与休息结束时，桌上的 2D/3D 猫还会同步做出欢呼、眨眼、伸懒腰等互动动作并播放内置提示音（气泡、小条与桌宠互动均可一键开关）。今日完成轮数与进行中的倒计时实时存入隔离存储，支持导出 720×900 战绩 PNG。100% 本地离线，零网络请求，绝不记录任何按键内容。",
+    "zh-TW": "選擇 15 / 25 / 45 分鐘專注時長，按下開始，進度環隨倒數收攏，你目前養的貓就在環心陪你。v1.2.0 全面適配 本客户端 v5.2.5 Skill API v2：點開始後直接關掉視窗，貓旁小條照常由主程式原生每秒精準倒數，附帶進度條與快捷暫停/繼續按鈕；專注歸零自動彈出頭頂氣泡並銜接 5 分鐘休息倒數；桌上的貓還會同步歡呼、伸懶腰與播放內建提示音（氣泡、小條與桌寵互動皆可獨立開關）。100% 本機離線，零網路請求，絕不記錄任何按鍵內容。",
+    "en-US": "Pick 15, 25, or 45 minutes of focus and start—your own desktop cat sits inside the shrinking ring. Version 1.2.0 is upgraded for 本客户端 v5.2.5 Skill API v2: close the window anytime and your cat's Skill Dock keeps counting down natively every second with a glowing progress edge and quick pause/resume controls, pops an overhead celebration bubble at zero, and hands straight off to a 5-minute break countdown. Your live 2D/3D cat also reacts with cheers, stretches, and built-in chimes (bubble, dock, and pet reactions can each be toggled independently). Ongoing timers and daily stats persist in isolated local storage, with 720×900 PNG card export. 100% offline with zero network access and never reads what you type.",
+    "ja-JP": "15／25／45分から選んで開始すると、リングが残り時間に合わせて縮み、いま飼っている猫が中央で寄り添います。v1.2.0では本客户端 v5.2.5のSkill API v2に対応し、ウィンドウを閉じても猫のそばのDockでネイティブに毎秒カウントダウン継続・プログレスバー＆一時停止ボタン表示・終了時の頭上バブルと5分休憩への自動引き継ぎ、さらに猫のリアクションと効果音にも対応。すべてローカル動作・通信ゼロ・入力内容は一切読みません。",
+    "ko-KR": "15／25／45분 중 골라 시작하면 링이 남은 시간에 맞춰 줄어들고 지금 키우는 고양이가 함께합니다. v1.2.0은 本客户端 v5.2.5 Skill API v2에 최적화되어 창을 닫아도 고양이 옆 Dock에서 매초 네이티브 카운트다운과 진행 바, 빠른 일시정지 버튼이 유지되며 종료 시 머리 위 말풍선과 5분 휴식으로 자동 전환되고 고양이 리액션·효과음까지 연동됩니다. 100% 로컬 오프라인이며 입력 내용은 읽지 않습니다.",
+    "es-ES": "Elige 15, 25 o 45 minutos y empieza junto a tu gato. La versión 1.2.0 aprovecha 本客户端 v5.2.5 Skill API v2: al cerrar la ventana, el Skill Dock sigue contando segundo a segundo de forma nativa con barra de progreso y botón rápido de pausa/reanudar, lanza burbuja al terminar, enlaza automáticamente el descanso de 5 minutos y anima a tu gato con reacciones y sonidos integrados. 100% local, sin red y sin leer lo que escribes.",
+    "pt-BR": "Escolha 15, 25 ou 45 minutos e comece com seu gato. A v1.2.0 traz otimização completa para o 本客户端 v5.2.5 Skill API v2: mesmo fechando a janela, o Skill Dock continua a contagem regressiva nativamente com barra de progresso e botão rápido de pausar/retomar, exibe bolha de conclusão, inicia automaticamente a pausa de 5 minutos e aciona reações e sons no gato. 100% offline, sem rede e sem registrar o que você digita.",
+    "ru-RU": "Выберите 15, 25 или 45 минут и запустите таймер вместе со своим котом. Версия 1.2.0 обновлена для 本客户端 v5.2.5 Skill API v2: даже после закрытия окна Skill Dock нативно продолжает посекундный отсчёт с полосой прогресса и быстрой кнопкой паузы, показывает пузырь по завершении, автоматически запускает 5-минутный перерыв и включает реакции и звуки настольного кота. 100% офлайн, без сети и без чтения ввода.",
+    "de-DE": "Wähle 15, 25 oder 45 Minuten und starte mit deiner Katze. Version 1.2.0 nutzt die 本客户端 v5.2.5 Skill API v2: Auch nach dem Schließen des Fensters zählt das Skill Dock nativ im Sekundentakt weiter, zeigt Fortschrittsbalken und Schnell-Pause-Button, blendet eine Abschluss-Blase ein, wechselt automatisch in die 5-Minuten-Pause und löst Reaktionen sowie Sounds der Desktop-Katze aus. 100% lokal, ohne Netzwerk und ohne Tastatur-Aufzeichnung."
    },
    "privacyNote": {
     "zh-CN": "100% 本地离线：不联网、不记录按键内容，只在你自己的隔离存储里保存专注计时与完成轮数。",
@@ -3449,7 +3449,7 @@
     "pet.reminder",
     "pet.react"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/travel-cat",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/travel-cat",
    "window": {
     "width": 520,
     "height": 780,
@@ -3532,7 +3532,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/typing-mouse-hunt",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/typing-mouse-hunt",
    "window": {
     "width": 540,
     "height": 820,
@@ -3615,7 +3615,7 @@
     "image.export",
     "pet.reminder"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/water-reminder",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/water-reminder",
    "window": {
     "width": 620,
     "height": 730,
@@ -3698,7 +3698,7 @@
     "storage.local",
     "image.export"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/wooden-fish",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/wooden-fish",
    "window": {
     "width": 460,
     "height": 720,
@@ -3721,11 +3721,11 @@
     "ko-KR": "탭해서 목어를 두드리고 타이핑으로 공덕을 쌓아요"
    },
    "description": {
-    "zh-CN": "一个 100% 纯本地离线运行的 KuroCat 桌面技能。点击木鱼敲一下 +1 功德，猫爪会跟着敲；开启自动模式后，按你真实击键数折算功德（每 N 键 +1，比例可调）。面板用 pet.snapshot 实拍你当前正在养的猫咪，功德与设置保存在本地隔离存储，并支持把「猫咪 + 今日功德 + 木鱼」合成 1080×1440 高清 PNG 分享图，可复制或保存。全程零外网请求，不读取任何按键内容。",
-    "zh-TW": "一個 100% 純本機離線執行的 KuroCat 桌面技能。點擊木魚敲一下 +1 功德，貓爪跟著敲；開啟自動模式後，依真實按鍵數折算功德（每 N 鍵 +1，比例可調）。面板用 pet.snapshot 實拍你目前正在養的貓咪，功德與設定存於本機隔離儲存，並支援把「貓咪＋今日功德＋木魚」合成 1080×1440 高清 PNG 分享圖，可複製或儲存。全程零外網請求，不讀取任何按鍵內容。",
-    "en-US": "A fully local, offline KuroCat desktop skill. Tap the wooden fish to earn +1 merit with a paw tap; enable auto mode to convert real keystrokes into merit (every N keys = +1, adjustable). The panel shows your currently active cat via pet.snapshot, keeps merit and settings in isolated local storage, and exports a 1080x1440 PNG share card with your cat, merit and wooden fish. Zero network requests, never reads key contents.",
-    "ja-JP": "完全ローカル・オフラインで動くKuroCatデスクトップスキル。木魚をタップすると+1功徳、猫の爪も連動。自動モードでは実際のキー入力数から功徳を換算（Nキーごとに+1、調整可）。pet.snapshotで現在育てている猫を実写表示し、功徳と設定はローカル隔離ストレージに保存。「猫＋今日の功徳＋木魚」を1080×1440のPNG共有画像にしてコピー／保存できます。外部通信ゼロ、キー内容は一切読みません。",
-    "ko-KR": "100% 로컬 오프라인 KuroCat 데스크톱 스킬. 목어를 탭하면 공덕 +1과 함께 고양이 발이 움직입니다. 자동 모드에서는 실제 키 입력 수를 공덕으로 환산합니다(N키당 +1, 조절 가능). pet.snapshot으로 현재 키우는 고양이를 표시하고, 공덕과 설정은 격리된 로컬 저장소에 보관하며, 「고양이 + 오늘 공덕 + 목어」를 1080×1440 PNG 공유 이미지로 내보낼 수 있습니다. 외부 통신 없으며 키 입력 내용은 읽지 않습니다."
+    "zh-CN": "一个 100% 纯本地离线运行的 赵财猫值班 桌面技能。点击木鱼敲一下 +1 功德，猫爪会跟着敲；开启自动模式后，按你真实击键数折算功德（每 N 键 +1，比例可调）。面板用 pet.snapshot 实拍你当前正在养的猫咪，功德与设置保存在本地隔离存储，并支持把「猫咪 + 今日功德 + 木鱼」合成 1080×1440 高清 PNG 分享图，可复制或保存。全程零外网请求，不读取任何按键内容。",
+    "zh-TW": "一個 100% 純本機離線執行的 赵财猫值班 桌面技能。點擊木魚敲一下 +1 功德，貓爪跟著敲；開啟自動模式後，依真實按鍵數折算功德（每 N 鍵 +1，比例可調）。面板用 pet.snapshot 實拍你目前正在養的貓咪，功德與設定存於本機隔離儲存，並支援把「貓咪＋今日功德＋木魚」合成 1080×1440 高清 PNG 分享圖，可複製或儲存。全程零外網請求，不讀取任何按鍵內容。",
+    "en-US": "A fully local, offline 赵财猫值班 desktop skill. Tap the wooden fish to earn +1 merit with a paw tap; enable auto mode to convert real keystrokes into merit (every N keys = +1, adjustable). The panel shows your currently active cat via pet.snapshot, keeps merit and settings in isolated local storage, and exports a 1080x1440 PNG share card with your cat, merit and wooden fish. Zero network requests, never reads key contents.",
+    "ja-JP": "完全ローカル・オフラインで動く赵财猫值班デスクトップスキル。木魚をタップすると+1功徳、猫の爪も連動。自動モードでは実際のキー入力数から功徳を換算（Nキーごとに+1、調整可）。pet.snapshotで現在育てている猫を実写表示し、功徳と設定はローカル隔離ストレージに保存。「猫＋今日の功徳＋木魚」を1080×1440のPNG共有画像にしてコピー／保存できます。外部通信ゼロ、キー内容は一切読みません。",
+    "ko-KR": "100% 로컬 오프라인 赵财猫值班 데스크톱 스킬. 목어를 탭하면 공덕 +1과 함께 고양이 발이 움직입니다. 자동 모드에서는 실제 키 입력 수를 공덕으로 환산합니다(N키당 +1, 조절 가능). pet.snapshot으로 현재 키우는 고양이를 표시하고, 공덕과 설정은 격리된 로컬 저장소에 보관하며, 「고양이 + 오늘 공덕 + 목어」를 1080×1440 PNG 공유 이미지로 내보낼 수 있습니다. 외부 통신 없으며 키 입력 내용은 읽지 않습니다."
    },
    "privacyNote": {
     "zh-CN": "100% 纯本地离线运行：功德只用数字计数，击键折算只读取每小时聚合总数，绝不记录按键内容、不上传、零网络请求。",
@@ -3763,7 +3763,7 @@
     "pet.react",
     "storage.local"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/word-tower",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/word-tower",
    "window": {
     "width": 560,
     "height": 800,
@@ -3846,7 +3846,7 @@
     "storage.local",
     "pet.meta"
    ],
-   "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/work-countdown",
+   "sourceUrl": "https://github.com/qianyiai/wumao-duty/tree/main/skills/work-countdown",
    "window": {
     "width": 460,
     "height": 680,
@@ -3867,10 +3867,10 @@
     "ja-JP": "退勤までの残り時間がひと目で分かり、時間になると猫が知らせます"
    },
    "description": {
-    "zh-CN": "一个只做一件事的倒计时面板：把上班时间和下班时间填进去，它会实时倒数距离下班还有多久，并用一条进度条显示今天已经走完了百分之多少。v1.1.0 全面适配 KuroCat v5.2.5 底部 Skill Dock：关掉窗口后小猫旁照常由客户端原生秒级倒数并展示工作日发光进度条，到点自动弹头顶「到点下班啦」气泡并切换为绿标「已下班」（同时支持待上班 → 工作中自动衔接）。面板底部还有今日按键与鼠标的活跃量、每小时活跃柱状图，数据全部来自 KuroCat 内核脱敏后的每小时数字聚合，只统计次数、不记录任何按下的内容。上下班时间与提醒偏好只写进本技能自己的隔离存储，纯离线运行、不联网。",
-    "zh-TW": "只做一件事的倒數面板：填入上班與下班時間，它會即時倒數距離下班還有多久，並用進度條顯示今天已走完多少。v1.1.0 全面適配 KuroCat v5.2.5 底部 Skill Dock：關窗後小貓旁照常原生秒級倒數與進度條，到點自動彈下班氣泡並切換已下班綠標。面板下方顯示今日按鍵與滑鼠活躍量、每小時活躍柱狀圖，純離線、不連網。",
-    "en-US": "A countdown panel that does one job: set your start and end time and it ticks down to clock-out with a workday progress bar. Version 1.1.0 integrates KuroCat v5.2.5 Skill Dock: close the window anytime and your cat's dock keeps counting down natively every second with a glowing workday progress bar, pops a clock-out celebration bubble at zero, and automatically switches to an Off-Work badge (even auto-chaining from before-work into work hours). Below you get today's desensitised keystroke/click counts and hourly chart—100% offline.",
-    "ja-JP": "やることは一つ、退勤までのカウントダウン。始業時刻と終業時刻を入れると残り時間をリアルタイムで表示し、勤務時間の進捗バーも表示します。終業時刻になると猫がリマインドし、パネルを自動で開くこともできます。下部には今日のキー入力・クリック回数と時間帯別のアクティブ推移を表示しますが、これは KuroCat カーネルが匿名化した毎時の数値集計のみで、入力内容は一切記録しません。設定は本スキルの隔離ストレージにのみ保存され、完全オフラインで動作します。"
+    "zh-CN": "一个只做一件事的倒计时面板：把上班时间和下班时间填进去，它会实时倒数距离下班还有多久，并用一条进度条显示今天已经走完了百分之多少。v1.1.0 全面适配 本客户端 v5.2.5 底部 Skill Dock：关掉窗口后小猫旁照常由客户端原生秒级倒数并展示工作日发光进度条，到点自动弹头顶「到点下班啦」气泡并切换为绿标「已下班」（同时支持待上班 → 工作中自动衔接）。面板底部还有今日按键与鼠标的活跃量、每小时活跃柱状图，数据全部来自 赵财猫值班 内核脱敏后的每小时数字聚合，只统计次数、不记录任何按下的内容。上下班时间与提醒偏好只写进本技能自己的隔离存储，纯离线运行、不联网。",
+    "zh-TW": "只做一件事的倒數面板：填入上班與下班時間，它會即時倒數距離下班還有多久，並用進度條顯示今天已走完多少。v1.1.0 全面適配 本客户端 v5.2.5 底部 Skill Dock：關窗後小貓旁照常原生秒級倒數與進度條，到點自動彈下班氣泡並切換已下班綠標。面板下方顯示今日按鍵與滑鼠活躍量、每小時活躍柱狀圖，純離線、不連網。",
+    "en-US": "A countdown panel that does one job: set your start and end time and it ticks down to clock-out with a workday progress bar. Version 1.1.0 integrates 本客户端 v5.2.5 Skill Dock: close the window anytime and your cat's dock keeps counting down natively every second with a glowing workday progress bar, pops a clock-out celebration bubble at zero, and automatically switches to an Off-Work badge (even auto-chaining from before-work into work hours). Below you get today's desensitised keystroke/click counts and hourly chart—100% offline.",
+    "ja-JP": "やることは一つ、退勤までのカウントダウン。始業時刻と終業時刻を入れると残り時間をリアルタイムで表示し、勤務時間の進捗バーも表示します。終業時刻になると猫がリマインドし、パネルを自動で開くこともできます。下部には今日のキー入力・クリック回数と時間帯別のアクティブ推移を表示しますが、これは 赵财猫值班 カーネルが匿名化した毎時の数値集計のみで、入力内容は一切記録しません。設定は本スキルの隔離ストレージにのみ保存され、完全オフラインで動作します。"
    },
    "privacyNote": {
     "zh-CN": "100% 本地离线：上下班时间、提醒开关只写入技能自己的隔离存储；活跃数据只读取内核脱敏后的每小时次数聚合，不接触任何按键字符、密码框或窗口标题；不联网、不读写剪贴板。",
@@ -3962,7 +3962,7 @@
     "ru-RU": "100% локально и офлайн: без сети, без записи ввода, только счётчик стаканов.",
     "de-DE": "100% lokal & offline: kein Netzwerk, keine Tastatureingaben, nur dein Becherzähler."
    },
-   "sourceUrl": "https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror/skills/hydrate-reminder",
+   "sourceUrl": "https://cnb.cool/kurocat/赵财猫值班/-/tree/skills-mirror/skills/hydrate-reminder",
    "sourcePath": "skills/hydrate-reminder",
    "packFile": "packs/hydrate-reminder@1.0.0.kcskill.json",
    "packSha256": "6309c194fd317e17ed53d8e3621f86242c0587422adffd6542a14d6994fa6f0f",
@@ -4022,7 +4022,7 @@
     "zh-TW": "100% 純本地離線：只保存幾個時長數字與氣泡開關，不讀取按鍵內容、視窗標題或剪貼簿，零網路請求；資料僅存於技能隔離儲存（遠低於 64 KB）。計時依賴本機系統時鐘，強關視窗最多可能少記 5 秒。",
     "en-US": "100% local and offline: stores only a few duration numbers and the bubble toggle. No keystroke content, window titles or clipboard access, zero network requests. Data stays in isolated skill storage (far below 64 KB). Timing relies on the system clock; a forced kill may lose up to 5 seconds."
    },
-   "sourceUrl": "https://cnb.cool/kurocat/KuroCat-Skills/-/tree/main/skills/cat-companion-time",
+   "sourceUrl": "https://cnb.cool/kurocat/wumao-duty/-/tree/main/skills/cat-companion-time",
    "sourcePath": "skills/cat-companion-time",
    "packFile": "packs/cat-companion-time@1.0.0.kcskill.json",
    "packSha256": "22e9f6ef3cc5e0ab1a7783850c0d27681f6a0a5e1f11d7f355ad5b7243da1e9a",

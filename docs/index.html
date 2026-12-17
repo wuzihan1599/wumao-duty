@@ -31,7 +31,7 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- Top Header (Matches kurocat.org/skins/ design language) -->
+    <!-- Top Header (Matches our own plaza design language) -->
     <header class="topbar">
       <div class="topbar-inner">
         <div class="brand-group">
@@ -126,7 +126,7 @@
               class="btn btn-secondary btn-pill"
               id="btn-hero-goto-submit"
               data-i18n="hero.repoBtn"
-            >技能投稿（GitHub / 腾讯云）→</button>
+            >技能投稿（GitHub）→</button>
           </div>
         </div>
 
@@ -173,18 +173,18 @@
         <div class="plaza-pagination plaza-pagination-top" id="skills-pagination-top" hidden></div>
         <div class="skins-grid" id="skills-grid"></div>
         <div class="empty-state" id="skills-empty" hidden data-i18n="empty.text">
-          没有找到匹配的技能，欢迎到「技能投稿」通过 GitHub 或腾讯云 CNB 提交你的开源技能~
+          没有找到匹配的技能，欢迎到「技能投稿」通过 GitHub 提交你的开源技能~
         </div>
         <div class="plaza-pagination" id="skills-pagination" hidden></div>
       </section>
 
-      <!-- TAB 2: AI SKILL SUBMISSION (Mirrors kurocat.org/skins/ AI prompt glass UI) -->
+      <!-- TAB 2: AI SKILL SUBMISSION (Mirrors our own AI prompt glass UI) -->
       <section class="view" id="view-guide">
         <div class="api-editorial-hero">
-          <span class="hero-eyebrow">KUROCAT SKILLS · AI 一键开发投稿</span>
+          <span class="hero-eyebrow">ZHAOCAIMAO SKILLS · AI 一键开发投稿</span>
           <h1 class="api-display-title" data-i18n="guide.title">任何桌宠技能，一句话让 AI 写完投稿。</h1>
           <p class="api-display-sub" data-i18n="guide.sub">
-            不用手动翻文档——复制指令发给 Cursor / Claude / Codex / DeepSeek / 豆包，AI 会按安全沙箱规范写好源码、跑通自检，并帮你走腾讯云 CNB（国内直连）或 GitHub 完成投稿。
+            不用手动翻文档——复制指令发给 Cursor / Claude / Codex / DeepSeek / 豆包，AI 会按安全沙箱规范写好源码、跑通自检，并帮你走GitHub（提 PR）或 GitHub 完成投稿。
           </p>
           <div class="api-subnav" id="skill-submit-subnav" role="tablist" aria-label="技能投稿分区">
             <button type="button" class="api-subtab active" data-sub="start" data-i18n="submit.tabStart">三步投稿</button>
@@ -200,7 +200,7 @@
                 <span class="api-step-num">01</span>
                 <div class="api-step-copy">
                   <strong data-i18n="submit.st1Title">选渠道复制指令</strong>
-                  <span data-i18n="submit.st1Sub">腾讯云 CNB（国内直连）或 GitHub 均可</span>
+                  <span data-i18n="submit.st1Sub">GitHub（提 PR）或 GitHub 均可</span>
                 </div>
               </li>
               <li class="api-step-item">
@@ -214,7 +214,7 @@
                 <span class="api-step-num">03</span>
                 <div class="api-step-copy">
                   <strong data-i18n="submit.st3Title">自检通过提 PR / Issue</strong>
-                  <span data-i18n="submit.st3Sub">合入后自动 SHA-256 签名上架三源镜像</span>
+                  <span data-i18n="submit.st3Sub">合入后自动上架技能广场，署名显示你自己</span>
                 </div>
               </li>
             </ol>
@@ -227,8 +227,8 @@
                     <span class="api-compat-tag" data-i18n="submit.compatTag">Cursor · Claude · DeepSeek · 豆包等</span>
                   </div>
                   <div class="seg-group" id="submit-channel-seg" role="group" aria-label="选择投稿渠道">
-                    <button type="button" class="seg-btn active" data-channel="cnb" data-i18n="submit.chCnb">☁️ 腾讯云 CNB（国内直连）</button>
-                    <button type="button" class="seg-btn" data-channel="github" data-i18n="submit.chGithub">🐙 GitHub（国际主仓）</button>
+                    <button type="button" class="seg-btn active" data-channel="cnb" data-i18n="submit.chCnb">☁️ GitHub（提 PR）</button>
+                    <button type="button" class="seg-btn" data-channel="github" data-i18n="submit.chGithub">🐙 GitHub（提 Issue）</button>
                   </div>
                 </div>
                 <p class="api-kind-blurb" id="submit-channel-blurb"></p>
@@ -253,8 +253,8 @@
 
               <div class="api-glass-footer">
                 <div class="api-meta-links">
-                  <a href="https://github.com/wuzihan1599/wumao-duty/pulls" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkCnbPr">腾讯云 CNB 提 PR ↗</a>
-                  <a href="https://github.com/wuzihan1599/wumao-duty/issues" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkCnbIssue">CNB 提 Issue ↗</a>
+                  <a href="https://github.com/wuzihan1599/wumao-duty/pulls" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkCnbPr">GitHub 提 PR ↗</a>
+                  <a href="https://github.com/wuzihan1599/wumao-duty/issues" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkCnbIssue">GitHub 提 Issue ↗</a>
                   <a href="https://github.com/wuzihan1599/wumao-duty/pulls" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkGhPr">GitHub 提 PR ↗</a>
                   <a href="https://github.com/wuzihan1599/wumao-duty/blob/main/README.md" target="_blank" rel="noopener noreferrer" data-i18n="submit.linkSample">参考示例源码 ↗</a>
                 </div>
@@ -334,14 +334,14 @@
                   <h3 data-i18n="guide.c3Title">4. 本地自检与双渠道投稿</h3>
                 </div>
                 <ol class="guide-ol">
-                  <li data-i18n-html="rules.step1">参考官方示例 <code>skills/daily-typing-report/</code> 编写技能，建议提供 <code>zh-CN</code> 与 <code>en-US</code> 双语文案并兼容 Win / macOS / Linux。</li>
+                  <li>参考本站已有技能包的 manifest 与目录结构，严格对齐格式规范。</li>
                   <li data-i18n-html="rules.step2">提交前在仓库根目录运行校验脚本，确保安全审计与体积检查零报错：</li>
                 </ol>
                 <pre class="code-block"><code>node scripts/build-skills.mjs --check
 npm run build</code></pre>
                 <ol class="guide-ol" start="3">
                   <li>在本站 GitHub 仓库 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener"><code>wuzihan1599/wumao-duty</code></a> 提交 Issue 或 Pull Request，附上功能简介、截图及权限说明；投稿请写清你的署名，合并后卡片上显示的就是你自己的名字。</li>
-                  <li data-i18n-html="rules.step4">审核合入后自动生成 SHA-256 并同步推送至 <strong>官网 CDN → 腾讯云 CNB → GitHub Raw</strong>，用户在客户端一键即可安装。</li>
+                  <li data-i18n-html="rules.step4">审核合入后自动生成 SHA-256 并同步推送至 <strong>官网 CDN → GitHub → GitHub Raw</strong>，用户在客户端一键即可安装。</li>
                 </ol>
               </article>
             </div>
@@ -349,7 +349,7 @@ npm run build</code></pre>
         </div>
       </section>
 
-      <!-- Persistent Support Author Card (Mirrored from kurocat.org & /skins/) -->
+      <!-- Persistent Support Author Card (Mirrored from our own plaza) -->
       <section class="plaza-support-section support-author-section" id="support-author" aria-label="支持作者">
         <article class="support-author-card" id="support-author-card">
           <button type="button" class="support-author-close" id="btn-dismiss-support-author" title="关闭赞赏卡片" aria-label="关闭赞赏卡片">×</button>
