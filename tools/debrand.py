@@ -11,6 +11,7 @@ import subprocess
 import tempfile
 
 REPO = "https://github.com/wuzihan1599/wumao-duty"
+SITE_URL = "https://wuzihan1599.github.io/wumao-duty"
 BRAND = "赵财猫值班"
 
 # i18n 键 -> (中文, 英文)；值里含中文就用中文版，否则英文版
@@ -205,6 +206,11 @@ def run(site):
         js, n_src = re.subn(r'sourceUrl:"https?://(?:github\.com|cnb\.cool)/[^"]*"',
                             'sourceUrl:"%s"' % REPO, js)
         report.append(("js: sourceUrl", n_src, n_src, "OK" if n_src else "SKIP"))
+
+        # 4c) 技能包下载地址：github.com/<repo>/docs/... 不是可下载的原始文件，换成自己的站点
+        js, n_pack = re.subn(r'https://github\.com/wuzihan1599/wumao-duty/docs/',
+                             SITE_URL + '/', js)
+        report.append(("js: pack url", n_pack, n_pack, "OK" if n_pack else "SKIP"))
 
         open(path, "w", encoding="utf-8", newline="\n").write(js)
     report.append(("js: i18n values", js_hit, js_hit, "OK" if js_hit else "!! CHECK"))

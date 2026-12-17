@@ -6404,7 +6404,7 @@ My skill idea (let's chat to refine details if needed):
         </div>
         <div class="audit-block">
           <h4>${a.modalMirrors}</h4>
-          <ul class="perm-list"><li><strong>下载源</strong>: <code>https://github.com/wuzihan1599/wumao-duty/docs/${z0(n.packFile)}</code></li></ul>
+          <ul class="perm-list"><li><strong>下载源</strong>: <code>https://wuzihan1599.github.io/wumao-duty/${z0(n.packFile)}</code></li></ul>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:4px;">
           <button type="button" class="btn btn-primary btn-pill" id="modal-copy-btn">${a.copyBtn} · ${z0(n.code)}</button>
