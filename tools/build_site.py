@@ -428,6 +428,14 @@ report.append(("previews ok/fix/miss %d" % _pv_miss, _pv_ok + _pv_fix, len(
     json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8")).get("skills") or []),
     "OK" if not _pv_miss else "!! CHECK"))
 
+# 我们自己的卡面截图（_own/shots/<id>.png）优先，保证卡面里不会出现上游的招牌字样
+try:
+    import render_previews
+    _n_shot = render_previews.derive(SITE)
+    report.append(("own preview shots", _n_shot, _n_shot, "OK" if _n_shot else "SKIP"))
+except Exception as _e:
+    report.append(("own preview shots", 0, 0, "SKIP"))
+
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:
     print("%-22s %6d %6d  %s" % (label, n, e, st))

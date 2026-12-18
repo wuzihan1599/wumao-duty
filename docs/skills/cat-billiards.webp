@@ -32,8 +32,8 @@
       }
     }
   </script>
-  <script type="module" crossorigin src="/skills/assets/index-DWq8gw9D.js"></script>
-  <link rel="stylesheet" crossorigin href="/skills/assets/index-tQF9cmMq.css">
+  <script type="module" crossorigin src="/skills/assets/index-CdWm4X8M.js"></script>
+  <link rel="stylesheet" crossorigin href="/skills/assets/index-DNqrUTDZ.css">
 </head>
 <body>
   <div class="app-shell">
@@ -613,7 +613,10 @@ npm run build</code></pre>
             target="_blank"
             rel="noopener sponsored"
           >免费下载 PC 端 ↗</a>
-          <div class="ue-zone-hint">登录后发一句需求即可体验 · 合作推荐</div>
+          <div class="ue-foot">
+            <img class="ue-foot-icon" src="/assets/kuro-treat-cat.webp?v=2" alt="" width="60" height="60" loading="lazy" decoding="async" />
+            <span>点击下载注册千问就可以<br />给小猫<em>加一个猫条</em>了，谢谢大家</span>
+          </div>
         </div>
 
         <div class="ue-tab-pane" id="edge-tab-pane-ali" role="tabpanel" aria-labelledby="edge-tab-btn-ali">
@@ -638,8 +641,6 @@ npm run build</code></pre>
           >领券前往云小站 ↗</a>
         </div>
       </div>
-
-      <div class="ue-foot">官方认证 · 支持项目免费维护</div>
     </div>
   </aside>
 

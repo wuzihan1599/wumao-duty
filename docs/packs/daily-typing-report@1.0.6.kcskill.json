@@ -13,7 +13,7 @@
     "apiVersion": 1,
     "minClientVersion": "5.2.3",
     "author": "赵财猫值班",
-    "authorUrl": "https://github.com/wuzihan1599/wumao-duty",
+    "authorUrl": "https://github.com/wuzihan1599",
     "license": "MIT",
     "official": true,
     "featured": true,
@@ -32,7 +32,7 @@
       "image.export",
       "pet.reminder"
     ],
-    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty/wumao-duty/tree/main/skills/daily-typing-report",
+    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty/tree/main/skills/daily-typing-report",
     "window": {
       "width": 500,
       "height": 760,

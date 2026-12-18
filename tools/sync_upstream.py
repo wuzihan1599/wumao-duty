@@ -42,6 +42,18 @@ REGISTRY_URLS = [
     "https://cnb.cool/kurocat/KuroCat/-/git/raw/skills-mirror/dist/registry.json",
 ]
 ORIGIN = "https://kurocat.org"
+# 技能包在 CNB 的 dist/ 下（站点的 /packs/ 是 404，包只存在仓库里）
+PACK_BASE = "https://cnb.cool/kurocat/KuroCat-Skills/-/git/raw/main/dist/"
+
+REPO_DIR = r"D:\wumao-duty"
+DOCS_DIR = os.path.join(REPO_DIR, "docs")
+GIT = r"D:\dev\Git\cmd\git.exe"
+GIT_NAME = "wuzihan1599"
+GIT_EMAIL = "wuzihan1599@users.noreply.github.com"
+
+# 站内不允许出现的上游痕迹（大小写不敏感；KuroSkill 这类客户端 API 不在其中）
+FORBIDDEN = ("kurocat", "qianyiai", "cnb.cool", "谦一")
+TEXT_EXT = (".html", ".js", ".css", ".json", ".md", ".txt", ".svg", ".webmanifest")
 
 OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 OPENER.addheaders = [
@@ -67,8 +79,10 @@ def sha(b):
     return hashlib.sha256(b).hexdigest()
 
 
-def download(url, dest):
+def download(url, dest, expect_min=0):
     data = fetch(url)
+    if expect_min and len(data) < expect_min:
+        raise ValueError("内容过小（%d 字节）" % len(data))
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     tmp = dest + ".tmp"
     with open(tmp, "wb") as f:
@@ -83,6 +97,72 @@ def load_state():
             return json.load(f)
     except Exception:
         return {"files": {}}
+
+
+def sweep(site, limit=12):
+    """全站文本扫描：还有没有上游词。返回 [(相对路径, 词, 片段)]。"""
+    hits = []
+    for root, _dirs, names in os.walk(site):
+        for n in names:
+            if not n.lower().endswith(TEXT_EXT):
+                continue
+            p = os.path.join(root, n)
+            try:
+                if os.path.getsize(p) > 8 * 1024 * 1024:
+                    continue
+                t = open(p, encoding="utf-8", errors="replace").read().lower()
+            except Exception:
+                continue
+            for w in FORBIDDEN:
+                i = t.find(w.lower())
+                if i >= 0:
+                    snip = t[max(0, i - 40):i + 60].replace("\n", " ")
+                    # console.warn("[kurocat] …") 这类只在开发者控制台出现，用户看不到，放过
+                    if "console." in snip.lower():
+                        continue
+                    hits.append((os.path.relpath(p, site), w, snip))
+                    break
+            if len(hits) >= limit:
+                return hits
+    return hits
+
+
+def git(*args, timeout=300):
+    r = subprocess.run([GIT] + list(args), cwd=REPO_DIR, capture_output=True, timeout=timeout)
+    return r.returncode, (r.stdout or b"").decode("utf-8", "replace"), (r.stderr or b"").decode("utf-8", "replace")
+
+
+def publish(msg):
+    """把 site 同步进仓库 docs、修相对路径、提交并推送到 GitHub Pages。"""
+    r = subprocess.run(["robocopy", SITE, DOCS_DIR, "/MIR", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
+                       capture_output=True)
+    if r.returncode > 7:
+        log("robocopy 到 docs 失败（码 %d）" % r.returncode)
+        return False
+    pr = subprocess.run([sys.executable, os.path.join(TOOLS, "patch_docs.py"), DOCS_DIR],
+                        capture_output=True)
+    if pr.returncode != 0:
+        log("docs 相对路径修补异常：%s" % (pr.stderr or b"").decode("utf-8", "replace")[:300])
+        return False
+    log("docs 相对路径修补完成")
+    # 工具脚本也一起入库，保证下次同步用的是同一套规则
+    for f in ("build_site.py", "debrand.py", "debrand_packs.py", "sync_upstream.py", "patch_docs.py"):
+        src = os.path.join(TOOLS, f)
+        if os.path.exists(src):
+            shutil.copyfile(src, os.path.join(REPO_DIR, "tools", f))
+    git("add", "-A")
+    git("add", "-f", "docs/packs", "docs/skills", "docs/install")
+    code, out, err = git("-c", "user.name=" + GIT_NAME, "-c", "user.email=" + GIT_EMAIL,
+                         "commit", "-m", msg)
+    if code != 0 and "nothing to commit" not in (out + err):
+        log("git commit 失败：%s" % (out + err).strip()[:400])
+        return False
+    code, out, err = git("push", timeout=600)
+    if code != 0:
+        log("git push 失败：%s" % (out + err).strip()[:400])
+        return False
+    log("已推送到 GitHub，Pages 约 1 分钟内更新")
+    return True
 
 
 def main():
@@ -191,6 +271,58 @@ def main():
     log("技能预览图：就绪 %d 张，缺失 %d 张%s" % (
         img_ok, len(img_fail), ("（" + ",".join(img_fail[:5]) + "…）") if img_fail else ""))
 
+    # ---------- 4c) 技能小预览图 skills/previews/<id>.webp（卡面用这张，比大图轻） ----------
+    pv_ok = pv_fail = 0
+    UP_PV = os.path.join(UP, "previews")
+    os.makedirs(UP_PV, exist_ok=True)
+    for _it in (reg_obj.get("skills") or []):
+        _sid = (_it.get("id") or "").strip()
+        if not _sid:
+            continue
+        try:
+            _h, _size = download(ORIGIN + "/skills/previews/%s.webp" % _sid,
+                                 os.path.join(UP_PV, "%s.webp" % _sid), expect_min=1000)
+            files["skills/previews/%s.webp" % _sid] = {"sha": _h, "size": _size}
+            pv_ok += 1
+        except Exception:
+            pv_fail += 1
+    log("技能小预览图：就绪 %d 张，缺失 %d 张" % (pv_ok, pv_fail))
+
+    # ---------- 4d) 技能包（客户端安装用，站点必须自己托管） ----------
+    UP_PACKS = os.path.join(UP, "packs")
+    os.makedirs(UP_PACKS, exist_ok=True)
+    pk_ok = pk_new = pk_fail = 0
+    fail_ids = []
+    for _it in (reg_obj.get("skills") or []):
+        _pf = (_it.get("packFile") or "").strip()
+        if not _pf:
+            continue
+        _want = _it.get("packSha256")
+        _dest = os.path.join(UP, _pf.replace("/", os.sep))
+        _need = True
+        if os.path.exists(_dest):
+            if not _want or sha(open(_dest, "rb").read()) == _want:
+                _need = False
+        if _need:
+            try:
+                _h, _size = download(PACK_BASE + _pf, _dest)
+                if _want and _h != _want:
+                    log("技能包哈希不符，跳过 %s" % _pf)
+                    pk_fail += 1
+                    fail_ids.append(_it.get("id"))
+                    continue
+                pk_new += 1
+            except Exception as e:
+                pk_fail += 1
+                fail_ids.append(_it.get("id"))
+                log("技能包下载失败 %s：%s" % (_pf, e))
+                continue
+        _h = sha(open(_dest, "rb").read())
+        files[_pf] = {"sha": _h, "size": os.path.getsize(_dest)}
+        pk_ok += 1
+    log("技能包：就绪 %d（本次新下 %d），失败 %d%s" % (
+        pk_ok, pk_new, pk_fail, ("（" + ",".join(str(x) for x in fail_ids[:5]) + "…）") if fail_ids else ""))
+
     # ---------- 5) 指纹对比 ----------
     old = load_state()
     old_files = old.get("files", {})
@@ -250,23 +382,76 @@ def main():
             f.write("\nbuild_site.py 报告：\n" + out + "\n" + err)
         return 2
 
+    # ---------- 6b) 把新的小预览图、技能包放进 staging（build 只处理页面，不管这两类） ----------
+    st_sk = os.path.join(STAGING, "skills")
+    os.makedirs(st_sk, exist_ok=True)
+    _cp = 0
+    for k in files:
+        if k.startswith("skills/") and k.count("/") == 1:  # skills/<id>.webp 大图
+            src = os.path.join(UP_SKILLS, k.split("/", 1)[1])
+            if os.path.exists(src):
+                shutil.copyfile(src, os.path.join(st_sk, os.path.basename(src)))
+                _cp += 1
+        elif k.startswith("skills/previews/"):
+            src = os.path.join(UP, "previews", os.path.basename(k))
+            if os.path.exists(src):
+                dst = os.path.join(st_sk, "previews", os.path.basename(k))
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copyfile(src, dst)
+                _cp += 1
+    st_pk = os.path.join(STAGING, "packs")
+    os.makedirs(st_pk, exist_ok=True)
+    for _it in (reg_obj.get("skills") or []):
+        _pf = (_it.get("packFile") or "").strip()
+        if not _pf:
+            continue
+        src = os.path.join(UP, _pf.replace("/", os.sep))
+        if os.path.exists(src):
+            dst = os.path.join(STAGING, _pf.replace("/", os.sep))
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copyfile(src, dst)
+    log("已把 %d 个图片资源与技能包放进 staging" % _cp)
+
+    # ---------- 6c) 技能包去品牌化 + 重算哈希（包里的字样也要换成我们的） ----------
+    dp = subprocess.run([sys.executable, os.path.join(TOOLS, "debrand_packs.py"), STAGING],
+                        capture_output=True)
+    dpo = (dp.stdout or b"").decode("utf-8", "replace").strip()
+    log("技能包去品牌：" + " | ".join(dpo.splitlines()[-3:]))
+
+    # ---------- 6d) 硬闸：全站文本不许再有上游词 ----------
+    left = sweep(STAGING)
+    if left:
+        log("仍有上游词残留 %d 处（前几处）：%s" % (len(left), left[:3]))
+        with open(REVIEW, "w", encoding="utf-8") as f:
+            f.write("时间：%s\n上游更新已重建，但站点里还查到上游词，未上线。\n\n" %
+                    datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+            for rel, w, snip in left:
+                f.write("- %s :: %s :: %s\n" % (rel, w, snip))
+        return 2
+    log("残留体检：0 处上游词")
+
     # 通过 → 回写 site
     subprocess.run(["robocopy", STAGING, SITE, "/E", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
                    capture_output=True)
-    # skills 下的图片（页面里按绝对路径 /skills/xx.webp 取，需要落在 site\skills）
-    sk_dst = os.path.join(SITE, "skills")
-    os.makedirs(sk_dst, exist_ok=True)
-    for k in [k for k in files if k.startswith("skills/")]:
-        src = os.path.join(UP_SKILLS, k.split("/", 1)[1])
-        if os.path.exists(src):
-            shutil.copyfile(src, os.path.join(sk_dst, os.path.basename(src)))
 
     if os.path.exists(REVIEW):
         os.remove(REVIEW)
     new_state = {"checkedAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S"), "files": files}
     with open(STATE, "w", encoding="utf-8") as f:
         json.dump(new_state, f, ensure_ascii=False, indent=1)
-    log("同步完成，站点已更新（技能数 %d）。指纹已写入 upstream_state.json" % n_skills)
+    log("站点已更新（技能数 %d）" % n_skills)
+
+    # ---------- 7) 推到 GitHub Pages（线上才是别人点开的那份） ----------
+    if os.environ.get("KC_NO_PUBLISH") == "1":
+        log("KC_NO_PUBLISH=1，跳过推送")
+        return 0
+    ok = publish("每日同步 %s：上游技能 %d 条，品牌已全量替换"
+                 % (datetime.now().strftime("%Y-%m-%d"), n_skills))
+    if not ok:
+        with open(REVIEW, "w", encoding="utf-8") as f:
+            f.write("时间：%s\n站点已更新，但推送到 GitHub 失败，请检查 git/SSH。\n" %
+                    datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+        return 1
     return 0
 
 

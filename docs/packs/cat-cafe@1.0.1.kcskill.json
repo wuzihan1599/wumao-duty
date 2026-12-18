@@ -13,7 +13,7 @@
     "apiVersion": 1,
     "minClientVersion": "5.2.3",
     "author": "赵财猫值班",
-    "authorUrl": "https://github.com/wuzihan1599/wumao-duty",
+    "authorUrl": "https://github.com/wuzihan1599",
     "license": "MIT",
     "official": true,
     "featured": true,
@@ -29,7 +29,7 @@
       "pet.snapshot",
       "storage.local"
     ],
-    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty/wumao-duty/tree/main/skills/cat-cafe",
+    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty/tree/main/skills/cat-cafe",
     "window": {
       "width": 460,
       "height": 640,

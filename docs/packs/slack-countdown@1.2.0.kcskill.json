@@ -31,7 +31,7 @@
       "image.export",
       "pet.reminder"
     ],
-    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty/wumao-duty/tree/main/skills/slack-countdown",
+    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty/tree/main/skills/slack-countdown",
     "window": {
       "width": 480,
       "height": 700,
