@@ -28,8 +28,6 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
-        self.send_header("Access-Control-Allow-Origin", "*")
-        self.send_header("Access-Control-Allow-Headers", "*")
         self.end_headers()
         self.wfile.write(body)
 
@@ -58,8 +56,11 @@ class Handler(SimpleHTTPRequestHandler):
         self.end_headers()
 
     def end_headers(self):
-        if self.path.endswith(".html") or self.path == "/":
+        if self.path.endswith((".html", ".js", ".css")) or self.path == "/":
             self.send_header("Cache-Control", "no-cache")
+        # 允许 Pages 站点跨域读取本机/公网副本（registry 备用源）
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Headers", "*")
         super().end_headers()
 
     def log_message(self, fmt, *args):

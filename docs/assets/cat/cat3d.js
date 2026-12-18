@@ -1,5 +1,5 @@
 // 赵财猫值班 · 首页悬浮胖橘（three.js 实时渲染我们自己的 GLB）
-// 只在 ≥1000px 的桌面宽度加载；模型单位归一，自动取景，不依赖任何上游资源。
+// 只在桌面大屏才被 cat.js 动态载入；模型单位归一，自动取景，不依赖任何上游资源。
 import * as THREE from 'three';
 import { GLTFLoader } from './GLTFLoader.js';
 
@@ -7,8 +7,6 @@ const BASE_ROT_Y = 0.42;   // 我们这只胖橘的正面朝向（试渲染选�
 const IDLE_BOB = 0.018;
 
 function boot() {
-  if (window.innerWidth < 1000) return;
-
   const canvas = document.createElement('canvas');
   canvas.id = 'zcm-orange-cat';
   document.body.appendChild(canvas);
@@ -34,6 +32,8 @@ function boot() {
   scene.add(pivot);
 
   let ready = false;
+  // 便于排障：window.__zcmCat 里能看到加载/渲染状态（不含任何用户数据）
+  const dbg = window.__zcmCat = { ready: false, error: null, frames: 0, webgl2: !!renderer.capabilities.isWebGL2 };
 
   new GLTFLoader().load('./assets/cat/wumao.glb', (gltf) => {
     const obj = gltf.scene;
@@ -60,24 +60,38 @@ function boot() {
     camera.lookAt(0, 0, 0);
 
     ready = true;
-  }, undefined, (err) => console.warn('[赵财猫] 模型加载失败', err));
+    dbg.ready = true;
+  }, undefined, (err) => {
+    dbg.error = String((err && err.message) || err);
+    console.warn('[赵财猫] 模型加载失败，改用静态图', err);
+    if (window.__zcmCatFallback) window.__zcmCatFallback();
+  });
 
-  // 鼠标横向位置 → 轻微转头；鼠标移到猫这块区域时自动让路（淡出，方便点下面被挡住的按钮）
+  // 鼠标位置 → 转头 + 轻微抬头/低头 + 整体视差位移（像原作者那样跟着你动）
   let targetRotY = BASE_ROT_Y;
   let curRotY = BASE_ROT_Y;
+  let targetRotX = 0;
+  let curRotX = 0;
+  let targetShiftX = 0;
+  let curShiftX = 0;
+  let targetShiftY = 0;
+  let curShiftY = 0;
+
   window.addEventListener('pointermove', (e) => {
     const nx = (e.clientX / window.innerWidth) * 2 - 1;
-    targetRotY = BASE_ROT_Y + nx * 0.34;
+    const ny = (e.clientY / window.innerHeight) * 2 - 1;
+    targetRotY = BASE_ROT_Y + nx * 0.36;
+    targetRotX = -ny * 0.10;
+    targetShiftX = nx * 9;
+    targetShiftY = ny * 5;
     const r = canvas.getBoundingClientRect();
     const over = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
     canvas.style.opacity = over ? '0.16' : '0.96';
   }, { passive: true });
 
-  canvas.style.transition = 'opacity .25s ease';
-
   function resize() {
-    const w = canvas.clientWidth || 280;
-    const h = canvas.clientHeight || 340;
+    const w = canvas.clientWidth || 260;
+    const h = canvas.clientHeight || 320;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
@@ -91,10 +105,16 @@ function boot() {
     if (!ready || document.hidden) return;
     const t = (now - t0) / 1000;
     curRotY += (targetRotY - curRotY) * 0.05;
+    curRotX += (targetRotX - curRotX) * 0.05;
+    curShiftX += (targetShiftX - curShiftX) * 0.05;
+    curShiftY += (targetShiftY - curShiftY) * 0.05;
     pivot.rotation.y = curRotY;
-    pivot.position.y = reduce ? 0 : Math.sin(t * 1.2) * IDLE_BOB;
+    pivot.rotation.x = curRotX;
     pivot.rotation.z = reduce ? 0 : Math.sin(t * 0.75) * 0.009;
+    pivot.position.y = reduce ? 0 : Math.sin(t * 1.2) * IDLE_BOB;
+    canvas.style.transform = 'translate3d(' + curShiftX.toFixed(2) + 'px,' + curShiftY.toFixed(2) + 'px,0)';
     renderer.render(scene, camera);
+    dbg.frames++;
   }
   resize();
   requestAnimationFrame(tick);
