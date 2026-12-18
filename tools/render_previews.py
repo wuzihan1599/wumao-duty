@@ -84,6 +84,7 @@ def render(only=None):
 def derive(site=SITE, only=None):
     from PIL import Image
     os.makedirs(os.path.join(site, "skills", "previews"), exist_ok=True)
+    tall_dir = os.path.join(BASE, "_own", "shots_p")
     n = 0
     for png in sorted(glob.glob(os.path.join(SHOTS, "*.png"))):
         sid = os.path.splitext(os.path.basename(png))[0]
@@ -104,9 +105,17 @@ def derive(site=SITE, only=None):
             y = max(0, (im.height - nh) // 2)
             return im.crop((0, y, im.width, y + nh))
 
-        small = crop_to(im, 640, 400).resize((640, 400), Image.LANCZOS)
+        # 卡片位是竖图（286×434），有竖版素材就优先用竖版，避免把横图裁成一条
+        src_small = im
+        tp = os.path.join(tall_dir, sid + ".png")
+        if os.path.exists(tp) and os.path.getsize(tp) > 5000:
+            try:
+                src_small = Image.open(tp).convert("RGB")
+            except Exception:
+                src_small = im
+        small = crop_to(src_small, 420, 636).resize((420, 636), Image.LANCZOS)
         big = crop_to(im, 1120, 700).resize((1120, 700), Image.LANCZOS)
-        small.save(os.path.join(site, "skills", "previews", sid + ".webp"), "WEBP", quality=82, method=6)
+        small.save(os.path.join(site, "skills", "previews", sid + ".webp"), "WEBP", quality=84, method=6)
         big.save(os.path.join(site, "skills", sid + ".webp"), "WEBP", quality=82, method=6)
         n += 1
     print("生成预览 webp：%d 组" % n)
