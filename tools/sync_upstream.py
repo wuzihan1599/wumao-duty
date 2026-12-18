@@ -147,7 +147,7 @@ def publish(msg):
     log("docs 相对路径修补完成")
     # 工具脚本也一起入库，保证下次同步用的是同一套规则
     for f in ("build_site.py", "debrand.py", "debrand_packs.py", "sync_upstream.py", "patch_docs.py",
-              "render_previews.py", "make_cards.py"):
+              "render_previews.py", "make_cards.py", "mount_orange_cat.py"):
         src = os.path.join(TOOLS, f)
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(REPO_DIR, "tools", f))
@@ -220,9 +220,18 @@ def main():
         name = p.rsplit("/", 1)[-1]
         if not name or "?" in name:
             continue
+        # JS 里动态拼的模板路径（如 /skills/${encodeURIComponent(n.id)}.webp）不是真实文件，
+        # 抓下来会得到一张"兜底图"，之前就是它把 52 张卡面全盖成了同一张
+        if "${" in p or "encodeURIComponent" in p or "%24%7B" in p.lower():
+            continue
         is_skill_img = p.startswith("/skills/") and "/assets/" not in p
-        dest = os.path.join(UP_SKILLS if is_skill_img else UP_ASSETS, name)
-        key = ("skills/" if is_skill_img else "") + name
+        if p.startswith("/skills/assets/"):
+            # 页面里 3D 悬浮猫的眼睛分层贴图，必须落到 skills/assets/ 下才有人用
+            dest = os.path.join(UP_ASSETS, name)
+            key = "skills/assets/" + name
+        else:
+            dest = os.path.join(UP_SKILLS if is_skill_img else UP_ASSETS, name)
+            key = ("skills/" if is_skill_img else "") + name
         try:
             h, size = download(ORIGIN + p, dest)
             files[key] = {"sha": h, "size": size}
@@ -387,13 +396,34 @@ def main():
     st_sk = os.path.join(STAGING, "skills")
     os.makedirs(st_sk, exist_ok=True)
     _cp = 0
+    _reg_ids = {s.get("id") for s in (reg_obj.get("skills") or [])}
     for k in files:
         if k.startswith("skills/") and k.count("/") == 1:  # skills/<id>.webp 大图
+            _sid = os.path.splitext(os.path.basename(k))[0]
+            # 上游 unlisted 测试条目（不在 registry 里）不进站
+            if _sid not in _reg_ids:
+                continue
+            # 我们自己的卡面已经由 build 生成好了，别让上游图把它盖回去
+            if os.path.exists(os.path.join(BASE, "_own", "shots", _sid + ".png")):
+                continue
             src = os.path.join(UP_SKILLS, k.split("/", 1)[1])
             if os.path.exists(src):
                 shutil.copyfile(src, os.path.join(st_sk, os.path.basename(src)))
                 _cp += 1
+        elif k.startswith("skills/assets/"):
+            src = os.path.join(UP_ASSETS, os.path.basename(k))
+            if os.path.exists(src):
+                dst = os.path.join(st_sk, "assets", os.path.basename(k))
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copyfile(src, dst)
+                _cp += 1
         elif k.startswith("skills/previews/"):
+            _sid = os.path.splitext(os.path.basename(k))[0]
+            if _sid not in _reg_ids:
+                continue
+            # 卡片位是我们的竖版卡面，同样不覆盖
+            if os.path.exists(os.path.join(BASE, "_own", "shots_p", _sid + ".png")):
+                continue
             src = os.path.join(UP, "previews", os.path.basename(k))
             if os.path.exists(src):
                 dst = os.path.join(st_sk, "previews", os.path.basename(k))

@@ -455,6 +455,35 @@ try:
 except Exception as _e:
     report.append(("own image assets", 0, 0, "FAIL " + str(_e)[:60]))
 
+# 首页挂上自研的 3D 悬浮胖橘（three.js + 我们自己的 GLB）
+try:
+    import mount_orange_cat
+    _mc = mount_orange_cat.mount(SITE)
+    report.append(("mount orange cat", 1 if _mc else 0, 1 if _mc else 0, "OK" if _mc else "SKIP"))
+except Exception as _e:
+    report.append(("mount orange cat", 0, 0, "FAIL " + str(_e)[:60]))
+
+# 清掉不在注册表里的孤儿图（上游 unlisted 测试条目会留下 cat-companion-time / hydrate-reminder）
+try:
+    _ids = {s.get("id") for s in (json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8")).get("skills") or [])}
+    _rm = 0
+    for _d, _suffix in ((os.path.join(SITE, "skills"), ".webp"), (os.path.join(SITE, "skills", "previews"), ".webp")):
+        for _f in os.listdir(_d) if os.path.isdir(_d) else []:
+            if not _f.endswith(_suffix):
+                continue
+            _sid = _f[: -len(_suffix)]
+            if _sid.startswith(("zhaocaimao-", "support-")):
+                continue
+            if _sid not in _ids:
+                try:
+                    os.remove(os.path.join(_d, _f))
+                    _rm += 1
+                except OSError:
+                    pass
+    report.append(("drop orphan images", _rm, _rm, "OK"))
+except Exception as _e:
+    report.append(("drop orphan images", 0, 0, "FAIL " + str(_e)[:60]))
+
 # 资源加内容哈希：默认关闭。
 # 踩过的坑：GitHub Pages 的 CDN 按完整 URL 缓存，带 ?v= 的新 URL 等于每次都要回源，
 # 国内回源经常几十秒甚至被掐断，结果首屏一直白着。只有在明确要强刷缓存时用环境变量 KC_CACHE_BUST=1 打开。
