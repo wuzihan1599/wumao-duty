@@ -1,15 +1,16 @@
 # -*- coding: utf-8 -*-
-"""把 registry.json 压成首屏可直接用的内嵌数据（assets/registry-inline.js）。
+"""把 registry.json 压成首屏可直接用的内嵌数据，直接写进 index.html 的一个 <script>。
 
 为什么要做：国内访问 github.io 时，index.html 只要几百毫秒，但页面里 fetch('registry.json')
 （519KB）会长时间挂着，15 秒被掐断后备用源也不一定在，结果首屏一个技能都渲染不出来。
-把列表数据缩小后随 HTML 一起用 <script> 加载（脚本请求在国内是可用的路径），首屏就永远有内容。
+再叠一层：额外发一个 192KB 的外部脚本请求同样会卡住 parser，整页白屏。所以数据直接内联进 HTML。
 
 缩小策略：多语言字段只留 zh-CN / en-US，去掉 iconSvg（卡面用 webp 图），其余字段原样保留，
 所以详情弹窗里的说明、权限、包哈希、下载源都还在。
 """
 import json
 import os
+import re
 
 KEEP_LANGS = ("zh-CN", "en-US", "zh-TW")
 LOC_KEYS = ("name", "tagline", "description", "privacyNote", "features", "usage", "changelog")
@@ -57,22 +58,23 @@ def run(site):
         doc = json.load(f)
     slim = build(doc)
     payload = json.dumps(slim, ensure_ascii=False, separators=(",", ":"))
-    assets = os.path.join(site, "assets")
-    os.makedirs(assets, exist_ok=True)
-    target = os.path.join(assets, "registry-inline.js")
-    with open(target, "w", encoding="utf-8", newline="\n") as f:
-        f.write("/* 赵财猫值班 首屏内嵌技能清单（自动生成，勿手改） */\n")
-        f.write("window.__ZCM_REG__=" + payload + ";\n")
-    # index.html 里挂上（相对路径，Pages 子目录也能用）
+    # 直接内联进 index.html：不再额外发一个 192KB 的脚本请求。
+    # 之前踩过的坑：那一发请求在弱网下会一直挂着，parser 卡在 head，整页白屏。
+    payload = payload.replace("</", "<\\/")
+    inline = ('<script>/* zcm-inline-registry */window.__ZCM_REG__='
+              + payload + ";</script>")
     idx = os.path.join(site, "index.html")
     html = open(idx, encoding="utf-8").read()
-    tag = '<script src="assets/registry-inline.js"></script>'
-    if tag in html:
-        html = html.replace(tag, tag, 1)
+    html = re.sub(r'<script[^>]*registry-inline\.js[^>]*></script>', "", html)
+    if "zcm-inline-registry" in html:
+        html = re.sub(r'<script>/\* zcm-inline-registry \*/.*?</script>', inline, html, count=1, flags=re.S)
     elif "</head>" in html:
-        html = html.replace("</head>", tag + "</head>", 1)
+        html = html.replace("</head>", inline + "</head>", 1)
     open(idx, "w", encoding="utf-8", newline="\n").write(html)
-    return os.path.getsize(target), len(skills_of(slim))
+    stale = os.path.join(site, "assets", "registry-inline.js")
+    if os.path.exists(stale):
+        os.remove(stale)
+    return len(payload), len(skills_of(slim))
 
 
 def skills_of(doc):
@@ -84,3 +86,4 @@ if __name__ == "__main__":
     site = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site")
     size, n = run(site)
     print("inline registry: %d skills, %d bytes" % (n, size))
+
