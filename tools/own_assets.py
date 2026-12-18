@@ -65,8 +65,9 @@ def _art(site):
         out["skills/zhaocaimao-classic-orange.webp"] = _fit(
             Image.open(mascot).convert("RGBA"), (629, 559))
     if cafe:
+        # 咖啡厅卡位是"透明背景 + CSS 场景"的插画位，塞整张卡面会显得糊，这里只放橘猫主体
         out["skills/zhaocaimao-cat-cafe.webp"] = _fit(
-            Image.open(cafe).convert("RGBA"), (436, 459), cover=True)
+            Image.open(mascot or cafe).convert("RGBA"), (436, 459))
     return out
 
 
