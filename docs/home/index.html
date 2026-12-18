@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>赵财猫值班 · 桌面陪伴 + 开技能广场</title>
+<meta name="description" content="赵财猫值班：一只常驻桌面的卡通猫，陪打字、报数、提醒喝水；配套 52 款纯本地开源技能，100% 离线运行。" />
+<link rel="icon" href="../assets/zhaocaimao-icon.png" />
+<style>
+  :root{
+    --bg:#0b0b0d; --panel:#141417; --line:#242428; --text:#f2efe9; --muted:#9a9791;
+    --orange:#ffa63d; --orange-deep:#e07b1d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:radial-gradient(1200px 600px at 80% -10%, rgba(255,166,61,.14), transparent 60%), var(--bg);
+    color:var(--text);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header.top{padding:26px 0}
+  .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:17px;letter-spacing:.3px}
+  .brand img{width:34px;height:34px;border-radius:10px;background:#1b1b1f;padding:3px}
+  .hero{padding:44px 0 26px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
+  .eyebrow{font-size:12px;letter-spacing:.22em;color:var(--orange);font-weight:700;margin-bottom:14px}
+  h1{font-size:42px;line-height:1.25;margin:0 0 16px;letter-spacing:-.5px}
+  h1 em{font-style:normal;color:var(--orange)}
+  .lead{color:#cfcbc4;font-size:16px;margin:0 0 26px;max-width:36em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;border:1px solid var(--line);transition:.18s}
+  .btn.primary{background:linear-gradient(180deg,#ffb455,var(--orange-deep));color:#241300;border-color:transparent;box-shadow:0 8px 24px rgba(255,166,61,.18)}
+  .btn.primary:hover{transform:translateY(-1px)}
+  .btn.ghost{background:#17171b;color:var(--text)}
+  .btn.ghost:hover{border-color:#3a3a40;background:#1d1d22}
+  .art{position:relative;display:flex;justify-content:center}
+  .art img{width:min(330px,100%);filter:drop-shadow(0 26px 40px rgba(0,0,0,.55))}
+  .tile{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:34px 0 10px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px}
+  .card .k{font-size:12px;color:var(--orange);font-weight:800;letter-spacing:.12em;margin-bottom:8px}
+  .card h3{margin:0 0 8px;font-size:16px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .plane{margin:30px 0 60px;background:linear-gradient(180deg,rgba(255,166,61,.08),rgba(255,166,61,0));border:1px solid #2b2318;border-radius:22px;padding:26px 24px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+  .plane h2{margin:0 0 6px;font-size:20px}
+  .plane p{margin:0;color:#c5c1ba;font-size:14px}
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;color:#7d7a74;font-size:13px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+  footer a{color:#a9a5a0;text-decoration:none}
+  footer a:hover{color:var(--orange)}
+  @media(max-width:820px){
+    .hero{grid-template-columns:1fr;gap:24px;padding-top:26px}
+    h1{font-size:32px}.art{order:-1}.art img{width:210px}
+    .tile{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="../assets/zhaocaimao-icon.png" alt="" />赵财猫值班</a>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow">ZHAOCAIMAO DUTY</div>
+      <h1>一只<em>常驻桌面</em>的卡通猫<br />替你把班看住</h1>
+      <p class="lead">不挡活、不抢焦点：它趴在屏幕角落，陪你打字、报今日战绩、提醒喝水起身，还能顺手把 52 款纯本地技能一个个装上。全部离线运行，不联外网、不记按键内容。</p>
+      <div class="cta">
+        <a class="btn primary" href="../install/Zhaocaimao-Duty-Setup.exe">下载安装包（Windows）↓</a>
+        <a class="btn ghost" href="../">进入技能广场 →</a>
+        <a class="btn ghost" href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">源码仓库 ↗</a>
+      </div>
+    </div>
+    <div class="art"><img src="../assets/mascot.png" alt="赵财猫值班的橘猫形象" /></div>
+  </section>
+
+  <section class="tile">
+    <div class="card">
+      <div class="k">桌面陪伴</div>
+      <h3>会呼吸的卡通猫</h3>
+      <p>原作同款矢量卡通猫，眨眼、摆尾、被摸头有反应；小黑猫、大橘猫、三花、布偶随便换。</p>
+    </div>
+    <div class="card">
+      <div class="k">技能广场</div>
+      <h3>52 款技能一键装</h3>
+      <p>复制技能码，在猫的「互动 → 添加技能」里粘贴即可；每个包都过 SHA-256 校验。</p>
+    </div>
+    <div class="card">
+      <div class="k">隐私</div>
+      <h3>纯本地，不联网</h3>
+      <p>技能沙箱 connect-src 'none'，输密码自动暂停计数，绝不记录按键内容。</p>
+    </div>
+  </section>
+
+  <section class="plane">
+    <div>
+      <h2>先逛广场，再决定装不装</h2>
+      <p>52 款技能都能在线预览截图和说明，喜欢哪个再复制技能码。</p>
+    </div>
+    <a class="btn primary" href="../">去技能广场 →</a>
+  </section>
+
+  <footer>
+    <span>© 2026 赵财猫值班</span>
+    <span>
+      <a href="../">技能广场</a> ·
+      <a href="https://github.com/wuzihan1599/wumao-duty/releases" target="_blank" rel="noopener">版本发布</a> ·
+      <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a>
+    </span>
+  </footer>
+</div>
+</body>
+</html>
