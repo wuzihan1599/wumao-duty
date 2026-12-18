@@ -146,7 +146,8 @@ def publish(msg):
         return False
     log("docs 相对路径修补完成")
     # 工具脚本也一起入库，保证下次同步用的是同一套规则
-    for f in ("build_site.py", "debrand.py", "debrand_packs.py", "sync_upstream.py", "patch_docs.py"):
+    for f in ("build_site.py", "debrand.py", "debrand_packs.py", "sync_upstream.py", "patch_docs.py",
+              "render_previews.py", "make_cards.py"):
         src = os.path.join(TOOLS, f)
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(REPO_DIR, "tools", f))
