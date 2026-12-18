@@ -23,6 +23,9 @@ TEXT_EXT = (".js", ".css", ".html", ".json", ".webmanifest", ".md", ".txt")
 EXTRA_PAIRS = [
     ("kurocat-skins", "zcm-skins"),
     ("kurocat-home", "zcm-home"),
+    # 钢琴皮肤 3D 立面上用 canvas 画的英文招牌字，是能看见的
+    ('"KUROCAT"', '"ZHAOCAIMAO"'),
+    ("kurocat-client", "zhaocaimao-client"),
 ]
 
 
