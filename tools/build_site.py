@@ -455,6 +455,31 @@ try:
 except Exception as _e:
     report.append(("own image assets", 0, 0, "FAIL " + str(_e)[:60]))
 
+# 资源加内容哈希：上游换版本时文件名会变，但我们自己的 JS/CSS 改动后文件名不变，
+# 老访客浏览器会一直用缓存的旧包（表现就是"改了半天线上没变化"）。加 ?v=<哈希> 强制换新。
+try:
+    import hashlib
+    _idx = os.path.join(SITE, "index.html")
+    _html = open(_idx, encoding="utf-8").read()
+    _hit = 0
+    for _rel in ["assets/" + JS_NAME, "assets/" + CSS_NAME, "assets/registry-inline.js",
+                 "assets/site.css", "assets/brand-icon.png", "assets/mascot.png"]:
+        _fp = os.path.join(SITE, _rel.replace("/", os.sep))
+        if not os.path.exists(_fp):
+            continue
+        _h = hashlib.sha1(open(_fp, "rb").read()).hexdigest()[:10]
+        _base = _rel.split("/")[-1]
+        _pat = re.compile(r'%s(?:\?v=[A-Za-z0-9]+)?"' % re.escape(_base))
+        _html, _n = _pat.subn(_base + "?v=" + _h + '"', _html)
+        _hit += _n
+        if _n:
+            # 同时清掉旧 ?v 残留（上面正则已覆盖）
+            pass
+    open(_idx, "w", encoding="utf-8", newline="\n").write(_html)
+    report.append(("asset cache-bust", _hit, _hit, "OK" if _hit else "!! CHECK"))
+except Exception as _e:
+    report.append(("asset cache-bust", 0, 0, "FAIL " + str(_e)[:60]))
+
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:
     print("%-22s %6d %6d  %s" % (label, n, e, st))
