@@ -455,28 +455,29 @@ try:
 except Exception as _e:
     report.append(("own image assets", 0, 0, "FAIL " + str(_e)[:60]))
 
-# 资源加内容哈希：上游换版本时文件名会变，但我们自己的 JS/CSS 改动后文件名不变，
-# 老访客浏览器会一直用缓存的旧包（表现就是"改了半天线上没变化"）。加 ?v=<哈希> 强制换新。
+# 资源加内容哈希：默认关闭。
+# 踩过的坑：GitHub Pages 的 CDN 按完整 URL 缓存，带 ?v= 的新 URL 等于每次都要回源，
+# 国内回源经常几十秒甚至被掐断，结果首屏一直白着。只有在明确要强刷缓存时用环境变量 KC_CACHE_BUST=1 打开。
 try:
-    import hashlib
-    _idx = os.path.join(SITE, "index.html")
-    _html = open(_idx, encoding="utf-8").read()
-    _hit = 0
-    for _rel in ["assets/" + JS_NAME, "assets/" + CSS_NAME, "assets/registry-inline.js",
-                 "assets/site.css", "assets/brand-icon.png", "assets/mascot.png"]:
-        _fp = os.path.join(SITE, _rel.replace("/", os.sep))
-        if not os.path.exists(_fp):
-            continue
-        _h = hashlib.sha1(open(_fp, "rb").read()).hexdigest()[:10]
-        _base = _rel.split("/")[-1]
-        _pat = re.compile(r'%s(?:\?v=[A-Za-z0-9]+)?"' % re.escape(_base))
-        _html, _n = _pat.subn(_base + "?v=" + _h + '"', _html)
-        _hit += _n
-        if _n:
-            # 同时清掉旧 ?v 残留（上面正则已覆盖）
-            pass
-    open(_idx, "w", encoding="utf-8", newline="\n").write(_html)
-    report.append(("asset cache-bust", _hit, _hit, "OK" if _hit else "!! CHECK"))
+    if os.environ.get("KC_CACHE_BUST") == "1":
+        import hashlib
+        _idx = os.path.join(SITE, "index.html")
+        _html = open(_idx, encoding="utf-8").read()
+        _hit = 0
+        for _rel in ["assets/" + JS_NAME, "assets/" + CSS_NAME, "assets/registry-inline.js",
+                     "assets/site.css", "assets/brand-icon.png", "assets/mascot.png"]:
+            _fp = os.path.join(SITE, _rel.replace("/", os.sep))
+            if not os.path.exists(_fp):
+                continue
+            _h = hashlib.sha1(open(_fp, "rb").read()).hexdigest()[:10]
+            _base = _rel.split("/")[-1]
+            _pat = re.compile(r'%s(?:\?v=[A-Za-z0-9]+)?"' % re.escape(_base))
+            _html, _n = _pat.subn(_base + "?v=" + _h + '"', _html)
+            _hit += _n
+        open(_idx, "w", encoding="utf-8", newline="\n").write(_html)
+        report.append(("asset cache-bust", _hit, _hit, "OK" if _hit else "!! CHECK"))
+    else:
+        report.append(("asset cache-bust", 0, 0, "SKIP"))
 except Exception as _e:
     report.append(("asset cache-bust", 0, 0, "FAIL " + str(_e)[:60]))
 
