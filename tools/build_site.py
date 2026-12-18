@@ -306,6 +306,9 @@ FETCH_SHIM = (
     'window.fetch=function(u,o){'
     'var s=typeof u==="string"?u:(u&&u.url)||"";'
     'if(/^\\/api\\//.test(s)&&/\\.github\\.io$/.test(location.hostname))return stub();'
+    'if(/registry\\.json(\\?|$)/.test(s)&&window.__ZCM_REG__){'
+    'return Promise.resolve(new Response(JSON.stringify(window.__ZCM_REG__),'
+    '{status:200,headers:{"Content-Type":"application/json"}}))}'
     'o=o||{};if(!o.signal){try{var c=new AbortController();'
     'setTimeout(function(){c.abort()},15000);o.signal=c.signal}catch(e){}}'
     'return f.call(this,u,o)}})();</script>\n'
@@ -435,6 +438,22 @@ try:
     report.append(("own preview shots", _n_shot, _n_shot, "OK" if _n_shot else "SKIP"))
 except Exception as _e:
     report.append(("own preview shots", 0, 0, "SKIP"))
+
+# 首屏数据内嵌：registry 519KB 在国内 github.io 上会挂住，改成随页面用 <script> 带一份精简清单
+try:
+    import embed_registry
+    _rs, _rn = embed_registry.run(SITE)
+    report.append(("inline registry KB", _rs // 1024, _rs // 1024, "OK" if _rn == _n_skills else "!! CHECK"))
+except Exception as _e:
+    report.append(("inline registry", 0, 0, "FAIL " + str(_e)[:60]))
+
+# 上游命名的图片（kurocat-icon / 黑猫默认图 / 咖啡厅截图）换成我们自己的橘猫素材并改名
+try:
+    import own_assets
+    _na = own_assets.run(SITE)
+    report.append(("own image assets", _na, _na, "OK" if _na else "SKIP"))
+except Exception as _e:
+    report.append(("own image assets", 0, 0, "FAIL " + str(_e)[:60]))
 
 print("%-22s %6s %6s  %s" % ("项", "实际", "预期", "结果"))
 for label, n, e, st in report:

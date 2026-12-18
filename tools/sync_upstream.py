@@ -419,6 +419,11 @@ def main():
     dpo = (dp.stdout or b"").decode("utf-8", "replace").strip()
     log("技能包去品牌：" + " | ".join(dpo.splitlines()[-3:]))
 
+    # ---------- 6c2) 上游命名的图片换成我们的（同步会把 kurocat-* 图重新拉回来） ----------
+    oa = subprocess.run([sys.executable, os.path.join(TOOLS, "own_assets.py"), STAGING],
+                        capture_output=True)
+    log("自有图片资源：" + " | ".join((oa.stdout or b"").decode("utf-8", "replace").strip().splitlines()))
+
     # ---------- 6d) 硬闸：全站文本不许再有上游词 ----------
     left = sweep(STAGING)
     if left:
