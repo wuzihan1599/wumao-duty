@@ -83,6 +83,11 @@ def download(url, dest, expect_min=0):
     data = fetch(url)
     if expect_min and len(data) < expect_min:
         raise ValueError("内容过小（%d 字节）" % len(data))
+    # 有些新技能还没有专属配图，站上直接回 SPA 的 index.html（200 但其实是网页），
+    # 存成 .webp 会变成一张打不开的假图，还会把上游品牌词带进站里
+    head = data[:400].lstrip().lower()
+    if head.startswith(b"<!doctype html") or head.startswith(b"<html"):
+        raise ValueError("返回的是 HTML 页面，不是图片")
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     tmp = dest + ".tmp"
     with open(tmp, "wb") as f:
@@ -356,6 +361,62 @@ def main():
         shutil.rmtree(STAGING, ignore_errors=True)
     subprocess.run(["robocopy", SITE, STAGING, "/E", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
                    capture_output=True)
+    # ---------- 6b) 把新的小预览图、技能包放进 staging（build 只处理页面，不管这两类） ----------
+    st_sk = os.path.join(STAGING, "skills")
+    os.makedirs(st_sk, exist_ok=True)
+    _cp = 0
+    _reg_ids = {s.get("id") for s in (reg_obj.get("skills") or [])}
+    for k in files:
+        if k.startswith("skills/") and k.count("/") == 1:  # skills/<id>.webp 大图
+            _sid = os.path.splitext(os.path.basename(k))[0]
+            # 上游 unlisted 测试条目（不在 registry 里）不进站
+            if _sid not in _reg_ids:
+                continue
+            # 我们自己的卡面已经由 build 生成好了，别让上游图把它盖回去
+            if os.path.exists(os.path.join(BASE, "_own", "shots", _sid + ".png")):
+                continue
+            src = os.path.join(UP_SKILLS, k.split("/", 1)[1])
+            if os.path.exists(src):
+                shutil.copyfile(src, os.path.join(st_sk, os.path.basename(src)))
+                _cp += 1
+        elif k.startswith("skills/assets/"):
+            # 上游新版会把主 bundle 也镜像一份到 skills/assets/：那是 JS/CSS，
+            # 里面带原始品牌词，而我们页面用的是 assets/ 下已改写的那份，别把这个原样拷进来
+            _base = os.path.basename(k)
+            if _base.endswith((".js", ".css", ".map")):
+                continue
+            src = os.path.join(UP_ASSETS, _base)
+            if os.path.exists(src):
+                dst = os.path.join(st_sk, "assets", os.path.basename(k))
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copyfile(src, dst)
+                _cp += 1
+        elif k.startswith("skills/previews/"):
+            _sid = os.path.splitext(os.path.basename(k))[0]
+            if _sid not in _reg_ids:
+                continue
+            # 卡片位是我们的竖版卡面，同样不覆盖
+            if os.path.exists(os.path.join(BASE, "_own", "shots_p", _sid + ".png")):
+                continue
+            src = os.path.join(UP, "previews", os.path.basename(k))
+            if os.path.exists(src):
+                dst = os.path.join(st_sk, "previews", os.path.basename(k))
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copyfile(src, dst)
+                _cp += 1
+    st_pk = os.path.join(STAGING, "packs")
+    os.makedirs(st_pk, exist_ok=True)
+    for _it in (reg_obj.get("skills") or []):
+        _pf = (_it.get("packFile") or "").strip()
+        if not _pf:
+            continue
+        src = os.path.join(UP, _pf.replace("/", os.sep))
+        if os.path.exists(src):
+            dst = os.path.join(STAGING, _pf.replace("/", os.sep))
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copyfile(src, dst)
+    log("已把 %d 个图片资源与技能包放进 staging" % _cp)
+
 
     env = dict(os.environ)
     env.update({
@@ -391,57 +452,6 @@ def main():
                 f.write("  * %s\n" % k)
             f.write("\nbuild_site.py 报告：\n" + out + "\n" + err)
         return 2
-
-    # ---------- 6b) 把新的小预览图、技能包放进 staging（build 只处理页面，不管这两类） ----------
-    st_sk = os.path.join(STAGING, "skills")
-    os.makedirs(st_sk, exist_ok=True)
-    _cp = 0
-    _reg_ids = {s.get("id") for s in (reg_obj.get("skills") or [])}
-    for k in files:
-        if k.startswith("skills/") and k.count("/") == 1:  # skills/<id>.webp 大图
-            _sid = os.path.splitext(os.path.basename(k))[0]
-            # 上游 unlisted 测试条目（不在 registry 里）不进站
-            if _sid not in _reg_ids:
-                continue
-            # 我们自己的卡面已经由 build 生成好了，别让上游图把它盖回去
-            if os.path.exists(os.path.join(BASE, "_own", "shots", _sid + ".png")):
-                continue
-            src = os.path.join(UP_SKILLS, k.split("/", 1)[1])
-            if os.path.exists(src):
-                shutil.copyfile(src, os.path.join(st_sk, os.path.basename(src)))
-                _cp += 1
-        elif k.startswith("skills/assets/"):
-            src = os.path.join(UP_ASSETS, os.path.basename(k))
-            if os.path.exists(src):
-                dst = os.path.join(st_sk, "assets", os.path.basename(k))
-                os.makedirs(os.path.dirname(dst), exist_ok=True)
-                shutil.copyfile(src, dst)
-                _cp += 1
-        elif k.startswith("skills/previews/"):
-            _sid = os.path.splitext(os.path.basename(k))[0]
-            if _sid not in _reg_ids:
-                continue
-            # 卡片位是我们的竖版卡面，同样不覆盖
-            if os.path.exists(os.path.join(BASE, "_own", "shots_p", _sid + ".png")):
-                continue
-            src = os.path.join(UP, "previews", os.path.basename(k))
-            if os.path.exists(src):
-                dst = os.path.join(st_sk, "previews", os.path.basename(k))
-                os.makedirs(os.path.dirname(dst), exist_ok=True)
-                shutil.copyfile(src, dst)
-                _cp += 1
-    st_pk = os.path.join(STAGING, "packs")
-    os.makedirs(st_pk, exist_ok=True)
-    for _it in (reg_obj.get("skills") or []):
-        _pf = (_it.get("packFile") or "").strip()
-        if not _pf:
-            continue
-        src = os.path.join(UP, _pf.replace("/", os.sep))
-        if os.path.exists(src):
-            dst = os.path.join(STAGING, _pf.replace("/", os.sep))
-            os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.copyfile(src, dst)
-    log("已把 %d 个图片资源与技能包放进 staging" % _cp)
 
     # ---------- 6c) 技能包去品牌化 + 重算哈希（包里的字样也要换成我们的） ----------
     dp = subprocess.run([sys.executable, os.path.join(TOOLS, "debrand_packs.py"), STAGING],

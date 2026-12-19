@@ -95,6 +95,10 @@ JS_PATTERNS = [
     (r'"kurocat\.org"', '"wuzihan1599.github.io"'),
     (r'"www\.qianyi\.one"', '"www.wumao.vip.cpolar.cn"'),
     (r'"qianyi\.one"', '"wumao.vip.cpolar.cn"'),
+    # 残留的裸域名（新版 bundle 把投稿 prompt 里的 dev 调试地址写成了不带引号的长串）
+    (r'https://kurocat\.org/skills/dev/?', REPO + "/"),
+    (r'kurocat\.org/skills/dev/?', "wuzihan1599.github.io/wumao-duty/"),
+    (r'kurocat\.org', "wuzihan1599.github.io"),
     # 英文 prompt 第 3 步
     (r"Run `node scripts/build-skills\.mjs --check`[^,]*,",
      "make sure the page issues no network requests and never uses eval/new Function,"),

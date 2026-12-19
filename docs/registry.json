@@ -69,6 +69,64 @@
   },
   {
    "schemaVersion": 1,
+   "id": "biweekly-calendar",
+   "code": "KCS-BI-WEEK-CALC",
+   "version": "1.0.0",
+   "apiVersion": 1,
+   "minClientVersion": "5.2.3",
+   "author": "颖少",
+   "authorUrl": "https://github.com/851682852",
+   "license": "MIT",
+   "official": false,
+   "featured": false,
+   "category": "productivity",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": true,
+   "permissions": [
+    "pet.snapshot",
+    "storage.local",
+    "image.export"
+   ],
+   "window": {
+    "width": 460,
+    "height": 720,
+    "resizable": true,
+    "minWidth": 380,
+    "minHeight": 620
+   },
+   "name": {
+    "zh-CN": "大小周计算器",
+    "zh-TW": "大小週計算器",
+    "en-US": "Alternating Week Calculator"
+   },
+   "tagline": {
+    "zh-CN": "设定一周，轻松查出任意日期是大周还是小周",
+    "zh-TW": "設定一週，輕鬆查出任意日期是大週還是小週",
+    "en-US": "Set a reference week and check any date"
+   },
+   "description": {
+    "zh-CN": "以基准日期所在的周为起点，设为大周或小周，之后按自然周交替计算任意日期。支持保存设置、显示当前桌宠、猫头气泡反馈和导出 PNG 分享卡。全部计算在本地完成。",
+    "zh-TW": "以基準日期所在的週為起點，設定為大週或小週，之後按自然週交替計算任意日期。支援儲存設定、顯示目前桌寵、貓咪氣泡回饋及匯出 PNG 分享卡。所有計算皆在本機完成。",
+    "en-US": "Choose whether the week containing a reference date is a big or small week. The skill alternates by calendar week to classify any date, stores settings locally, shows your current pet, and exports a share card."
+   },
+   "privacyNote": {
+    "zh-CN": "100% 纯本地离线。仅使用桌宠快照、技能隔离存储与用户主动触发的图片导出权限；不联网、不采集活动或按键内容。",
+    "zh-TW": "100% 純本機離線。僅使用桌寵快照、技能隔離儲存及使用者主動觸發的圖片匯出權限；不連網、不收集活動或按鍵內容。",
+    "en-US": "100% local and offline. Uses only pet snapshots, isolated skill storage, and user-triggered image export; no network or activity tracking."
+   },
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "sourcePath": "skills/biweekly-calendar",
+   "packFile": "packs/biweekly-calendar@1.0.0.kcskill.json",
+   "packSha256": "0ed25b4e46674e5f6363ec0871f8082b1e170d50535723120927979065e84ed0",
+   "packBytes": 21753,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" fill=\"none\"><rect width=\"128\" height=\"128\" rx=\"30\" fill=\"#F4F0E8\"/><rect x=\"24\" y=\"27\" width=\"80\" height=\"76\" rx=\"18\" fill=\"#fff\" stroke=\"#E6DCCB\" stroke-width=\"4\"/><path d=\"M24 47h80\" stroke=\"#E6DCCB\" stroke-width=\"5\"/><path d=\"M45 21v14M83 21v14\" stroke=\"#8B7960\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M44 68c0-8 6-14 14-14h12c8 0 14 6 14 14v16H44V68Z\" fill=\"#F0B66E\"/><path d=\"m45 62-1-15 14 9M83 62l1-15-14 9\" fill=\"#F0B66E\" stroke=\"#D9974E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"55\" cy=\"68\" r=\"2.5\" fill=\"#493D32\"/><circle cx=\"73\" cy=\"68\" r=\"2.5\" fill=\"#493D32\"/><path d=\"M62 74h4l-2 3-2-3Z\" fill=\"#D67A78\"/><path d=\"M50 91h28\" stroke=\"#8B7960\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "schemaVersion": 1,
    "id": "cat-aquarium",
    "code": "KCS-CAT-AQUARIUM",
    "version": "1.0.0",
@@ -607,7 +665,7 @@
    "schemaVersion": 1,
    "id": "cat-christmas-tree",
    "code": "KCS-CAT-XMAS-TREE",
-   "version": "1.0.0",
+   "version": "1.2.0",
    "apiVersion": 1,
    "minClientVersion": "5.2.4",
    "author": "赵财猫值班",
@@ -623,16 +681,17 @@
    "offlineOnly": true,
    "permissions": [
     "pet.snapshot",
-    "pet.meta",
     "storage.local"
    ],
    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
    "window": {
-    "width": 460,
-    "height": 640,
+    "width": 380,
+    "height": 470,
     "resizable": true,
-    "minWidth": 380,
-    "minHeight": 540
+    "minWidth": 340,
+    "minHeight": 420,
+    "frameless": false,
+    "transparent": false
    },
    "name": {
     "zh-CN": "猫咪圣诞树",
@@ -657,31 +716,31 @@
     "de-DE": "Deine Katze am verschneiten Weihnachtsbaum – Lichterketten per Klick an und aus"
    },
    "description": {
-    "zh-CN": "一个纯本地离线的小雪夜场景：飘落的雪花、安静的月亮，还有你此刻正在养的猫（pet.snapshot 透明抓拍 + pet.meta 名字），站在一棵手绘感圣诞树旁。点底部按钮或直接点树都能开灯/关灯，彩灯会逐颗闪烁、树上星星亮起；灯的状态记在本地，下次打开还是你上次的样子。开灯关灯时猫头顶会冒一句短气泡，桌宠旁的 Dock 同步显示 ON / OFF。全部由 CSS 动画绘制，不加载任何外部图片与字体，不联网、不读按键内容。",
-    "zh-TW": "一個純本機離線的小雪夜場景：飄落的雪花、安靜的月亮，還有你此刻正在養的貓（pet.snapshot 透明抓拍 + pet.meta 名字），站在一棵手繪感聖誕樹旁。點底部按鈕或直接點樹都能開燈／關燈，彩燈會逐顆閃爍、樹上星星亮起；燈的狀態記在本機，下次打開還是你上次的樣子。開燈關燈時貓頭頂會冒一句短氣泡，桌寵旁的 Dock 同步顯示 ON / OFF。全部由 CSS 動畫繪製，不載入任何外部圖片與字型，不連網、不讀按鍵內容。",
-    "en-US": "A tiny offline snowy night: drifting flakes, a quiet moon, and the cat you are currently raising (transparent pet.snapshot plus its name from pet.meta) standing beside a hand-drawn Christmas tree. Tap the button or the tree itself to switch the fairy lights on and off — the bulbs twinkle one by one and the tree topper lights up. The state is remembered locally, a short bubble pops above your cat, and the Skill Dock mirrors ON / OFF. Everything is drawn with CSS animations: no external images, fonts, network requests or keystroke reading.",
-    "ja-JP": "雪の降る夜の小さなローカルシーン。静かな月、いま育てている愛猫（pet.snapshot の透過キャプチャ＋pet.meta の名前）、そして手描き風のクリスマスツリー。下のボタンでもツリー本体をタップしても点灯・消灯でき、電球はひとつずつ瞬き、てっぺんの星が灯ります。状態はローカルに記憶され、猫の頭上に短いバブルが出て、Skill Dock には ON / OFF が表示されます。すべて CSS アニメーションで描画し、外部画像・フォント・通信・キー入力の読み取りは一切ありません。",
-    "ko-KR": "눈 내리는 밤의 작은 오프라인 장면. 조용한 달, 지금 키우는 고양이(pet.snapshot 투명 캡처 + pet.meta 이름), 그리고 손그림 느낌의 크리스마스 트리. 아래 버튼이나 트리를 눌러 전구를 켜고 끌 수 있고, 전구는 하나씩 반짝이며 꼭대기 별이 켜집니다. 상태는 로컬에 기억되고, 고양이 머리 위에 짧은 버블이 뜨며 Skill Dock 에 ON / OFF 가 표시됩니다. 모든 그래픽은 CSS 애니메이션으로 그리며 외부 이미지·폰트·네트워크·키 입력 수집이 없습니다.",
-    "es-ES": "Una pequeña escena nocturna totalmente local: copos cayendo, una luna tranquila y el gato que estás criando (captura transparente con pet.snapshot y su nombre desde pet.meta) junto a un árbol de Navidad dibujado a mano. Pulsa el botón o el propio árbol para encender y apagar las luces: las bombillas parpadean una a una y la estrella se ilumina. El estado se recuerda localmente, aparece un breve globo sobre tu gato y el Dock muestra ON / OFF. Todo se dibuja con animaciones CSS, sin imágenes ni fuentes externas, sin red y sin leer pulsaciones.",
-    "pt-BR": "Uma pequena cena noturna totalmente local: flocos caindo, uma lua tranquila e o gato que você está criando (captura transparente via pet.snapshot e nome via pet.meta) ao lado de uma árvore de Natal desenhada à mão. Toque no botão ou na própria árvore para acender e apagar as luzes: as lâmpadas piscam uma a uma e a estrela acende. O estado fica salvo localmente, um balão curto aparece sobre o gato e o Dock mostra ON / OFF. Tudo é desenhado com animações CSS, sem imagens ou fontes externas, sem rede e sem ler teclas.",
-    "ru-RU": "Маленькая локальная зимняя сцена: падающий снег, тихая луна и ваш кот (прозрачный снимок pet.snapshot и имя из pet.meta) рядом с нарисованной от руки ёлкой. Нажмите кнопку или саму ёлку, чтобы включить или выключить гирлянду — лампочки мигают по очереди, звезда загорается. Состояние сохраняется локально, над котом появляется короткий пузырь, а Skill Dock показывает ON / OFF. Всё нарисовано CSS-анимацией: без внешних картинок, шрифтов, сети и чтения клавиш.",
-    "de-DE": "Eine kleine, rein lokale Winternacht: fallende Flocken, ein stiller Mond und deine aktuelle Katze (transparenter pet.snapshot plus Name aus pet.meta) neben einem handgezeichneten Weihnachtsbaum. Klicke den Button oder den Baum selbst, um die Lichterkette an- und auszuschalten – die Birnen blinken nacheinander, der Stern leuchtet auf. Der Zustand wird lokal gemerkt, über der Katze erscheint eine kurze Sprechblase und das Skill Dock zeigt ON / OFF. Alles entsteht per CSS-Animation: keine externen Bilder, Schriften, Netzwerkzugriffe oder Tastatureingaben."
+    "zh-CN": "一个纯本地离线的雪夜小挂件：飘落的雪花、安静的月亮、3D 质感的雪压圣诞树站在你此刻正在养的猫右侧（pet.snapshot 透明抓拍），窗口只有 380×470，刚好比桌宠大一点。没有多余按钮，直接点圣诞树就能开灯/关灯；关灯时只有树上那串彩灯熄灭，树、月亮与雪地保持明亮。灯态记在本地，下次打开还是你上次的样子；开关灯时猫头顶会冒一句短气泡，桌宠旁的 Dock 同步显示 ON / OFF。全部资源内嵌在技能包里，零网络请求、不读按键内容。关灯后它会悄悄计时，每满 1 分钟生成一件礼物（苹果、手表、耳环、苹果手机、电脑……分普通 / 稀有 / 史诗 / 传说四档），开灯才能拆开；如果树下已经有礼物，可以自己决定留旧的还是换新的。",
+    "zh-TW": "一個純本機離線的雪夜小掛件：飄落的雪花、安靜的月亮、3D 質感的雪壓聖誕樹站在你此刻正在養的貓右側（pet.snapshot 透明抓拍），視窗只有 380×470，剛好比桌寵大一點。沒有多餘按鈕，直接點聖誕樹就能開燈／關燈；關燈時只有樹上那串彩燈熄滅，樹、月亮與雪地保持明亮。燈態記在本機，下次打開還是你上次的樣子；開關燈時貓頭頂會冒一句短氣泡，桌寵旁的 Dock 同步顯示 ON / OFF。全部資源內嵌在技能包裡，零網路請求、不讀按鍵內容。關燈後它會悄悄計時，每滿 1 分鐘生成一件禮物（蘋果、手錶、耳環、蘋果手機、電腦……分普通／稀有／史詩／傳說四檔），開燈才能拆開；如果樹下已經有禮物，可以自己決定留舊的還是換新的。",
+    "en-US": "A compact offline snowy-night widget: drifting flakes, a quiet moon, and a 3D snow-laden Christmas tree standing to the right of the cat you are currently raising (transparent pet.snapshot) — the window is only 380×470, just a bit larger than your desktop pet. No extra buttons: just tap the tree to switch the lights. Turning them off extinguishes only the bulb string: the tree, moon and snowfield stay exactly as they are. The state is remembered locally, a short bubble pops above your cat, and the Skill Dock mirrors ON / OFF. Every asset is embedded in the pack: no network requests and no keystroke reading.While the lights are off it quietly keeps time: every full minute it prepares a gift (apple, watch, earrings, iPhone, laptop… across common / rare / epic / legendary). Turn the lights back on to unwrap it, and if a gift is already under the tree you decide whether to keep the old one or take the new one.",
+    "ja-JP": "雪の降る夜の小さなローカルシーン。静かな月、いま育てている愛猫（pet.snapshot の透過キャプチャ）、そして 3D 質感のクリスマスツリー。ツリー本体をタップするだけで点灯・消灯でき、消灯時は電球だけが消え、ツリーと雪原は明るいままです。状態はローカルに記憶され、猫の頭上に短いバブルが出て、Skill Dock には ON / OFF が表示されます。画像はすべてパッケージに内蔵され、通信やキー入力の読み取りは一切ありません。消灯中はこっそり時間を計り、1 分ごとに贈り物を用意します（りんご、腕時計、イヤリング、スマホ、ノート PC など。ノーマル／レア／エピック／レジェンドの 4 段階）。点灯すると開封でき、すでに贈り物がある場合は古い方を残すか新しい方をもらうかを選べます。",
+    "ko-KR": "눈 내리는 밤의 작은 오프라인 장면. 조용한 달, 지금 키우는 고양이(pet.snapshot 투명 캡처), 그리고 3D 질감의 크리스마스 트리. 트리를 누르면 전구를 켜고 끌 수 있고, 끌 때는 전구만 꺼지고 트리와 눈밭은 그대로 밝습니다. 상태는 로컬에 기억되고, 고양이 머리 위에 짧은 버블이 뜨며 Skill Dock 에 ON / OFF 가 표시됩니다. 모든 이미지는 패키지에 내장되어 있으며 네트워크·키 입력 수집이 없습니다.소등 중에는 조용히 시간을 재서 1분마다 선물을 준비합니다(사과, 손목시계, 귀걸이, 아이폰, 노트북 등 / 일반·희귀·영웅·전설 4단계). 불을 켜야 열어볼 수 있고, 이미 선물이 있으면 기존 것을 남길지 새 것을 받을지 직접 고를 수 있습니다.",
+    "es-ES": "Una pequeña escena nocturna totalmente local: copos cayendo, una luna tranquila y el gato que estás criando (captura transparente con pet.snapshot) junto a un árbol de Navidad con acabado 3D. Pulsa el propio árbol para encender y apagar las luces: al apagarlas solo se apagan las bombillas; el árbol y la nieve siguen igual. El estado se recuerda localmente, aparece un breve globo sobre tu gato y el Dock muestra ON / OFF. Todas las imágenes van incrustadas en el paquete: sin red y sin leer pulsaciones.Con las luces apagadas va contando el tiempo en silencio: cada minuto completo prepara un regalo (manzana, reloj, pendientes, iPhone, portátil… en común / raro / épico / legendario). Enciende las luces para abrirlo y, si ya hay un regalo bajo el árbol, tú decides si quedarte con el viejo o con el nuevo.",
+    "pt-BR": "Uma pequena cena noturna totalmente local: flocos caindo, uma lua tranquila e o gato que você está criando (captura transparente via pet.snapshot) ao lado de uma árvore de Natal com acabamento 3D. Toque na própria árvore para acender e apagar as luzes: ao apagar, só as lâmpadas se apagam; a árvore e a neve continuam iguais. O estado fica salvo localmente, um balão curto aparece sobre o gato e o Dock mostra ON / OFF. Todas as imagens ficam embutidas no pacote: sem rede e sem ler teclas.Com as luzes apagadas ele conta o tempo em silêncio: a cada minuto completo prepara um presente (maçã, relógio, brincos, iPhone, notebook… em comum / raro / épico / lendário). Acenda as luzes para abrir e, se já houver um presente sob a árvore, você escolhe ficar com o antigo ou com o novo.",
+    "ru-RU": "Маленькая локальная зимняя сцена: падающий снег, тихая луна и ваш кот (прозрачный снимок pet.snapshot) рядом с ёлкой в 3D-стиле. Нажмите на саму ёлку, чтобы включить или выключить гирлянду — при выключении гаснут только лампочки — ёлка и снег остаются яркими. Состояние сохраняется локально, над котом появляется короткий пузырь, а Skill Dock показывает ON / OFF. Все изображения встроены в пакет: без сети и без чтения клавиш.Пока гирлянда выключена, ёлка тихо ведёт счёт времени: каждую минуту готовится подарок (яблоко, часы, серьги, iPhone, ноутбук… по редкости обычный / редкий / эпический / легендарный). Включите гирлянду, чтобы его открыть; если подарок уже лежит под ёлкой, вы решаете — оставить старый или взять новый.",
+    "de-DE": "Eine kleine, rein lokale Winternacht: fallende Flocken, ein stiller Mond und deine aktuelle Katze (transparenter pet.snapshot) neben einem Weihnachtsbaum im 3D-Look. Klicke den Baum selbst, um die Lichterkette an- und auszuschalten – beim Ausschalten erlöschen nur die Birnen; Baum und Schnee bleiben unverändert. Der Zustand wird lokal gemerkt, über der Katze erscheint eine kurze Sprechblase und das Skill Dock zeigt ON / OFF. Alle Bilder sind im Paket eingebettet: keine Netzwerkzugriffe und keine Tastatureingaben.Solange die Lichter aus sind, läuft im Stillen eine Uhr: Jede volle Minute entsteht ein Geschenk (Apfel, Armbanduhr, Ohrringe, iPhone, Laptop … in gewöhnlich / selten / episch / legendär). Erst mit Licht lässt es sich auspacken – liegt schon ein Geschenk unterm Baum, entscheidest du, ob das alte bleibt oder das neue kommt."
    },
    "privacyNote": {
-    "zh-CN": "100% 纯本地离线运行：零网络请求，不加载任何外链资源；只读取你正在养的猫的透明抓拍图与名字，灯的状态仅保存在本技能自己的隔离存储中（≤ 64 KB）；不记录任何按键内容，无广告、无收费。",
-    "zh-TW": "100% 純本機離線執行：零網路請求，不載入任何外鏈資源；只讀取你正在養的貓的透明抓拍圖與名字，燈的狀態僅保存在本技能自己的隔離儲存中（≤ 64 KB）；不記錄任何按鍵內容，無廣告、無收費。",
-    "en-US": "100% local and offline: zero network requests and no external assets. The skill only reads the transparent snapshot and name of your current cat; the light state lives in this skill's own 64 KB isolated storage. No keystroke content is ever recorded, with no ads and no payments.",
-    "ja-JP": "完全ローカル・オフライン：通信ゼロ、外部リソースの読み込みなし。現在の愛猫の透過キャプチャと名前だけを読み取り、点灯状態は本スキル専用の 64 KB 隔離ストレージにのみ保存します。キー入力内容は一切記録せず、広告・課金もありません。",
-    "ko-KR": "100% 로컬 오프라인: 네트워크 요청과 외부 리소스가 전혀 없습니다. 현재 고양이의 투명 캡처와 이름만 읽고, 전구 상태는 이 스킬 전용 64 KB 격리 저장소에만 보관합니다. 키 입력 내용은 기록하지 않으며 광고나 유료 요소도 없습니다.",
-    "es-ES": "100% local y sin conexión: cero solicitudes de red y ningún recurso externo. Solo lee la captura transparente y el nombre de tu gato actual; el estado de las luces vive únicamente en el almacenamiento aislado de 64 KB de la habilidad. Nunca se registran pulsaciones, sin anuncios ni pagos.",
-    "pt-BR": "100% local e offline: zero requisições de rede e nenhum recurso externo. Lê apenas a captura transparente e o nome do seu gato atual; o estado das luzes fica somente no armazenamento isolado de 64 KB da habilidade. Nenhuma tecla é registrada, sem anúncios e sem pagamentos.",
-    "ru-RU": "100% локально и офлайн: никаких сетевых запросов и внешних ресурсов. Скилл читает только прозрачный снимок и имя вашего кота, а состояние гирлянды хранится исключительно в изолированном хранилище скилла (64 КБ). Ввод с клавиатуры не записывается, рекламы и платежей нет.",
-    "de-DE": "100% lokal und offline: keine Netzwerkanfragen und keine externen Ressourcen. Der Skill liest nur den transparenten Snapshot und den Namen deiner aktuellen Katze; der Lampenzustand liegt ausschließlich im isolierten 64-KB-Speicher des Skills. Es werden keine Tastatureingaben erfasst, ohne Werbung und ohne Bezahlung."
+    "zh-CN": "100% 纯本地离线运行：零网络请求，不加载任何外链资源；只读取你正在养的猫的透明抓拍图，灯的状态仅保存在本技能自己的隔离存储中（≤ 64 KB）；不记录任何按键内容，无广告、无收费。",
+    "zh-TW": "100% 純本機離線執行：零網路請求，不載入任何外鏈資源；只讀取你正在養的貓的透明抓拍圖，燈的狀態僅保存在本技能自己的隔離儲存中（≤ 64 KB）；不記錄任何按鍵內容，無廣告、無收費。",
+    "en-US": "100% local and offline: zero network requests and no external assets. The skill only reads the transparent snapshot of your current cat; the light state lives in this skill's own 64 KB isolated storage. No keystroke content is ever recorded, with no ads and no payments.",
+    "ja-JP": "完全ローカル・オフライン：通信ゼロ、外部リソースの読み込みなし。現在の愛猫の透過キャプチャだけを読み取り、点灯状態は本スキル専用の 64 KB 隔離ストレージにのみ保存します。キー入力内容は一切記録せず、広告・課金もありません。",
+    "ko-KR": "100% 로컬 오프라인: 네트워크 요청과 외부 리소스가 전혀 없습니다. 현재 고양이의 투명 캡처만 읽고, 전구 상태는 이 스킬 전용 64 KB 격리 저장소에만 보관합니다. 키 입력 내용은 기록하지 않으며 광고나 유료 요소도 없습니다.",
+    "es-ES": "100% local y sin conexión: cero solicitudes de red y ningún recurso externo. Solo lee la captura transparente de tu gato actual; el estado de las luces vive únicamente en el almacenamiento aislado de 64 KB de la habilidad. Nunca se registran pulsaciones, sin anuncios ni pagos.",
+    "pt-BR": "100% local e offline: zero requisições de rede e nenhum recurso externo. Lê apenas a captura transparente do seu gato atual; o estado das luzes fica somente no armazenamento isolado de 64 KB da habilidade. Nenhuma tecla é registrada, sem anúncios e sem pagamentos.",
+    "ru-RU": "100% локально и офлайн: никаких сетевых запросов и внешних ресурсов. Скилл читает только прозрачный снимок вашего кота, а состояние гирлянды хранится исключительно в изолированном хранилище скилла (64 КБ). Ввод с клавиатуры не записывается, рекламы и платежей нет.",
+    "de-DE": "100% lokal und offline: keine Netzwerkanfragen und keine externen Ressourcen. Der Skill liest nur den transparenten Snapshot deiner aktuellen Katze; der Lampenzustand liegt ausschließlich im isolierten 64-KB-Speicher des Skills. Es werden keine Tastatureingaben erfasst, ohne Werbung und ohne Bezahlung."
    },
    "sourcePath": "skills/cat-christmas-tree",
-   "packFile": "packs/cat-christmas-tree@1.0.0.kcskill.json",
-   "packSha256": "3a41d4278fc7794f638c5ed17629baaea331425acd564cc7bfcd5e93adcb8da1",
-   "packBytes": 35444,
+   "packFile": "packs/cat-christmas-tree@1.2.0.kcskill.json",
+   "packSha256": "f34fe35a40cee4178848fa11fef4165f2bd04efc1181d6c95e7270fdba9cd8f8",
+   "packBytes": 517581,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <defs>\n    <linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#1b2440\"/>\n      <stop offset=\"100%\" stop-color=\"#2f3b5e\"/>\n    </linearGradient>\n    <linearGradient id=\"tree\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#2e7d4f\"/>\n      <stop offset=\"100%\" stop-color=\"#1a4d30\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#sky)\"/>\n  <circle cx=\"12\" cy=\"10\" r=\"1.5\" fill=\"#ffffff\" opacity=\"0.7\"/>\n  <circle cx=\"48\" cy=\"14\" r=\"1.2\" fill=\"#ffffff\" opacity=\"0.5\"/>\n  <circle cx=\"54\" cy=\"28\" r=\"1\" fill=\"#ffffff\" opacity=\"0.6\"/>\n  <circle cx=\"8\" cy=\"34\" r=\"1\" fill=\"#ffffff\" opacity=\"0.5\"/>\n  <polygon points=\"32,14 20,36 44,36\" fill=\"url(#tree)\"/>\n  <polygon points=\"32,22 17,46 47,46\" fill=\"url(#tree)\"/>\n  <rect x=\"29\" y=\"46\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#6b4a2e\"/>\n  <circle cx=\"32\" cy=\"24\" r=\"1.8\" fill=\"#ffd166\"/>\n  <circle cx=\"25\" cy=\"34\" r=\"1.5\" fill=\"#ff6b6b\"/>\n  <circle cx=\"39\" cy=\"34\" r=\"1.5\" fill=\"#4ecdc4\"/>\n  <circle cx=\"21\" cy=\"44\" r=\"1.5\" fill=\"#ffe66d\"/>\n  <circle cx=\"43\" cy=\"44\" r=\"1.5\" fill=\"#ff9f1c\"/>\n  <path d=\"M10 56 Q20 52 30 56 T54 56\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1.6\" opacity=\"0.5\" stroke-linecap=\"round\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -1228,7 +1287,7 @@
    "schemaVersion": 1,
    "id": "cat-racing",
    "code": "KCS-CAT-RACING",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "apiVersion": 1,
    "minClientVersion": "5.2.3",
    "author": "赵财猫值班",
@@ -1267,19 +1326,19 @@
     "en-US": "Put your own 赵财猫值班 behind the wheel, from the sunny bay to the neon city."
    },
    "description": {
-    "zh-CN": "当前桌宠自动上车，支持内置及自定义猫咪的 2D、3D 形象。挑选赛车和原创配乐，与五位车手竞速。沿弯道收集小鱼，踩过加速带，在直道冲刺。支持键盘和屏幕按钮，按赛道、模式与圈数保存纪录，计时赛可与个人最佳影车同跑。",
-    "zh-TW": "目前的桌寵自動上車，支援內建及自訂貓咪的 2D、3D 形象。挑選賽車和原創配樂，與五位車手競速。沿彎道收集小魚，踩過加速帶，在直道衝刺。支援鍵盤和螢幕按鈕，依賽道、模式與圈數保存紀錄，計時賽可與個人最佳影車同跑。",
-    "en-US": "Race with your active 2D or 3D pet, including custom cats. Pick a kart and original soundtrack. Collect fish, hit boost pads and sprint out of turns. Use keys or on-screen controls. Save records per course, mode and lap count, with a personal ghost in time trials."
+    "zh-CN": "让正在养的猫咪握住方向盘，支持内置和自定义的 2D、3D 桌宠。车手镜头显示桌宠实拍，追车时的背影根据实拍绘制。任选三条赛道、三辆赛车和三首配乐，与五位车手竞速，或在计时赛挑战自己的最佳影车。弹射起跑、跟车充能，挑战 12 枚赛道印章。支持键盘和屏幕按钮，成绩保存在本机。",
+    "zh-TW": "讓正在養的貓咪握住方向盤，支援內建和自訂的 2D、3D 桌寵。車手鏡頭顯示桌寵實拍，追車時的背影依實拍繪製。任選三條賽道、三輛賽車和三首配樂，與五位車手競速，或在計時賽挑戰自己的最佳影車。彈射起跑、跟車充能，挑戰 12 枚賽道印章。支援鍵盤和螢幕按鈕，成績儲存在本機。",
+    "en-US": "Put your own 2D or 3D cat behind the wheel, including custom pets. The driver camera shows your pet’s portrait, and the chase view draws a matching coat from it. Choose from three tracks, karts and songs. Race five rivals or chase your best ghost with keys or on-screen controls. Time your launch, draft behind rivals and collect 12 stamps. Records stay on your device."
    },
    "privacyNote": {
-    "zh-CN": "纯本地离线。当前桌宠的透明图和资料仅在内存中用于展示车手。仅保存选项、成绩和计时赛影车的时间与位置，不记录按键内容或活动统计。",
-    "zh-TW": "純本機離線。目前桌寵的透明圖和資料僅在記憶體中用於顯示車手。僅儲存選項、成績和計時賽影車的時間與位置，不記錄按鍵內容或活動統計。",
-    "en-US": "Offline. Pet images and details stay in memory to display the driver. Only preferences, race results and ghost times and positions are saved. No key logging or activity statistics."
+    "zh-CN": "纯本地离线。当前桌宠的透明图和资料仅在内存中用于展示车手。仅保存选项、印章、成绩和计时赛影车的时间与位置，不记录按键内容或活动统计。",
+    "zh-TW": "純本機離線。目前桌寵的透明圖和資料僅在記憶體中用於顯示車手。僅儲存選項、印章、成績和計時賽影車的時間與位置，不記錄按鍵內容或活動統計。",
+    "en-US": "Offline. Pet images and details stay in memory to display the driver. Only preferences, stamps, race results and ghost times and positions are saved. No key logging or activity statistics."
    },
    "sourcePath": "skills/cat-racing",
-   "packFile": "packs/cat-racing@1.0.1.kcskill.json",
-   "packSha256": "2f80aa4abd6a7917e4c5dee442461bdde377860c9cdd1aa615f86b6b26dd7088",
-   "packBytes": 145300,
+   "packFile": "packs/cat-racing@1.1.0.kcskill.json",
+   "packSha256": "6db060571674ef28642f9931211d250957f4fb25838e52af480184b0b9e8f0bd",
+   "packBytes": 177978,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"#142950\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\">\n  <path fill=\"#51ceff\" stroke=\"none\" d=\"M16 2h32q14 0 14 14v32q0 14-14 14H16Q2 62 2 48V16Q2 2 16 2Z\"/>\n  <path fill=\"#ffa942\" d=\"M15 29 14 10q1-5 13 4h11q14-11 13-3l-1 15q10 16-17 17T15 29Z\"/>\n  <path fill=\"#fff4db\" stroke=\"none\" d=\"M18 29q7-7 14-4 8-4 17 4l-2 10H20Z\"/>\n  <path d=\"M22 26v2m20-2v2M30 29h4m-2 0v2M29 15l1 3m6-3-1 3\"/>\n  <path stroke-width=\"6\" d=\"M11 41v12m42-12v12\"/>\n  <path fill=\"#ff4845\" d=\"M10 45q3-11 22-11t22 11v7H10Z\"/>\n  <path fill=\"#fff7e5\" stroke=\"none\" d=\"M28 36h8l3 14H25Z\"/>\n  <path stroke-width=\"5\" stroke=\"#ffdf51\" d=\"M17 44h4m22 0h4\"/>\n  <path d=\"M11 53h42M4 32h5m46 0h5\"/>\n</svg>"
   },
   {
@@ -1394,70 +1453,6 @@
    "packSha256": "66450b5d056fbf451d7e7cfe7f08bbc352f92b18d4c4911f516fe557bbb576db",
    "packBytes": 43895,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M8 5.5L6 2.8L4.8 6.4\" />\n  <path d=\"M16 5.5L18 2.8L19.2 6.4\" />\n  <rect x=\"3\" y=\"5\" width=\"18\" height=\"16.5\" rx=\"3.2\" />\n  <path d=\"M14.8 5.2L21 11.4V18.2\" />\n  <circle cx=\"9.4\" cy=\"13.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\" />\n  <circle cx=\"14.6\" cy=\"13.6\" r=\"1.05\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M10.6 16.4c.5.7 2.3.7 2.8 0\" />\n</svg>",
-   "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
-  },
-  {
-   "schemaVersion": 1,
-   "id": "cat-tail-bartender",
-   "code": "KCS-CAT-TAILBAR",
-   "version": "1.0.0",
-   "apiVersion": 1,
-   "minClientVersion": "5.2.3",
-   "author": "赵财猫值班",
-   "license": "MIT",
-   "official": false,
-   "featured": false,
-   "category": "companion",
-   "platforms": [
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "offlineOnly": true,
-   "permissions": [
-    "pet.snapshot",
-    "pet.meta",
-    "storage.local",
-    "image.export",
-    "pet.reminder"
-   ],
-   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
-   "window": {
-    "width": 480,
-    "height": 860,
-    "resizable": true,
-    "minWidth": 420,
-    "minHeight": 720
-   },
-   "name": {
-    "zh-CN": "猫咪调酒",
-    "zh-TW": "貓咪調酒",
-    "en-US": "Cat Tail Bartender",
-    "ja-JP": "ねこテイル・バーテンダー"
-   },
-   "tagline": {
-    "zh-CN": "深夜黑吧台，你养的猫站台后调「猫尾酒」：投喂 3 份材料，命中配方就出杯，攒熟练度升到猫尾酒大师",
-    "zh-TW": "深夜黑吧台，你養的貓站台後調「貓尾酒」：投餵 3 份材料，命中配方就出杯，攢熟練度升到貓尾酒大師",
-    "en-US": "A midnight black bar where your own cat shakes up Cat-Tails: feed 3 ingredients, hit a recipe, unlock new drinks and level up to Cat-Tail Master",
-    "ja-JP": "深夜の黒いバーで、飼い猫が「キャットテイル」をシェイク。材料3つを投入してレシピを当て、熟練度を上げてマスターへ"
-   },
-   "description": {
-    "zh-CN": "把 3 份材料推进吧台，你正在养的猫会摇壶、出杯：命中 18 个常规配方就解锁新酒单，调错则端出一杯「黑暗料理」并扭头把杯子推给你。熟练度攒够后猫从「爪爪学徒」升到「猫尾酒大师」，特定组合在等级达标时会调出 6 款金色描边的隐藏款。进度全部本地存档，可导出 1080×1440 竖版分享图。",
-    "zh-TW": "把 3 份材料推進吧台，你正在養的貓會搖壺、出杯：命中 18 個常規配方就解鎖新酒單，調錯則端出一杯「黑暗料理」並扭頭把杯子推給你。熟練度攢夠後貓從「爪爪學徒」升到「貓尾酒大師」，特定組合在等級達標時會調出 6 款金色描邊的隱藏款。進度全部本地存檔，可匯出 1080×1440 豎版分享圖。",
-    "en-US": "Slide 3 ingredients across the counter and your active cat shakes, then serves. Hit one of 18 recipes to unlock the menu; miss and it slides you a \"dark dish\" with a sideways glance. Proficiency ranks the cat from Paw Apprentice to Cat-Tail Master, and 6 gold-outlined secret drinks only appear on the right combos at the right rank. All progress stays local; export a 1080×1440 poster.",
-    "ja-JP": "材料3つをカウンターに置くと、飼い猫がシェイクして提供。18種のレシピに当たれば新メニュー解放、外すと「闇料理」を横目で押し出します。熟練度で「肉球見習い」から「キャットテイルマスター」へ昇格し、条件を満たすと金縁の隠しメニュー6種が登場。進行状況はローカル保存、1080×1440の縦長ポスターを書き出せます。"
-   },
-   "privacyNote": {
-    "zh-CN": "100% 纯本地离线运行：零网络请求，不读取任何按键内容，只在你点「分享」时抓拍一次当前猫咪并生成图片，进度仅存于本技能隔离存储（< 64 KB）。",
-    "zh-TW": "100% 純本地離線運行：零網路請求，不讀取任何按鍵內容，只在你點「分享」時抓拍一次當前貓咪並產生圖片，進度僅存於本技能隔離儲存（< 64 KB）。",
-    "en-US": "100% local & offline: zero network requests, never reads keystrokes, snapshots your cat only when you tap Share, and keeps progress in this skill's isolated storage (< 64 KB).",
-    "ja-JP": "完全ローカル・オフライン動作：通信ゼロ、キー入力は一切読まず、「共有」を押した時だけ愛猫を撮影。進行状況は本スキルの隔離ストレージ（64KB未満）にのみ保存します。"
-   },
-   "sourcePath": "skills/cat-tail-bartender",
-   "packFile": "packs/cat-tail-bartender@1.0.0.kcskill.json",
-   "packSha256": "732477e41404441d32db4a25afd9be1de7c9a3f6ae5a92f67fba3bd3700dd3e8",
-   "packBytes": 66978,
-   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 8.4 L4.6 4.4 L8.2 7.6\" />\n  <path d=\"M19 8.4 L19.4 4.4 L15.8 7.6\" />\n  <path d=\"M4.6 8.4 L19.4 8.4\" />\n  <path d=\"M5 8.4 C5 12.6 8 15.4 12 15.4 C16 15.4 19 12.6 19 8.4\" />\n  <path d=\"M7 11.6 C8.4 12.8 9.6 13.6 12 13.6 C14.4 13.6 15.6 12.8 17 11.6\" fill=\"currentColor\" opacity=\"0.22\" stroke=\"none\" />\n  <circle cx=\"12\" cy=\"10.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M12 15.4 L12 19.4\" />\n  <path d=\"M8.6 20.4 L15.4 20.4\" />\n  <path d=\"M17.8 7.4 C20.8 5.4 21.6 9.2 20 10\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
   {
@@ -1764,6 +1759,70 @@
    "packSha256": "62d59767dc35c5c18d45883e381900884d03e5db6e6393746d0dd9c9f35cda82",
    "packBytes": 110788,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"4\" />\n  <path d=\"M7 15.5l3-3.5 2.8 2.2L17 9.5\" />\n  <circle cx=\"17\" cy=\"9.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\" />\n</svg>"
+  },
+  {
+   "schemaVersion": 1,
+   "id": "daily-work-note",
+   "code": "KCS-DAILY-NOTE",
+   "version": "1.1.0",
+   "apiVersion": 2,
+   "minClientVersion": "5.2.5",
+   "author": "老吴 (Hxc0815)",
+   "authorUrl": "https://github.com/Hxc0815",
+   "license": "MIT",
+   "official": false,
+   "featured": false,
+   "category": "productivity",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": true,
+   "permissions": [
+    "storage.local",
+    "pet.reminder",
+    "pet.react",
+    "pet.snapshot",
+    "image.export"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "width": 420,
+    "height": 640,
+    "resizable": true,
+    "minWidth": 360,
+    "minHeight": 520
+   },
+   "name": {
+    "zh-CN": "每日工作便签",
+    "zh-TW": "每日工作便籤",
+    "en-US": "Daily Work Note",
+    "ja-JP": "毎日の仕事メモ"
+   },
+   "tagline": {
+    "zh-CN": "按日期记下今天要做的项目，小猫陪你勾完成，下班前替你念一遍",
+    "zh-TW": "按日期記下今天要做的項目，小貓陪你勾完成，下班前替你念一遍",
+    "en-US": "Date-by-date work to-dos with your cat: tick things off and get a nudge before clock-out",
+    "ja-JP": "日付ごとに今日のやることをメモ。猫と一緒にチェックして、退勤前に教えてくれます"
+   },
+   "description": {
+    "zh-CN": "一张深色磨砂便签：上方切换日期，中间写今天要做的项目——回车添加、点圆圈勾完成、单击文字改内容、✕ 删除、一键清空已完成，顶部实时显示「已完成 X/Y」和进度条。每一天的项目按日期分开存放，随时可以翻回前几天补记或回顾，过了零点自动切到新的一天。勾选完成时小猫会开心反应并响一声，全部打完还会冒泡庆祝；猫旁 Dock 常驻显示今日完成进度；可以设一个下班前提醒时间，到点由宿主托管在猫头顶冒泡提醒今天还剩几项（关掉窗口也照常提醒）。还能把当天清单连同猫咪抓拍导出成 1080×1440 分享图。便签文字只写入本技能隔离存储，纯离线运行、不联网。在支持技能快捷键的 赵财猫值班（5.2.6 自建版）中，技能详情面板可为它录制全局快捷键（默认 Alt+N），在任意界面一键唤出便签。",
+    "zh-TW": "一張深色磨砂便籤：上方切換日期，中間寫今天要做的項目——按 Enter 加入、點圓圈勾完成、單擊文字改內容、✕ 刪除、一鍵清空已完成，頂部即時顯示「已完成 X/Y」與進度條。每一天的項目按日期分開存放，隨時可翻回前幾天補記或回顧，過了零點自動切到新的一天。勾選完成時小貓會開心反應並響一聲，全部打完還會冒泡慶祝；貓旁 Dock 常駐顯示今日完成進度；可設下班前提醒時間，到點由宿主託管在貓頭頂冒泡提醒今天還剩幾項（關掉視窗也照常提醒）。還能把當天清單連同貓咪抓拍匯出成 1080×1440 分享圖。便籤文字只寫入本技能隔離儲存，純離線、不連網。在支援技能快捷鍵的 赵财猫值班（5.2.6 自建版）中，技能詳情面板可為它錄製全域快捷鍵（預設 Alt+N），在任何介面一鍵喚出便籤。",
+    "en-US": "A dark frosted note card: switch dates at the top and write down what you need to do today — press Enter to add, click the circle to tick it off, click the text to edit, ✕ to delete, and clear all finished items in one click, with a live done/total counter and progress bar. Each day's items are stored separately by date, so you can flip back to earlier days any time; the note rolls over to a new day after midnight. Ticking something makes your cat react happily with a chime, and finishing everything pops a celebration bubble. The Skill Dock keeps today's progress, and an optional pre-clock-out reminder is hosted by the app so the cat still nudges you even when the window is closed. Export the day's list together with your cat's snapshot as a 1080×1440 share image. All note text lives only in this skill's isolated storage — fully offline, no network. In 赵财猫值班 builds that support skill hotkeys (5.2.6 custom build), the skill detail panel lets you record a global shortcut (default Alt+N) to summon the note from any window.",
+    "ja-JP": "ダークなすりガラス風メモ帳：上部で日付を切り替え、今日やることを書くだけ——Enter で追加、丸をクリックで完了、文字をクリックで編集、✕ で削除、完了済みを一括クリア。上部には「完了 X/Y」と進捗バーを常時表示します。日ごとに項目を分けて保存するので、前の日へ戻って追記や振り返りも自由、日付が変わると自動で新しい一日に切り替わります。完了にすると猫が喜んで鳴き、全部終わると吹き出しでお祝い。Dock には今日の進捗を常時表示し、退勤前のリマインダー時刻を設定すれば、ウィンドウを閉じていても猫が頭上に吹き出しで残りの件数を知らせます。当日のリストは猫のスナップショットと一緒に 1080×1440 の共有画像として書き出せます。メモの内容は本スキルの隔離ストレージにのみ保存され、完全オフラインで動作します。スキルショートカット対応の 赵财猫值班（5.2.6 自建版）では、スキル詳細パネルからグローバルショートカット（既定 Alt+N）を録画でき、どの画面からでも一発でメモを呼び出せます。"
+   },
+   "privacyNote": {
+    "zh-CN": "100% 纯本地离线运行（零外网沙箱）：便签文字与日期分组只写入本技能隔离存储（上限 512 KB，较早日期会自动清理），不联网、不读取按键内容、密码框、窗口标题或系统状态；猫咪抓拍只在页面与分享图内渲染，不落盘、不上传；pet.reminder 仅用于下班前提醒，遵守全局免打扰与静音设置。",
+    "zh-TW": "100% 純本機離線執行（零外網沙箱）：便籤文字與日期分組只寫入本技能隔離儲存（上限 512 KB，較早日期會自動清理），不連網、不讀取按鍵內容、密碼框、視窗標題或系統狀態；貓咪抓拍只在頁面與分享圖內渲染，不落盤、不上傳；pet.reminder 僅用於下班前提醒，遵守全域免打擾與靜音設定。",
+    "en-US": "100% local and offline (zero-network sandbox): note text and date buckets are stored only in this skill's isolated storage (512 KB cap, older days are trimmed automatically). No network requests, no keystroke contents, password fields, window titles or system state are read. The cat snapshot is rendered only inside the page and the share image — never written to storage or uploaded. pet.reminder is used solely for the pre-clock-out reminder and respects global do-not-disturb and mute settings.",
+    "ja-JP": "100% ローカル・オフライン（通信ゼロのサンドボックス）：メモ本文と日付ごとのデータは本スキルの隔離ストレージにのみ保存されます（上限 512 KB、古い日付は自動的に整理）。通信は行わず、キー入力内容・パスワード欄・ウィンドウタイトル・システム状態は一切読み取りません。猫のスナップショットは画面と共有画像の中で描画されるだけで、保存も送信もされません。pet.reminder は退勤前リマインダーにのみ使用し、全体のサイレント／ミュート設定に従います。"
+   },
+   "sourcePath": "skills/daily-work-note",
+   "packFile": "packs/daily-work-note@1.1.0.kcskill.json",
+   "packSha256": "9312e1ced7cdaffdc68a5a59f2ec07f322f84d42ab5271a8e8cf7456e31aedf9",
+   "packBytes": 66103,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4.2\" y=\"3.4\" width=\"15.6\" height=\"17.2\" rx=\"4\" fill=\"rgba(142,222,90,0.16)\"/>\n  <path d=\"M8 8.4h8\"/>\n  <path d=\"M8.3 12.5l1.7 1.7 3.1-3.4\"/>\n  <path d=\"M14.2 13.1h1.9M8 16.7h8\"/>\n</svg>"
   },
   {
    "schemaVersion": 1,
@@ -2277,6 +2336,66 @@
    "packBytes": 87350,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect x=\"3\" y=\"3\" width=\"58\" height=\"58\" rx=\"16\" fill=\"#FBF7F1\" stroke=\"#E4DACA\" stroke-width=\"2\"/>\n  <path d=\"M16 26 L20 12 L29 20 M48 26 L44 12 L35 20\" fill=\"#2C2A27\" stroke=\"#2C2A27\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <path d=\"M32 18 C21 18 15 25 15 33 C15 42 21 47 32 47 C43 47 49 42 49 33 C49 25 43 18 32 18 Z\" fill=\"#3A3733\"/>\n  <circle cx=\"24.5\" cy=\"32\" r=\"3.6\" fill=\"#F6E7C9\"/>\n  <circle cx=\"39.5\" cy=\"32\" r=\"3.6\" fill=\"#F6E7C9\"/>\n  <circle cx=\"24.8\" cy=\"32.4\" r=\"1.7\" fill=\"#2C2A27\"/>\n  <circle cx=\"39.2\" cy=\"32.4\" r=\"1.7\" fill=\"#2C2A27\"/>\n  <path d=\"M28.5 38.5 L32 40.6 L35.5 38.5\" fill=\"none\" stroke=\"#F6E7C9\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>\n  <rect x=\"14\" y=\"50\" width=\"36\" height=\"6\" rx=\"3\" fill=\"#EDE4D6\"/>\n  <rect x=\"14\" y=\"50\" width=\"21\" height=\"6\" rx=\"3\" fill=\"#C9873F\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
+  },
+  {
+   "schemaVersion": 1,
+   "id": "kuro-calc",
+   "code": "KCS-KURO-CALC",
+   "version": "1.0.0",
+   "apiVersion": 2,
+   "minClientVersion": "5.2.5",
+   "author": "老吴 (Hxc0815)",
+   "authorUrl": "https://github.com/Hxc0815",
+   "license": "MIT",
+   "official": false,
+   "featured": false,
+   "category": "productivity",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": true,
+   "permissions": [
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "width": 420,
+    "height": 660,
+    "resizable": true,
+    "minWidth": 360,
+    "minHeight": 560
+   },
+   "name": {
+    "zh-CN": "猫猫计算器",
+    "zh-TW": "貓貓計算機",
+    "en-US": "KuroCalc",
+    "ja-JP": "くろ電卓"
+   },
+   "tagline": {
+    "zh-CN": "亮绿深色 / 米白黄两套配色，四则运算 + 科学小键，键盘盲打也能算",
+    "zh-TW": "亮綠深色 / 米白黃兩套配色，四則運算 + 科學小鍵，鍵盤盲打也能算",
+    "en-US": "Dark-green and cream-yellow skins, arithmetic plus handy science keys, full keyboard input",
+    "ja-JP": "ダークグリーン／クリームイエローの2スキン、四則演算と便利な科学キー、キーボード入力対応"
+   },
+   "description": {
+    "zh-CN": "一只安静好用的桌面计算器：上方算式、下方大号结果，自动千分位、超长自动缩放。按钮参照 iOS 风计算器布局——顶部一排小胶囊（√、π、x²、⌫），主键盘 4 列大圆角键（C、+/−、%、运算符列 + 数字区，0 跨两列，右下角实心 =）。支持加减乘除、百分比、正负号、平方根、π、平方与退格；按完运算符后当前数字仍留在输入区，连续按 = 会用结果自乘；错误（如负数开方）会显示「错误」并自动恢复。完整键盘操作：数字、+ − * /、Enter 或 = 求值、Backspace 退格、Delete/Esc 清空、C 清空、Ctrl/Cmd+C 复制结果。两套配色可在右上角 ⚙ 设置里切换：深色亮绿（#16181b + #8ede5a）与米白黄（奶油底 + 暖黄），切换即时生效并记住；最后一次算式与结果也会保存在本技能隔离存储。100% 纯本地离线，仅申请 storage.local，不联网、不读按键内容。",
+    "zh-TW": "一隻安靜好用的桌面計算機：上方算式、下方大號結果，自動千分位、超長自動縮放。按鈕參照 iOS 風計算機佈局——頂部一排小膠囊（√、π、x²、⌫），主鍵盤 4 欄大圓角鍵（C、+/−、%、運算符欄 + 數字區，0 跨兩欄，右下角實心 =）。支援加減乘除、百分比、正負號、平方根、π、平方與退格；按完運算符後目前數字仍留在輸入區，連續按 = 會用結果自乘；錯誤（如負數開方）會顯示「錯誤」並自動恢復。完整鍵盤操作：數字、+ − * /、Enter 或 = 求值、Backspace 退格、Delete/Esc 清空、C 清空、Ctrl/Cmd+C 複製結果。兩套配色可在右上角 ⚙ 設定裡切換：深色亮綠（#16181b + #8ede5a）與米白黃（奶油底 + 暖黃），切換即時生效並記住；最後一次算式與結果也會保存在本技能隔離儲存。100% 純本地離線，僅申請 storage.local，不連網、不讀按鍵內容。",
+    "en-US": "A quiet, handy desktop calculator: expression on top, big result below, automatic thousands separators and auto-shrink for long numbers. Key layout follows an iOS-style calculator — a row of small function pills on top (√, π, x², ⌫) and a 4-column grid of big rounded keys (C, +/−, %, operator column plus number pad, 0 spanning two columns, solid = at bottom right). Supports + − × ÷, percent, sign flip, square root, π, square and backspace; after pressing an operator the current number stays in the entry area, and pressing = again squares the result; errors such as the square root of a negative number show \"Error\" and recover automatically. Full keyboard control: digits, + − * /, Enter or = to evaluate, Backspace to delete, Delete/Esc to clear, C to clear, Ctrl/Cmd+C to copy the result. Two color themes can be switched in the top-right ⚙ settings: Dark green (#16181b + #8ede5a) and Cream yellow (cream base + warm yellow); switching applies instantly and is remembered, and the last expression and result are saved too. 100% local and offline, requests only storage.local, no network, never reads keystroke contents.",
+    "ja-JP": "静かで使いやすいデスクトップ電卓：上部に式、下部に大きな結果、桁区切り自動表示と長い数字の自動縮小つき。キー配置は iOS 風電卓——上部に小さなファンクションピル（√、π、x²、⌫）、本体は 4 列の大きな角丸キー（C、+/−、%、演算子列＋数字キー、0 は 2 列分、右下は塗りつぶしの =）。四則演算、パーセント、符号反転、平方根、π、2 乗、バックスペースに対応。演算子を押した後も入力中の数字はそのまま残り、続けて = を押すと結果を 2 乗します。負数の平方根などのエラーは「エラー」と表示して自動復帰。キーボード操作にも完全対応：数字、+ − * /、Enter または = で計算、Backspace で削除、Delete/Esc でクリア、C でクリア、Ctrl/Cmd+C で結果コピー。右上の ⚙ 設定で配色を切替可能：ダークグリーン（#16181b + #8ede5a）とクリームイエロー（クリーム地＋暖かい黄色）。切替は即時反映され記憶され、最後の式と結果も保存されます。100% ローカル・オフライン、権限は storage.local のみ、通信なし、キー入力内容は読み取りません。"
+   },
+   "privacyNote": {
+    "zh-CN": "100% 纯本地离线运行（零外网沙箱）：仅申请 storage.local，只在本技能隔离存储（上限 512 KB）里保存配色偏好与最近一次算式/结果（几十字节）；不联网、不发起任何请求、不读取按键内容、密码框、窗口标题或系统状态，不含统计、埋点或广告。",
+    "zh-TW": "100% 純本地離線執行（零外網沙箱）：僅申請 storage.local，只在本技能隔離儲存（上限 512 KB）裡保存配色偏好與最近一次算式/結果（數十位元組）；不連網、不發起任何請求、不讀取按鍵內容、密碼框、視窗標題或系統狀態，不含統計、埋點或廣告。",
+    "en-US": "100% local and offline (zero-network sandbox): requests only storage.local and stores just the color theme preference plus the last expression/result (a few dozen bytes) in this skill's isolated storage (512 KB cap). No network access, no requests, no reading of keystroke contents, password fields, window titles or system state; no analytics, tracking or ads.",
+    "ja-JP": "100% ローカル・オフライン（通信ゼロのサンドボックス）：権限は storage.local のみ、本スキルの隔離ストレージ（上限 512 KB）に配色設定と直近の式・結果（数十バイト）だけを保存します。通信やリクエストは一切行わず、キー入力内容・パスワード欄・ウィンドウタイトル・システム状態も読み取りません。統計・トラッキング・広告はありません。"
+   },
+   "sourcePath": "skills/kuro-calc",
+   "packFile": "packs/kuro-calc@1.0.0.kcskill.json",
+   "packSha256": "144d2eac6956087322a6ba1988af5621589cbcafe92685c44c4638b875f182ff",
+   "packBytes": 33860,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"4.6\" y=\"2.8\" width=\"14.8\" height=\"18.4\" rx=\"3.6\" fill=\"rgba(142,222,90,0.16)\"/>\n  <rect x=\"7.6\" y=\"5.8\" width=\"8.8\" height=\"3.2\" rx=\"1.2\"/>\n  <path d=\"M8.6 12.4h.01M12 12.4h.01M15.4 12.4h.01M8.6 15.8h.01M12 15.8h.01M8.6 19h.01M12 19h.01\"/>\n  <path d=\"M15.4 15.2v4.2M13.3 17.3h4.2\"/>\n</svg>"
   },
   {
    "schemaVersion": 1,
@@ -2823,7 +2942,7 @@
    "schemaVersion": 1,
    "id": "salary-report",
    "code": "KCS-SALARY",
-   "version": "2.6.0",
+   "version": "2.6.1",
    "apiVersion": 2,
    "minClientVersion": "5.2.5",
    "author": "赵财猫值班",
@@ -2864,9 +2983,9 @@
     "ja-JP": "給料が秒単位で増えていく。今日稼いだものも一目で"
    },
    "description": {
-    "zh-CN": "纯插件版：按秒计薪，支持日薪/月薪、自定义上下班时间与午休、加班倍率、发薪日与工作日。面板显示金额、状态、倒计时、上班进度、时薪/本月累计/距发薪日/今日日薪、心愿进度与毒鸡汤；支持关窗后宿主托管实时跳动金额、进度条推进与午休/下班/加班自动切态（dock.liveRate），并接入后台提醒（pet.reminder）在关窗后按时弹出定时与心愿达成气泡，向下兼容 v5.2.5。全部本地离线计算。",
+    "zh-CN": "纯插件版：按秒计薪，支持日薪/月薪、自定义上下班时间与午休、加班倍率、发薪日与工作日。面板显示金额、状态、倒计时、上班进度、时薪/本月累计/距发薪日/今日日薪、心愿进度与毒鸡汤；支持关窗后宿主托管实时跳动金额、进度条推进与午休/下班/加班自动切态（dock.liveRate），并接入后台提醒（pet.reminder）在关窗后按时弹出定时与心愿达成气泡，向下兼容 v5.2.5。全部本地离线计算。（2.6.1：铭牌进度条带最小可见长度，上班初期也能看到进度条）",
     "zh-TW": "純外掛版：按秒計薪，支援日薪/月薪、自訂上下班時間與午休、加班倍率、發薪日與工作日。支援關窗後宿主託管即時跳動金額、進度條推進與午休/下班/加班自動切換（dock.liveRate），並接入背景提醒（pet.reminder）在關窗後按時彈出定時與心願達成氣泡，向下相容 v5.2.5。全部本機離線計算。",
-    "en-US": "Per-second salary tracker with daily/monthly pay, custom work hours, unpaid lunch, overtime multiplier, payday, and workdays. Supports host-managed live Dock rate ticking, smooth progress bar updates, and automatic morning/lunch/afternoon/overtime stage transitions even after closing the window (dock.liveRate), plus background work-hour & wishlist achievement bubbles via pet.reminder (gracefully compatible with v5.2.5). 100% local and offline.",
+    "en-US": "Per-second salary tracker with daily/monthly pay, custom work hours, unpaid lunch, overtime multiplier, payday, and workdays. Supports host-managed live Dock rate ticking, smooth progress bar updates, and automatic morning/lunch/afternoon/overtime stage transitions even after closing the window (dock.liveRate), plus background work-hour & wishlist achievement bubbles via pet.reminder (gracefully compatible with v5.2.5). 100% local and offline. (2.6.1: dock progress bar keeps a minimum visible length even at the start of the workday)",
     "ja-JP": "秒単位の給与トラッカー（日給/月給、勤務時間、昼休み除外、残業倍率、給料日、勤務曜日）。ウィンドウを閉じてもホスト側で金額・進捗バーをリアルタイム更新し、昼休み・退勤・残業へ自動遷移（dock.liveRate）。pet.reminder によるバックグラウンド通知にも対応（v5.2.5 下位互換）。完全オフライン動作。"
    },
    "privacyNote": {
@@ -2876,9 +2995,9 @@
     "ja-JP": "100% ローカル・オフライン：給料設定は本スキルの隔離ストレージにのみ保存されます。送信・通信は一切行わず、キー入力やウィンドウ情報も読み取りません。"
    },
    "sourcePath": "skills/salary-report",
-   "packFile": "packs/salary-report@2.6.0.kcskill.json",
-   "packSha256": "430968f5cd63653340183b3f777952387598fede4828ef61eca6b090e1fe484e",
-   "packBytes": 72028,
+   "packFile": "packs/salary-report@2.6.1.kcskill.json",
+   "packSha256": "1433e0d368606a3ea360050618ea16c5ad48074cc53a2c55892ff1fed618ff67",
+   "packBytes": 73124,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Salary\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#d9ff5e\"/>\n      <stop offset=\"100%\" stop-color=\"#7ce38b\"/>\n    </linearGradient>\n  </defs>\n  <circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"url(#g)\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"23\" fill=\"#16181f\"/>\n  <path d=\"M20 20 L32 34 L44 20\" fill=\"none\" stroke=\"#c8f538\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M32 34 L32 48\" stroke=\"#c8f538\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n  <path d=\"M23 37 L41 37\" stroke=\"#c8f538\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <path d=\"M23 43 L41 43\" stroke=\"#c8f538\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n</svg>"
   },
   {
@@ -3713,9 +3832,9 @@
    "schemaVersion": 1,
    "id": "wooden-fish",
    "code": "KCS-WOODEN-FISH",
-   "version": "1.0.0",
-   "apiVersion": 1,
-   "minClientVersion": "5.2.3",
+   "version": "1.1.0",
+   "apiVersion": 2,
+   "minClientVersion": "5.2.5",
    "author": "赵财猫值班",
    "license": "MIT",
    "official": false,
@@ -3732,6 +3851,7 @@
     "pet.snapshot",
     "pet.meta",
     "storage.local",
+    "pet.react",
     "image.export"
    ],
    "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
@@ -3757,9 +3877,9 @@
     "ko-KR": "탭해서 목어를 두드리고 타이핑으로 공덕을 쌓아요"
    },
    "description": {
-    "zh-CN": "一个 100% 纯本地离线运行的 赵财猫值班 桌面技能。点击木鱼敲一下 +1 功德，猫爪会跟着敲；开启自动模式后，按你真实击键数折算功德（每 N 键 +1，比例可调）。面板用 pet.snapshot 实拍你当前正在养的猫咪，功德与设置保存在本地隔离存储，并支持把「猫咪 + 今日功德 + 木鱼」合成 1080×1440 高清 PNG 分享图，可复制或保存。全程零外网请求，不读取任何按键内容。",
-    "zh-TW": "一個 100% 純本機離線執行的 赵财猫值班 桌面技能。點擊木魚敲一下 +1 功德，貓爪跟著敲；開啟自動模式後，依真實按鍵數折算功德（每 N 鍵 +1，比例可調）。面板用 pet.snapshot 實拍你目前正在養的貓咪，功德與設定存於本機隔離儲存，並支援把「貓咪＋今日功德＋木魚」合成 1080×1440 高清 PNG 分享圖，可複製或儲存。全程零外網請求，不讀取任何按鍵內容。",
-    "en-US": "A fully local, offline 赵财猫值班 desktop skill. Tap the wooden fish to earn +1 merit with a paw tap; enable auto mode to convert real keystrokes into merit (every N keys = +1, adjustable). The panel shows your currently active cat via pet.snapshot, keeps merit and settings in isolated local storage, and exports a 1080x1440 PNG share card with your cat, merit and wooden fish. Zero network requests, never reads key contents.",
+    "zh-CN": "赵财猫值班 桌面技能 v1.1：点木鱼敲一下 +1 功德，真实桌猫同步挥爪并播放敲击音；高保真短柄木槌 45° 挥击、涟漪与功德飘字。击键折算、快照猫咪、1080×1440 功德分享图均保留。纯本地离线，不读取按键内容。",
+    "zh-TW": "赵财猫值班 桌面技能 v1.1：點木魚敲一下 +1 功德，真實桌貓同步揮爪並播放敲擊音；高保真短柄木槌 45° 揮擊、漣漪與功德飄字。擊鍵折算、快照貓咪、1080×1440 功德分享圖均保留。純本機離線，不讀取按鍵內容。",
+    "en-US": "赵财猫值班 desktop skill v1.1: tap the wooden fish for +1 merit while your real desktop cat waves a paw and a knock sound plays. High-fidelity short-handled mallet at 45 degrees, ripples and floating merit. Keeps keystroke conversion, cat snapshot and 1080x1440 share card. Fully offline; never reads key contents.",
     "ja-JP": "完全ローカル・オフラインで動く赵财猫值班デスクトップスキル。木魚をタップすると+1功徳、猫の爪も連動。自動モードでは実際のキー入力数から功徳を換算（Nキーごとに+1、調整可）。pet.snapshotで現在育てている猫を実写表示し、功徳と設定はローカル隔離ストレージに保存。「猫＋今日の功徳＋木魚」を1080×1440のPNG共有画像にしてコピー／保存できます。外部通信ゼロ、キー内容は一切読みません。",
     "ko-KR": "100% 로컬 오프라인 赵财猫值班 데스크톱 스킬. 목어를 탭하면 공덕 +1과 함께 고양이 발이 움직입니다. 자동 모드에서는 실제 키 입력 수를 공덕으로 환산합니다(N키당 +1, 조절 가능). pet.snapshot으로 현재 키우는 고양이를 표시하고, 공덕과 설정은 격리된 로컬 저장소에 보관하며, 「고양이 + 오늘 공덕 + 목어」를 1080×1440 PNG 공유 이미지로 내보낼 수 있습니다. 외부 통신 없으며 키 입력 내용은 읽지 않습니다."
    },
@@ -3771,9 +3891,9 @@
     "ko-KR": "100% 로컬 오프라인: 공덕은 숫자만 저장하며 키 환산은 시간별 집계값만 읽습니다. 키 입력 내용을 기록하거나 업로드하지 않으며 외부 통신이 없습니다."
    },
    "sourcePath": "skills/wooden-fish",
-   "packFile": "packs/wooden-fish@1.0.0.kcskill.json",
-   "packSha256": "68fb4779925082a668195d78732dc12b17d578e31e836b1ce461ab4cbe6b96f5",
-   "packBytes": 39743,
+   "packFile": "packs/wooden-fish@1.1.0.kcskill.json",
+   "packSha256": "096887b32e0462d6a83b7f97adc473daad22a8c5ed291c9137f97a52dc22318c",
+   "packBytes": 41554,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#f6efe2\"/>\n  <path d=\"M14 35c0-8 8.1-14 18-14s18 6 18 14v6c0 3-2.7 5-6 5H20c-3.3 0-6-2-6-5v-6z\" fill=\"#b57f4a\"/>\n  <path d=\"M15 35c0-7 7.6-12.5 17-12.5S49 28 49 35c0 2-1 3.5-3 3.5H18c-2 0-3-1.5-3-3.5z\" fill=\"#c99560\"/>\n  <path d=\"M22 30c3-2.5 7-3.6 10-3.6s7 1.1 10 3.6\" fill=\"none\" stroke=\"#8e5f34\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\n  <circle cx=\"25\" cy=\"38\" r=\"2.4\" fill=\"#7d5230\"/>\n  <circle cx=\"39\" cy=\"38\" r=\"2.4\" fill=\"#7d5230\"/>\n  <path d=\"M30 42c1.3 1.2 2.7 1.2 4 0\" fill=\"none\" stroke=\"#7d5230\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>\n  <path d=\"M46 18l9-9\" stroke=\"#8e5f34\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"47.5\" cy=\"16.5\" r=\"4\" fill=\"#d9a76b\" stroke=\"#8e5f34\" stroke-width=\"1.6\"/>\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
   },
@@ -3863,7 +3983,7 @@
    "schemaVersion": 1,
    "id": "work-countdown",
    "code": "KCS-WORK-COUNTDOWN",
-   "version": "1.1.0",
+   "version": "1.2.1",
    "apiVersion": 1,
    "minClientVersion": "5.2.3",
    "author": "赵财猫值班",
@@ -3899,27 +4019,27 @@
     "ja-JP": "退勤カウントダウン"
    },
    "tagline": {
-    "zh-CN": "距离下班还有多久，一眼看清，到点小猫提醒你",
-    "zh-TW": "距離下班還有多久，一眼看清，到點小貓提醒你",
-    "en-US": "See exactly how long until you clock out, and let the cat remind you",
-    "ja-JP": "退勤までの残り時間がひと目で分かり、時間になると猫が知らせます"
+    "zh-CN": "距离下班还有多久，一眼看清；午休、皮肤、打卡与久坐喝水提醒都在这",
+    "zh-TW": "距離下班還有多久，一眼看清；午休、皮膚、打卡與久坐喝水提醒都在這",
+    "en-US": "See how long until clock-out at a glance, with lunch, skins, punch clock and break reminders",
+    "ja-JP": "退勤までの残り時間がひと目で分かる。昼休み・スキン・打刻・休憩リマインダーも搭載"
    },
    "description": {
-    "zh-CN": "一个只做一件事的倒计时面板：把上班时间和下班时间填进去，它会实时倒数距离下班还有多久，并用一条进度条显示今天已经走完了百分之多少。v1.1.0 全面适配 本客户端 v5.2.5 底部 Skill Dock：关掉窗口后小猫旁照常由客户端原生秒级倒数并展示工作日发光进度条，到点自动弹头顶「到点下班啦」气泡并切换为绿标「已下班」（同时支持待上班 → 工作中自动衔接）。面板底部还有今日按键与鼠标的活跃量、每小时活跃柱状图，数据全部来自 赵财猫值班 内核脱敏后的每小时数字聚合，只统计次数、不记录任何按下的内容。上下班时间与提醒偏好只写进本技能自己的隔离存储，纯离线运行、不联网。",
-    "zh-TW": "只做一件事的倒數面板：填入上班與下班時間，它會即時倒數距離下班還有多久，並用進度條顯示今天已走完多少。v1.1.0 全面適配 本客户端 v5.2.5 底部 Skill Dock：關窗後小貓旁照常原生秒級倒數與進度條，到點自動彈下班氣泡並切換已下班綠標。面板下方顯示今日按鍵與滑鼠活躍量、每小時活躍柱狀圖，純離線、不連網。",
-    "en-US": "A countdown panel that does one job: set your start and end time and it ticks down to clock-out with a workday progress bar. Version 1.1.0 integrates 本客户端 v5.2.5 Skill Dock: close the window anytime and your cat's dock keeps counting down natively every second with a glowing workday progress bar, pops a clock-out celebration bubble at zero, and automatically switches to an Off-Work badge (even auto-chaining from before-work into work hours). Below you get today's desensitised keystroke/click counts and hourly chart—100% offline.",
-    "ja-JP": "やることは一つ、退勤までのカウントダウン。始業時刻と終業時刻を入れると残り時間をリアルタイムで表示し、勤務時間の進捗バーも表示します。終業時刻になると猫がリマインドし、パネルを自動で開くこともできます。下部には今日のキー入力・クリック回数と時間帯別のアクティブ推移を表示しますが、これは 赵财猫值班 カーネルが匿名化した毎時の数値集計のみで、入力内容は一切記録しません。設定は本スキルの隔離ストレージにのみ保存され、完全オフラインで動作します。"
+    "zh-CN": "一个把上下班时间变成实时下班倒计时的面板，带工作日进度条（午休不计入已工作，进度条停在午休开始处并标出午休区间，到点后按加班模式显示已加班时长）。关掉窗口后，小猫旁 Skill Dock 仍由客户端原生秒级倒数并显示进度条，到点弹「到点下班啦」气泡。面板下方显示今日按键/点击次数与每小时活跃柱状图，数据仅来自内核脱敏后的每小时次数聚合，不记录任何按键内容。v1.2.1 包含：可开关并自由设置起止时间的中午休息时间；三种皮肤——暗夜亮绿（默认）、浅米色（奶油米白+焦糖棕）、水漾蓝（只保留 Aqua Splash 水蓝 #85CED1 与明黄 #FFE45C 双色）；节奏指标条（本周已过%、距周末、距发薪日，发薪日可选每月 1–31 日）；下班前 5/10/15/20/30 分钟预告（经宿主后台提醒，关掉面板也能收到）；加班模式；上下班与午休时间改用双列「时 / 分」滚轮选择器（支持按住鼠标上下拖动、滚轮、触控滑动、点选并自动吸附，沿用当前皮肤配色）；「今日打卡」支持手工上下班打卡、自动扣除午休统计实时工时、按天保存与重置，默认在小猫出现（打开面板或新一天首次出现）时自动打上班卡，可在打卡卡片内关闭改为纯手工；久坐提醒（30/45/60/90 分钟）与喝水提醒（30/45/60/90/120 分钟）复用宿主后台 interval 提醒，只在上班到下班时段内生效。所有设置与打卡记录只写入本技能隔离存储，纯离线、不联网。",
+    "zh-TW": "把上下班時間變成即時下班倒數的面板，附工作日進度條（午休不計入已工作，進度條停在午休開始處並標出午休區間，到點後依加班模式顯示已加班時長）。關閉視窗後，小貓旁的 Skill Dock 仍由客戶端原生秒級倒數並顯示進度條，到點彈「到點下班啦」氣泡。面板下方顯示今日按鍵／點擊次數與每小時活躍柱狀圖，資料僅來自內核脫敏後的每小時次數聚合，不記錄任何按鍵內容。v1.2.1 包含：可開關並自由設定起訖時間的中午休息時間；三種皮膚——暗夜亮綠（預設）、淺米色（奶油米白＋焦糖棕）、水漾藍（只保留 Aqua Splash 水藍 #85CED1 與明黃 #FFE45C 雙色）；節奏指標條（本週已過 %、距週末、距發薪日，發薪日可選每月 1–31 日）；下班前 5/10/15/20/30 分鐘預告（經宿主後台提醒，關閉面板也收得到）；加班模式；上下班與午休時間改為雙列「時 / 分」滾輪選擇器（支援滑鼠按住拖曳、滾輪、觸控滑動、點選並自動吸附，沿用目前皮膚配色）；「今日打卡」支援手工上下班打卡、自動扣除午休統計即時工時、按天儲存與重設，預設在小貓出現（開啟面板或新的一天首次出現）時自動打上班卡，可在打卡卡片內關閉改為純手工；久坐提醒（30/45/60/90 分鐘）與喝水提醒（30/45/60/90/120 分鐘）複用宿主後台 interval 提醒，只在上班到下班時段內生效。所有設定與打卡記錄只寫入本技能隔離儲存，純離線、不連網。",
+    "en-US": "A panel that turns your work hours into a live clock-out countdown with a workday progress bar (lunch never counts as worked time: the bar pauses at lunch start and marks the break on the track; after clock-out it shows overtime under Overtime mode). Close the window and the Skill Dock beside your cat keeps ticking natively every second with the progress bar, popping a clock-out bubble at zero. Below are today’s keystroke/click counts and an hourly activity chart, built only from the kernel’s desensitised hourly totals — no key content is ever recorded. v1.2.1 includes: a toggleable lunch break with editable start/end times; three skins — Dark Lime (default), Cream (warm beige + caramel) and Aqua (Aqua Splash blue #85CED1 and yellow #FFE45C only); a rhythm strip with week progress %, days until the weekend and days until payday (payday 1–31 configurable); a heads-up reminder 5/10/15/20/30 minutes before clock-out delivered through the host’s background daily reminder so it works with the panel closed; Overtime mode; two-column wheel time pickers for work and lunch times (mouse drag, wheel, touch scroll, tap, snap-to-row, themed to the active skin); a Punch Clock card with manual clock-in/out, live worked time excluding lunch, per-day storage and reset, plus optional auto clock-in when the cat appears (panel opens or first launch of a new day), switchable off right inside the card; and sedentary (30/45/60/90 min) and water (30/45/60/90/120 min) reminders powered by host background interval reminders, active only during work hours. All settings and punch records stay in this skill’s sandboxed storage; 100% offline, no network.",
+    "ja-JP": "勤務時間をリアルタイムの退勤カウントダウンに変えるパネル。勤務進捗バー付き（昼休みは勤務時間に含まず、バーは昼休み開始位置で停止し区間を表示。退勤後は残業モードで残業時間を表示）。ウィンドウを閉じても、猫の隣の Skill Dock がネイティブに毎秒カウントダウンと進捗バーを表示し、退勤時刻にバブルを表示します。下部には今日のキー入力・クリック回数と時間帯別アクティビティを表示（カーネルが匿名化した毎時の回数のみ参照し、入力内容は記録しません）。v1.2.1 の内容：オン/オフと時刻変更ができる昼休み時間、3 種のスキン（ダークライムが既定、クリームベージュ、アクアは Aqua Splash ブルー #85CED1 とイエロー #FFE45C の 2 色のみ）、リズム指標バー（今週の進捗％・週末まで・給料日まで。給料日は毎月 1〜31 日で設定可能）、退勤前 5/10/15/20/30 分のお知らせ（ホストのバックグラウンド毎日リマインダーでパネルを閉じていても通知）、残業モード、始業・終業・昼休み時刻の 2 列ホイールピッカー（マウスドラッグ・ホイール・タッチスクロール・タップ・自動スナップ対応、現在のスキン配色を維持）、「今日の打刻」カード（手動の出退勤打刻、昼休み控除の実働時間、日別保存とリセット、猫が現れたとき＝パネルを開いた時や新しい日に初めて表示された時の自動出勤打刻をカード内スイッチでオフにして手動のみに変更可能）、座りすぎ（30/45/60/90 分）と水分補給（30/45/60/90/120 分）のリマインダー（ホストのバックグラウンド interval リマインダーを利用し、勤務時間帯のみ通知）。設定と打刻記録は本スキルの隔離ストレージにのみ保存し、完全オフライン・ネットワーク接続なしで動作します。"
    },
    "privacyNote": {
-    "zh-CN": "100% 本地离线：上下班时间、提醒开关只写入技能自己的隔离存储；活跃数据只读取内核脱敏后的每小时次数聚合，不接触任何按键字符、密码框或窗口标题；不联网、不读写剪贴板。",
-    "zh-TW": "100% 本機離線：上下班時間與提醒開關只寫入技能自己的隔離儲存；活躍資料只讀取內核脫敏後的每小時次數聚合，不接觸任何按鍵字元、密碼框或視窗標題；不連網。",
-    "en-US": "100% local and offline: work hours and the reminder switch live only in this skill's sandboxed storage. Activity figures come from the kernel's desensitised hourly counts — no key characters, password fields or window titles are ever read. No network access, no clipboard access.",
-    "ja-JP": "100% ローカル・オフライン：勤務時間とリマインダー設定は本スキルの隔離ストレージにのみ保存されます。アクティブ度はカーネルが匿名化した毎時の回数のみを参照し、キー入力内容・パスワード欄・ウィンドウタイトルは一切読み取りません。"
+    "zh-CN": "100% 本地离线：上下班时间、午休时段、提醒开关、发薪日、皮肤、自动打卡开关与今日打卡记录只写入技能自己的隔离存储；活跃数据只读取内核脱敏后的每小时次数聚合，不接触任何按键字符、密码框或窗口标题；不联网、不读写剪贴板。",
+    "zh-TW": "100% 本機離線：上下班時間、午休時段、提醒開關、發薪日、皮膚、自動打卡開關與打卡記錄只寫入本技能自己的隔離儲存；活躍資料只讀取內核脫敏後的每小時次數聚合，不接觸任何按鍵字元、密碼框或視窗標題；不連網、不讀寫剪貼簿。",
+    "en-US": "100% local and offline: work hours, lunch times, reminder switches, payday, skin, auto punch-in setting and punch records live only in this skill’s sandboxed storage. Activity figures come from the kernel’s desensitised hourly counts — no key characters, password fields or window titles are ever read. No network access, no clipboard access.",
+    "ja-JP": "100% ローカル・オフライン：勤務時間、昼休み、リマインダー設定、給料日、スキン、自動打刻設定、打刻記録は本スキルの隔離ストレージにのみ保存されます。アクティブ度はカーネルが匿名化した毎時の回数のみを参照し、キー入力内容・パスワード欄・ウィンドウタイトルは一切読み取りません。ネットワーク接続・クリップボードアクセスもありません。"
    },
    "sourcePath": "skills/work-countdown",
-   "packFile": "packs/work-countdown@1.1.0.kcskill.json",
-   "packSha256": "1ba870fce424be96bbf4a945741ab8508bebc073ee514ea64a84d8d3c9358da3",
-   "packBytes": 36018,
+   "packFile": "packs/work-countdown@1.2.1.kcskill.json",
+   "packSha256": "df36893b9e0b827d417e837389a281daedb4e5e252341b949ff73d26f60628b7",
+   "packBytes": 105483,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"16\" fill=\"#12160f\"/>\n  <circle cx=\"32\" cy=\"30\" r=\"17\" fill=\"none\" stroke=\"#2c3527\" stroke-width=\"4\"/>\n  <path d=\"M32 13a17 17 0 0 1 14.7 8.5\" fill=\"none\" stroke=\"#c7f24a\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <path d=\"M32 21v10l7 4\" fill=\"none\" stroke=\"#f7f4ed\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <rect x=\"16\" y=\"51\" width=\"32\" height=\"6\" rx=\"3\" fill=\"#2c3527\"/>\n  <rect x=\"16\" y=\"51\" width=\"22\" height=\"6\" rx=\"3\" fill=\"#c7f24a\"/>\n</svg>"
   }
  ]

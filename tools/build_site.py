@@ -195,8 +195,13 @@ html = rep(html,
               </span>''', "version pill")
 
 # 钢琴小黑猫：去掉外部升级链接，整块保持隐藏（site.css 强制隐藏）
-html = rep(html, '<a class="plaza-piano-upgrade-tip" id="plaza-piano-upgrade-tip" href="https://kurocat.org/download/" target="_blank" rel="noopener">✨ 升级 v5.2.4 即可获得钢琴 Skill</a>',
-           '<span class="plaza-piano-upgrade-tip" id="plaza-piano-upgrade-tip">✨ 钢琴 Skill</span>', "piano tip")
+# 钢琴小黑猫：去掉外部升级链接（上游每升一版号就变，用正则吃版本号）
+html, _n_tip = re.subn(
+    r'<a class="plaza-piano-upgrade-tip"[^>]*>✨ 升级 v[\d.]+ 即可获得钢琴 Skill</a>',
+    '<span class="plaza-piano-upgrade-tip" id="plaza-piano-upgrade-tip">✨ 钢琴 Skill</span>',
+    html,
+)
+report.append(("piano tip", _n_tip, 1, "OK" if _n_tip == 1 else "!! CHECK"))
 
 # ---------- banner ----------
 html = rep(html, '<span class="plaza-ai-pill" data-i18n="banner.pill">✦ 代码完全公开</span>',
@@ -313,6 +318,16 @@ FETCH_SHIM = (
     'setTimeout(function(){c.abort()},15000);o.signal=c.signal}catch(e){}}'
     'return f.call(this,u,o)}})();</script>\n'
 )
+# 顶栏「返回主页」：上游写的是 href="./"，在我们这儿等于原地刷新（看着像点了没反应），
+# 指到自家品牌首页 home/ 才算真的"回主页"
+_home_fixed, _n_home = re.subn(
+    r'(id="brand-home"\s*\n\s*href=")\./(")',
+    r'\1./home/\2',
+    html,
+)
+html = _home_fixed
+report.append(("brand-home -> ./home/", _n_home, 1, "OK" if _n_home == 1 else "!! CHECK"))
+
 _n_head = html.count("</head>")
 html = html.replace("</head>", FETCH_SHIM + "</head>", 1)
 report.append(("fetch timeout shim", 1 if _n_head else 0, 1, "OK" if _n_head else "!! CHECK"))
@@ -391,7 +406,9 @@ if os.path.exists(os.path.join(SRC_ASSETS, "support-kurocat.webp")):
     shutil.copyfile(os.path.join(SRC_ASSETS, "support-kurocat.webp"), os.path.join(ASSETS, "support-kurocat.webp"))
 
 with open(os.path.join(ASSETS, "site.css"), "w", encoding="utf-8", newline="\n") as f:
-    f.write("/* 赵财猫值班 站点覆盖样式 */\n#plaza-piano-cat{display:none!important}\n"
+    # 注意：不要在这里隐藏 .plaza-piano-cat —— 上游首页那只弹钢琴的卡通猫就靠它，
+    # 之前一句 #plaza-piano-cat{display:none!important} 把它整块藏了（上游只在 <860px 才隐藏）。
+    f.write("/* 赵财猫值班 站点覆盖样式 */\n"
             ".wumao-cta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}\n"
             ".wumao-cta .btn{white-space:nowrap}\n")
 
@@ -425,6 +442,9 @@ for _s in json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8"))
     if os.path.exists(_big) and os.path.getsize(_big) > 1000:
         shutil.copyfile(_big, _p)
         _pv_fix += 1
+    elif _s.get("iconSvg"):
+        # 上游新上架但还没做配图的技能：registry 自带 iconSvg，卡片会用它兜底，不算缺图
+        _pv_ok += 1
     else:
         _pv_miss += 1
 report.append(("previews ok/fix/miss %d" % _pv_miss, _pv_ok + _pv_fix, len(
@@ -455,13 +475,24 @@ try:
 except Exception as _e:
     report.append(("own image assets", 0, 0, "FAIL " + str(_e)[:60]))
 
-# 首页挂上自研的 3D 悬浮胖橘（three.js + 我们自己的 GLB）
+# 品牌首页（顶栏「返回主页」的去处）：从 _own\home 拷一份到 site\home
+try:
+    _hs = os.path.join(BASE, "_own", "home", "index.html")
+    _hd = os.path.join(SITE, "home")
+    os.makedirs(_hd, exist_ok=True)
+    shutil.copyfile(_hs, os.path.join(_hd, "index.html"))
+    _hb = os.path.getsize(os.path.join(_hd, "index.html"))
+    report.append(("own home page", _hb // 1024, _hb // 1024, "OK"))
+except Exception as _e:
+    report.append(("own home page", 0, 0, "FAIL " + str(_e)[:60]))
+
+# 清掉早期挂的「自研 3D 悬浮胖橘」注入（three.js + wumao.glb 已下线，改用上游那只卡通钢琴猫）
 try:
     import mount_orange_cat
-    _mc = mount_orange_cat.mount(SITE)
-    report.append(("mount orange cat", 1 if _mc else 0, 1 if _mc else 0, "OK" if _mc else "SKIP"))
+    _mc = mount_orange_cat.unmount(SITE)
+    report.append(("unmount orange cat", _mc, _mc, "OK"))
 except Exception as _e:
-    report.append(("mount orange cat", 0, 0, "FAIL " + str(_e)[:60]))
+    report.append(("unmount orange cat", 0, 0, "FAIL " + str(_e)[:60]))
 
 # 清掉不在注册表里的孤儿图（上游 unlisted 测试条目会留下 cat-companion-time / hydrate-reminder）
 try:
