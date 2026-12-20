@@ -267,41 +267,50 @@ def main():
         f.write(reg)
     files["registry_org.json"] = {"sha": sha(reg), "size": len(reg)}
 
-    # ---------- 4b) 按技能 id 补预览图 ----------
-    # 页面里的预览图是 skills/<id>.webp 动态拼出来的，HTML/JS 里搜不到字面量，只能按 id 取
-    img_ok = 0
-    img_fail = []
-    for _it in (reg_obj.get("skills") or []):
-        _sid = (_it.get("id") or "").strip()
-        if not _sid:
-            continue
-        _key = "skills/%s.webp" % _sid
-        try:
-            _h, _size = download(ORIGIN + "/skills/%s.webp" % _sid,
-                                 os.path.join(UP_SKILLS, "%s.webp" % _sid))
-            files[_key] = {"sha": _h, "size": _size}
-            img_ok += 1
-        except Exception as e:
-            img_fail.append(_sid)
-    log("技能预览图：就绪 %d 张，缺失 %d 张%s" % (
-        img_ok, len(img_fail), ("（" + ",".join(img_fail[:5]) + "…）") if img_fail else ""))
-
-    # ---------- 4c) 技能小预览图 skills/previews/<id>.webp（卡面用这张，比大图轻） ----------
+    # ---------- 4b) 技能小预览图 skills/previews/<id>.webp（卡面用这张，比大图轻） ----------
     pv_ok = pv_fail = 0
-    UP_PV = os.path.join(UP, "previews")
+    UP_PV = os.path.join(UP, 'previews')
     os.makedirs(UP_PV, exist_ok=True)
-    for _it in (reg_obj.get("skills") or []):
-        _sid = (_it.get("id") or "").strip()
+    for _it in (reg_obj.get('skills') or []):
+        _sid = (_it.get('id') or '').strip()
         if not _sid:
             continue
         try:
-            _h, _size = download(ORIGIN + "/skills/previews/%s.webp" % _sid,
-                                 os.path.join(UP_PV, "%s.webp" % _sid), expect_min=1000)
-            files["skills/previews/%s.webp" % _sid] = {"sha": _h, "size": _size}
+            _h, _size = download(ORIGIN + '/skills/previews/%s.webp' % _sid,
+                                 os.path.join(UP_PV, '%s.webp' % _sid), expect_min=1000)
+            files['skills/previews/%s.webp' % _sid] = {'sha': _h, 'size': _size}
             pv_ok += 1
         except Exception:
             pv_fail += 1
-    log("技能小预览图：就绪 %d 张，缺失 %d 张" % (pv_ok, pv_fail))
+    log('技能小预览图：就绪 %d 张，缺失 %d 张' % (pv_ok, pv_fail))
+
+    # ---------- 4c) 技能大图（详情弹窗用） ----------
+    # 上游这一版把 /skills/<id>.webp 撤了，只留 /skills/previews/<id>.webp，
+    # 所以大图直接拿预览图顶：先按老路径试一次，失败就从 previews 目录复制一份。
+    img_ok = 0
+    img_fail = []
+    for _it in (reg_obj.get('skills') or []):
+        _sid = (_it.get('id') or '').strip()
+        if not _sid:
+            continue
+        _key = 'skills/%s.webp' % _sid
+        _dst = os.path.join(UP_SKILLS, '%s.webp' % _sid)
+        try:
+            _h, _size = download(ORIGIN + '/skills/%s.webp' % _sid, _dst)
+            files[_key] = {'sha': _h, 'size': _size}
+            img_ok += 1
+            continue
+        except Exception:
+            pass
+        _pv = os.path.join(UP_PV, '%s.webp' % _sid)
+        if os.path.exists(_pv) and os.path.getsize(_pv) > 1000:
+            shutil.copyfile(_pv, _dst)
+            files[_key] = {'sha': sha(open(_dst, 'rb').read()), 'size': os.path.getsize(_dst)}
+            img_ok += 1
+        else:
+            img_fail.append(_sid)
+    log('技能大图：就绪 %d 张，缺失 %d 张%s' % (
+        img_ok, len(img_fail), ('（' + ','.join(img_fail[:5]) + '…）') if img_fail else ''))
 
     # ---------- 4d) 技能包（客户端安装用，站点必须自己托管） ----------
     UP_PACKS = os.path.join(UP, "packs")

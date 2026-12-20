@@ -126,6 +126,22 @@ HTML_LITERALS = [
 
 # 可见文案里的品牌词，先长后短（避免拆坏专有名）
 BRAND_WORDS = [
+    # 整条仓库 URL 必须先换，否则会被下面的 KuroCat-Skills 规则拆成 qianyiai/wumao-duty 这种半截
+    ("https://cnb.cool/kurocat/KuroCat-Skills", REPO),
+    ("https://github.com/qianyiai/KuroCat-Skills", REPO),
+    ("cnb.cool/kurocat/KuroCat-Skills", "github.com/wuzihan1599/wumao-duty"),
+    ("github.com/qianyiai/KuroCat-Skills", "github.com/wuzihan1599/wumao-duty"),
+    # <code> 里只写了 owner/repo，没有域名前缀，也要在拆 KuroCat-Skills 之前换掉
+    ("qianyiai/KuroCat-Skills", "wuzihan1599/wumao-duty"),
+    ("kurocat/KuroCat-Skills", "wuzihan1599/wumao-duty"),
+    ("cnb.cool/kurocat/wumao-duty", "github.com/wuzihan1599/wumao-duty"),
+    ("github.com/qianyiai/wumao-duty", "github.com/wuzihan1599/wumao-duty"),
+    ("kurocat/wumao-duty", "wuzihan1599/wumao-duty"),
+    ("qianyiai/wumao-duty", "wuzihan1599/wumao-duty"),
+    ("腾讯云 CNB（国内免梯子直连）", "GitHub（免登录可直连）"),
+    ("腾讯云 CNB（国内直连）", "GitHub"),
+    ("腾讯云 CNB", "GitHub"),
+    ("Tencent CNB", "GitHub"),
     ("KuroCat Café", "赵财猫值班咖啡"),
     ("KuroCat 3D Cat Café Barista", "赵财猫值班 3D 咖啡师"),
     ("Classic 3D KuroCat", "经典 3D 胖橘"),

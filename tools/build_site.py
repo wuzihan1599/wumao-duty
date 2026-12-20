@@ -85,6 +85,29 @@ def cut_block(text, start_marker, tag="div", label=""):
     return text[:line_start] + text[j:]
 
 
+def rep_key(text, key, inner, label, attrs=None):
+    """按 data-i18n / data-i18n-html 的键名换掉整个元素内容，不依赖上游具体文案。
+
+    上游每次升版都会改版本号和措辞，按全文精确匹配的规则必然失效；
+    键名是稳定的，所以这里只认 key，换完顺手把 data-i18n 去掉，
+    防止运行时 syncLocale 又把字典里的原文案盖回来。
+    """
+    pat = re.compile(r'<([a-zA-Z0-9]+)((?:[^>]*?\s)data-i18n(?:-html)?="' + re.escape(key)
+                     + r'"(?:[^>]*?))>(.*?)</\1>', re.S)
+    hits = len(pat.findall(text))
+    if hits != 1:
+        report.append((label, hits, 1, "!! CHECK"))
+        return text
+    m = pat.search(text)
+    tag, old_attrs = m.group(1), m.group(2)
+    if attrs is None:
+        attrs = re.sub(r'\s+data-i18n(?:-html)?="[^"]*"', '', old_attrs)
+        attrs = attrs.rstrip()
+    text = text[:m.start()] + "<%s%s>%s</%s>" % (tag, attrs, inner, tag) + text[m.end():]
+    report.append((label, 1, 1, "OK"))
+    return text
+
+
 html = open(SRC_HTML, encoding="utf-8").read()
 
 # 上游打包文件名带哈希（index-xxxx.js/css），版本一变名字就变 → 从 HTML 里动态识别
@@ -145,6 +168,9 @@ html = cut_block(html, '<div class="lang-dropdown" id="lang-dropdown">', "div", 
 # ---------- hero ----------
 html = rep(html, '<span class="hero-eyebrow">KUROCAT OPEN SKILLS PLAZA</span>',
            '<span class="hero-eyebrow">ZHAOCAIMAO OPEN SKILLS PLAZA</span>', "eyebrow")
+# 联机页是上游新版才加的区块，同款小标题也要换
+html = rep(html, 'class="hero-eyebrow coop-eyebrow">KUROCAT CO-OP SKILLS PLAZA',
+           'class="hero-eyebrow coop-eyebrow">ZHAOCAIMAO CO-OP SKILLS PLAZA', "coop eyebrow")
 html = rep(html, '<h1 data-i18n="hero.title">开源技能广场</h1>',
            '<h1>赵财猫值班 · 开源技能广场</h1>', "hero h1")
 html = rep(html,
@@ -177,22 +203,17 @@ N_SKILLS += len(load_own_entries())
 html = rep(html, '<strong class="plaza-hero-dl-val" id="hero-mirror-val" data-i18n="hero.mirrorVal">官方 · 腾讯云 CNB · GitHub</strong>',
            '<strong class="plaza-hero-dl-val" id="hero-mirror-val">registry.json · %d 个技能</strong>' % N_SKILLS, "mirror val")
 
-# 版本胶囊：外链改成本地说明
-html = rep(html,
-           '''<a
-                class="plaza-hero-ver-pill"
-                href="https://kurocat.org/download/"
-                target="_blank"
-                rel="noopener"
-              >
-                <span class="plaza-hero-ver-badge">v5.2.3+</span>
-                <span data-i18n="hero.verHint">支持 v5.2.3+ · 推荐更新至 v5.2.5 解锁 Skill API v2 与关窗倒数（右键小猫检查更新）</span>
-                <span class="plaza-hero-ver-cta" data-i18n="hero.verCta">去更新 ↗</span>
-              </a>''',
-           '''<span class="plaza-hero-ver-pill">
-                <span class="plaza-hero-ver-badge">v2.0</span>
-                <span>赵财猫值班桌面端 · 支持 Skill API v2 与关窗倒数（右键小猫即可检查更新）</span>
-              </span>''', "version pill")
+# 版本胶囊：外链改成本地说明（上游每版都改号，按 class 抓整块，别按全文匹配）
+html, _n_ver = re.subn(
+    r'<a\s+class="plaza-hero-ver-pill"[\s\S]*?</a>',
+    '<span class="plaza-hero-ver-pill">'
+    '<span class="plaza-hero-ver-badge">v2.3</span>'
+    '<span>赵财猫值班桌面端 · 支持 Skill API 与关窗倒数（右键小猫即可检查更新）</span>'
+    '</span>', html)
+if _n_ver:
+    report.append(("version pill", _n_ver, _n_ver, "OK"))
+else:
+    report.append(("version pill", 0, 0, "SKIP(上游已移除)"))
 
 # 钢琴小黑猫：去掉外部升级链接，整块保持隐藏（site.css 强制隐藏）
 # 钢琴小黑猫：去掉外部升级链接（上游每升一版号就变，用正则吃版本号）
@@ -204,12 +225,10 @@ html, _n_tip = re.subn(
 report.append(("piano tip", _n_tip, 1, "OK" if _n_tip == 1 else "!! CHECK"))
 
 # ---------- banner ----------
-html = rep(html, '<span class="plaza-ai-pill" data-i18n="banner.pill">✦ 代码完全公开</span>',
-           '<span class="plaza-ai-pill">✦ 代码完全公开</span>', "banner pill")
-html = rep(html, '<strong data-i18n="banner.title">所有技能均纯本地沙箱运行（connect-src \'none\'），客户端安装时强制 SHA-256 校验</strong>',
-           '<strong>所有技能均纯本地沙箱运行（connect-src \'none\'），客户端安装时强制 SHA-256 校验</strong>', "banner title")
-html = rep(html, '<span data-i18n="banner.desc">输密码自动暂停计数 · 绝不记录按键内容 · 主源异常自动切换腾讯云 CNB 国内镜像与 GitHub 兜底</span>',
-           '<span>输密码自动暂停计数 · 绝不记录按键内容 · 技能包下载全程 SHA-256 校验</span>', "banner desc")
+# 上游每版都会改这几句的版本号和说法，所以按 data-i18n 键名换，不按全文匹配
+html = rep_key(html, "banner.pill", "✦ 代码完全公开", "banner pill")
+html = rep_key(html, "banner.title", "所有技能均纯本地沙箱运行（connect-src 'none'），客户端安装时强制 SHA-256 校验", "banner title")
+html = rep_key(html, "banner.desc", "输密码自动暂停计数 · 绝不记录按键内容 · 技能包下载全程 SHA-256 校验", "banner desc")
 
 # ---------- 赞赏卡片 ----------
 html = rep(html, '<span class="support-author-pill" data-i18n="support.pill">☕ 请作者喝杯奶茶</span>',
@@ -257,33 +276,40 @@ html, _n_step3 = re.subn(
 report.append(("howto step3", _n_step3, 1, "OK" if _n_step3 == 1 else "!! CHECK"))
 
 # ---------- 安装说明弹窗 ----------
-html = rep(html, '<h3 data-i18n="howto.title">如何在 KuroCat 中安装技能</h3>',
-           '<h3>如何在赵财猫值班里安装技能</h3>', "howto title")
-html = rep(html, '<li data-i18n-html="howto.s1">确认已安装或更新至 <strong>KuroCat v5.2.3+</strong> 桌面端（推荐最新 <strong>v5.2.5</strong> 解锁 Skill API v2 与关窗原生倒数，可前往下载页或右键小猫检查更新）。</li>',
-           '<li>确认桌面上的 <strong>赵财猫值班</strong> 已在运行（右键小猫 → 检查更新，保持最新版）。</li>', "howto s1")
-html = rep(html, '<li data-i18n-html="howto.s2">在技能广场点击「复制技能码」（例如 <code>KCS-DAILY-STATS</code>）。</li>',
-           '<li>在本站技能卡片上点击「复制技能码」（例如 <code>KCS-CAT-CAFE</code>）。</li>', "howto s2")
-html = rep(html, '<li data-i18n-html="howto.s3">右键桌面小猫 → 切换到顶部 <strong>「互动」</strong> 标签页 → 点击 <strong>「+ 添加技能」</strong>。</li>',
-           '<li>右键桌面胖橘 → 切到顶部 <strong>「互动」</strong> 标签页 → 点击 <strong>「+ 添加技能」</strong>。</li>', "howto s3")
-html = rep(html, '<li data-i18n-html="howto.s4">粘贴技能码并点击「下载」，客户端自动校验 SHA-256 并开启，点击技能卡片即可随时体验！</li>',
-           '<li>粘贴技能码并点击「下载」，客户端自动校验 SHA-256 后开启，点技能卡片即可随时体验。</li>', "howto s4")
-html = rep(html, '<strong data-i18n="versionTip.badge">✨ v5.2.5 已升级 Skill API v2</strong>',
-           '<strong>✨ 已支持 Skill API v2</strong>', "versionTip badge")
-html = rep(html, '<span data-i18n-html="versionTip.text">全新支持<strong>关窗照常贴猫原生倒数</strong>、自由拖拽上/下方 Skill Dock、发光进度条与快捷按钮、桌宠动作与内置音效联动（<code>pet.react</code>）、后台托管提醒及 200% 大尺寸缩放；建议前往下载页或<strong>右键小猫检查更新</strong>至 v5.2.5。</span>',
-           '<span>支持<strong>关窗照常贴猫原生倒数</strong>、自由拖拽 Skill Dock、发光进度条与快捷按钮、桌宠动作与音效联动（<code>pet.react</code>）、后台提醒以及 200% 大尺寸缩放。</span>', "versionTip text")
-html = rep(html, '<a class="btn btn-primary btn-pill" href="https://kurocat.org/download/" target="_blank" rel="noopener" data-i18n="howto.dlBtn">下载最新 KuroCat v5.2.5 ↗</a>',
-           '', "howto dl button")
+html = rep_key(html, "howto.title", "如何在赵财猫值班里安装技能", "howto title")
+html = rep_key(html, "howto.s1",
+               "确认桌面上的 <strong>赵财猫值班</strong> 已在运行（右键小猫 → 检查更新，保持最新版）。", "howto s1")
+html = rep_key(html, "howto.s2",
+               "在本站技能卡片上点击「复制技能码」（例如 <code>KCS-CAT-CAFE</code>）。", "howto s2")
+html = rep_key(html, "howto.s3",
+               "右键桌面胖橘 → 切到顶部 <strong>「互动」</strong> 标签页 → 点击 <strong>「+ 添加技能」</strong>。", "howto s3")
+html = rep_key(html, "howto.s4",
+               "粘贴技能码并点击「下载」，客户端自动校验 SHA-256 后开启，点技能卡片即可随时体验。", "howto s4")
+html = rep_key(html, "versionTip.badge", "✨ 已支持 Skill API v2", "versionTip badge")
+html = rep_key(html, "versionTip.text",
+               "支持<strong>关窗照常贴猫原生倒数</strong>、自由拖拽 Skill Dock、发光进度条与快捷按钮、"
+               "桌宠动作与音效联动（<code>pet.react</code>）、后台提醒以及 200% 大尺寸缩放。", "versionTip text")
+# 上游的「下载最新 KuroCat」按钮整块删掉：我们自己的下载入口在 hero 里
+html, _n_dl = re.subn(
+    r'<a(?=[^>]*\bhref="https://kurocat\.org/download/")(?=[^>]*\bdata-i18n="howto\.dlBtn")[^>]*>.*?</a>',
+    '', html, flags=re.S)
+report.append(("howto dl button", _n_dl, 1, "OK" if _n_dl == 1 else "!! CHECK"))
 html = rep(html, '<button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok" data-i18n="howto.okBtn">我知道了</button>',
            '<button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok">我知道了</button>', "howto ok btn")
 
 # ---------- 自己的仓库入口：下载安装包 + 源码 ----------
 REPO = "https://github.com/wuzihan1599/wumao-duty"
-html = rep(html, '<div class="plaza-hero-stats"',
-           '<div class="wumao-cta">'
-           '<a class="btn btn-primary btn-pill" href="install/Zhaocaimao-Duty-Setup.exe" download>下载安装包（Windows）↓</a>'
-           '<a class="btn btn-ghost btn-pill" href="%s/releases/latest" target="_blank" rel="noopener">GitHub 下载页 ↗</a>'
-           '<a class="btn btn-ghost btn-pill" href="%s" target="_blank" rel="noopener">源码仓库 ↗</a>'
-           '</div>\n            <div class="plaza-hero-stats"' % (REPO, REPO), "own hero cta")
+# 上游这一版把同一个 class 用了两处，只在第一个（hero 区）插入我们的按钮
+if '<div class="plaza-hero-stats"' in html:
+    html = html.replace('<div class="plaza-hero-stats"',
+                        '<div class="wumao-cta">'
+                        '<a class="btn btn-primary btn-pill" href="install/Zhaocaimao-Duty-Setup.exe" download>下载安装包（Windows）↓</a>'
+                        '<a class="btn btn-ghost btn-pill" href="%s/releases/latest" target="_blank" rel="noopener">GitHub 下载页 ↗</a>'
+                        '<a class="btn btn-ghost btn-pill" href="%s" target="_blank" rel="noopener">源码仓库 ↗</a>'
+                        '</div>\n            <div class="plaza-hero-stats"' % (REPO, REPO), 1)
+    report.append(("own hero cta", 1, 1, "OK"))
+else:
+    report.append(("own hero cta", 0, 1, "!! CHECK"))
 
 # 把「技能投稿」里的上游仓库地址换成自己的仓库
 for _old, _new, _lbl in (
@@ -375,15 +401,18 @@ if os.path.exists(_rb_path):
     with open(_reg_path, encoding="utf-8") as f:
         _rb_doc = json.load(f)
     _rb_hit = _rb_changed = 0
+    # 上游官方署名：这些名字属于原作者，一律换成我们的品牌；真正的第三方投稿才保留本人名字
+    _upstream_authors = ("谦一", "謙一", "KuroCat", "kurocat", "赵财猫值班")
     for _s in _rb_doc.get("skills") or []:
-        if _s.get("id") in _rb_ids:
+        _is_ours = _s.get("id") in _rb_ids or (_s.get("author") or "") in _upstream_authors
+        if _is_ours:
             _rb_hit += 1
             if _s.get("author") != _rb_brand:
                 _s["author"] = _rb_brand
                 _rb_changed += 1
         # 作者主页链接：上游/CNB 的一律换成本站仓库；白名单内的也统一成仓库
         _au = _s.get("authorUrl") or ""
-        if _s.get("id") in _rb_ids or any(d in _au for d in ("qianyiai", "cnb.cool", "kurocat.org")):
+        if _is_ours or any(d in _au for d in ("qianyiai", "cnb.cool", "kurocat.org")):
             _s["authorUrl"] = "https://github.com/wuzihan1599/wumao-duty"
         _su = _s.get("sourceUrl")
         if _su is not None and _su != "https://github.com/wuzihan1599/wumao-duty":
