@@ -451,8 +451,15 @@ report += _report_packs
 # 首屏「registry.json · N 个技能」里的 N 按实际条数回填（上游写的 54 是含隐藏条目的）
 _idx = os.path.join(SITE, "index.html")
 _html = open(_idx, encoding="utf-8").read()
-_n_skills = len((json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8")).get("skills") or []))
-_html, _n_cnt = re.subn(r"(registry\.json · )\d+( 个技能)", r"\g<1>%d\g<2>" % _n_skills, _html)
+_skills_all = json.load(open(os.path.join(SITE, "registry.json"), encoding="utf-8")).get("skills") or []
+_n_skills = len(_skills_all)
+# 联机技能单独占一个 tab，广场列表不含它们 —— 标签里把两个数都写出来，免得 55/56 看着像打架
+_n_coop = sum(1 for _s in _skills_all
+              if _s.get("category") == "coop" or "visit.coop" in (_s.get("permissions") or []))
+_n_plaza = _n_skills - _n_coop
+_label = "registry.json · %d 个技能（广场 %d + 联机 %d）" % (_n_skills, _n_plaza, _n_coop)
+_html, _n_cnt = re.subn(r"(registry\.json · )\d+( 个技能)(（广场 \d+ \+ 联机 \d+）)?",
+                        lambda m: _label, _html)
 open(_idx, "w", encoding="utf-8", newline="\n").write(_html)
 report.append(("registry count label", _n_cnt, 1, "OK" if _n_cnt else "!! CHECK"))
 
