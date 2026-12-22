@@ -127,6 +127,72 @@
   },
   {
    "schemaVersion": 1,
+   "id": "cat-2048",
+   "code": "KCS-CAT-2048",
+   "version": "1.0.0",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "匿名小铲屎官",
+   "license": "MIT",
+   "official": false,
+   "featured": false,
+   "category": "game",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": true,
+   "permissions": [
+    "pet.stage",
+    "pet.pose",
+    "pet.overlay",
+    "pet.events",
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "stage-overlay",
+    "width": 360,
+    "height": 456,
+    "resizable": false
+   },
+   "name": {
+    "zh-CN": "猫猫 2048",
+    "zh-TW": "貓貓 2048",
+    "en-US": "Cat 2048",
+    "ja-JP": "ねこ 2048",
+    "ko-KR": "고양이 2048"
+   },
+   "tagline": {
+    "zh-CN": "把委屈小猫一路合成戴王冠的 2048，你家猫在旁边伸爪帮你拨",
+    "zh-TW": "把委屈小貓一路合成戴王冠的 2048，你家貓在旁邊伸爪幫你撥",
+    "en-US": "Merge teary kittens into a crowned 2048 while your own cat paws along",
+    "ja-JP": "しょんぼり子猫を合体させて王冠の 2048 へ。となりで愛猫も前足を出します",
+    "ko-KR": "시무룩한 아기 고양이를 합쳐 왕관 쓴 2048까지, 우리 집 고양이도 옆에서 앞발을 내밀어요"
+   },
+   "description": {
+    "zh-CN": "贴在桌宠旁边的透明 2048。每个数字都是一只小猫：2 是委屈脸，越合越开心，合到 2048 戴上王冠。方向键、WASD 或拖动都能玩；你往哪边滑，桌面上的猫就往哪边伸爪，并盯着刚合成的那一格看。每局有 3 次撤销，摸摸猫或喂零食能补回一次。临时要干活就点「先忙」，棋盘变淡、鼠标直接穿透到下面的窗口，摸一下猫就回来。进度自动保存在本机。",
+    "zh-TW": "貼在桌寵旁邊的透明 2048。每個數字都是一隻小貓：2 是委屈臉，越合越開心，合到 2048 戴上王冠。方向鍵、WASD 或拖曳都能玩；你往哪邊滑，桌面上的貓就往哪邊伸爪，並盯著剛合成的那一格看。每局有 3 次復原，摸摸貓或餵零食能補回一次。臨時要工作就點「先忙」，棋盤變淡、滑鼠直接穿透到下面的視窗，摸一下貓就回來。進度自動儲存在本機。",
+    "en-US": "A transparent 2048 that sits next to your desktop pet. Every number is a kitten: 2 is teary, bigger ones get happier, and 2048 wears a crown. Play with arrow keys, WASD or by dragging. Your cat paws in the direction you slide and looks at the tile you just merged. You get 3 undos per game, and petting or feeding your cat gives one back. Need to work? Press Busy: the board fades and clicks pass through to the window below until you pet your cat. Progress is saved on this computer.",
+    "ja-JP": "デスクトップの猫のとなりに置ける透明な 2048。数字はすべて子猫で、2 はしょんぼり顔、合体するほどごきげんになり、2048 で王冠をかぶります。矢印キー、WASD、ドラッグで操作。滑らせた方向に愛猫も前足を出し、合体したマスを見つめます。1 ゲームに 3 回まで戻せて、猫をなでるかおやつをあげると 1 回分回復。作業中は「作業中」を押すと盤が薄くなり、クリックは下のウィンドウへ通ります。猫をなでると再開。進行状況はこの PC に自動保存されます。",
+    "ko-KR": "데스크톱 고양이 옆에 붙는 투명 2048입니다. 숫자마다 아기 고양이가 있어요. 2는 시무룩하고, 합칠수록 기분이 좋아지고, 2048은 왕관을 씁니다. 방향키, WASD, 드래그로 플레이하며, 미는 방향으로 고양이가 앞발을 내밀고 방금 합쳐진 칸을 바라봅니다. 한 판에 되돌리기 3번, 고양이를 쓰다듬거나 간식을 주면 1번 돌아옵니다. 일해야 할 땐 '잠깐 일'을 누르면 판이 흐려지고 클릭이 아래 창으로 통과하며, 고양이를 쓰다듬으면 돌아옵니다. 진행 상황은 이 컴퓨터에 자동 저장됩니다."
+   },
+   "privacyNote": {
+    "zh-CN": "100% 本地离线，零网络请求。只在棋盘自己获得焦点时识别方向键、WASD 和 Ctrl+Z，不记录任何按键；屏幕坐标只用来摆放棋盘，不保存。本机只存棋局、最高分和声音开关。",
+    "zh-TW": "100% 本機離線，零網路請求。只在棋盤自己取得焦點時辨識方向鍵、WASD 和 Ctrl+Z，不記錄任何按鍵；螢幕座標只用來擺放棋盤，不儲存。本機只存棋局、最高分和聲音開關。",
+    "en-US": "100% local and offline, with zero network requests. Arrow keys, WASD and Ctrl+Z are recognised only while the board itself has focus, and no keystrokes are recorded. Screen coordinates are used only to place the board and are never stored. Only the board, best score and sound setting are saved locally.",
+    "ja-JP": "完全ローカル・オフラインで通信はありません。矢印キー、WASD、Ctrl+Z は盤にフォーカスがあるときだけ認識し、入力は記録しません。画面座標は盤の配置だけに使い、保存しません。保存するのは盤面、最高得点、音の設定だけです。",
+    "ko-KR": "100% 로컬 오프라인이며 네트워크 요청이 없습니다. 방향키, WASD, Ctrl+Z는 판에 포커스가 있을 때만 인식하고 키 입력은 기록하지 않습니다. 화면 좌표는 판 위치를 잡는 데만 쓰고 저장하지 않습니다. 판 상태, 최고 점수, 소리 설정만 로컬에 저장합니다."
+   },
+   "sourcePath": "skills/cat-2048",
+   "packFile": "packs/cat-2048@1.0.0.kcskill.json",
+   "packSha256": "b8f6d895e131b4b30ff6ebd9ca5497e1b1ade0b670392fc311b49a1dcd946d0a",
+   "packBytes": 45169,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#17323b\"/>\n  <path d=\"M11 29 14 12 28 20ZM53 29 50 12 36 20Z\" fill=\"#62bfa0\"/>\n  <path d=\"M15 23 16.500 16.500 22 20ZM49 23 47.500 16.500 42 20Z\" fill=\"#f3b9c6\"/>\n  <rect x=\"9\" y=\"18\" width=\"46\" height=\"38\" rx=\"13\" fill=\"#62bfa0\"/>\n  <path d=\"M19 30q3.500-4 7 0M38 30q3.500-4 7 0\" fill=\"none\" stroke=\"#17323b\" stroke-width=\"2.600\" stroke-linecap=\"round\"/>\n  <path d=\"M28.500 33.500q1.750 2 3.500 0q1.750 2 3.500 0\" fill=\"none\" stroke=\"#17323b\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <text x=\"32\" y=\"50.500\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial, sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#17323b\">2048</text>\n</svg>"
+  },
+  {
+   "schemaVersion": 1,
    "id": "cat-aquarium",
    "code": "KCS-CAT-AQUARIUM",
    "version": "1.0.0",
@@ -1833,6 +1899,172 @@
   },
   {
    "schemaVersion": 1,
+   "id": "dual-billiards",
+   "code": "KCS-DUAL-BILLIARDS",
+   "version": "1.0.2",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "又一冬",
+   "license": "MIT",
+   "official": false,
+   "featured": true,
+   "category": "coop",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": false,
+   "permissions": [
+    "visit.coop",
+    "pet.meta",
+    "pet.react",
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "panel",
+    "width": 940,
+    "height": 742,
+    "resizable": true,
+    "minWidth": 720,
+    "minHeight": 600
+   },
+   "name": {
+    "zh-CN": "双猫黑八",
+    "zh-TW": "雙貓黑八",
+    "en-US": "Dual-Cat 8-Ball",
+    "ja-JP": "ふた猫エイトボール",
+    "ko-KR": "듀얼 캣 8볼",
+    "es-ES": "Billar 8 Doble Gato",
+    "pt-BR": "Sinuca 8 Gatos",
+    "ru-RU": "Пул «Два кота»",
+    "de-DE": "Zwei-Katzen-8-Ball"
+   },
+   "tagline": {
+    "zh-CN": "又一冬出品：3D 动漫风球房，鼠标悬停瞄准、真猫爪握杆与实录台球撞击音效，支持盲盒直匹与单人 AI",
+    "zh-TW": "又一冬出品：3D 動漫風球房，滑鼠懸停瞄準、真貓爪握桿與實錄撞球音效，支援盲盒直匹與單人 AI",
+    "en-US": "By 又一冬: 3D anime 8-ball room with hover-to-aim, real cat paw grip, authentic pool SFX, blindbox match & solo AI",
+    "ja-JP": "又一冬作：3Dキュートアニメ調のビリヤードルームで、ふた猫が交互にエイトボールを撞く。本物の肉球スプライト付き",
+    "ko-KR": "又一冬 제작: 3D 귀여운 애니메 풍 당구장에서 두 고양이가 번갈아 8볼을 치는 실시간 대전",
+    "es-ES": "Por 又一冬: sala de billar 3D estilo anime cute donde dos gatos juegan al 8 por turnos con patitas reales",
+    "pt-BR": "Por 又一冬: sala de sinuca 3D estilo anime fofo, dois gatos jogando 8-ball por turnos com patinhas reais",
+    "ru-RU": "От 又一冬: милый 3D-бильярд в аниме-стиле, два кота по очереди играют в «восьмёрку» настоящими лапками",
+    "de-DE": "Von 又一冬: niedriger 3D-Anime-Billiardraum, zwei Katzen spielen abwechselnd 8-Ball mit echten Pfoten"
+   },
+   "description": {
+    "zh-CN": "由 又一冬 制作的 3D 可爱动漫风双猫联机黑八台球。温润木质球台、绒布猫爪暗纹、带高光的立体球与软阴影，双方真实 2D/3D 猫头像与猫爪/手臂贴图直接握杆出球；完整黑八规则（开球、开放球台、全色/花色分组、犯规自由球、黑八胜负），支持实时对手回合、4 种合规猫语气泡、加好友、断线重同步与一键邀请（对方未安装自动安全代装）。未串门时可用内置 AI 猫陪练，战绩仅保存在本地隔离存储。全程零直连外网、陌生人房零自由文本。",
+    "zh-TW": "由 又一冬 製作的 3D 可愛動漫風雙貓聯機黑八檯球。溫潤木質球檯、絨布貓爪暗紋、帶高光的立體球與軟陰影，雙方真實 2D/3D 貓頭像與貓爪手臂貼圖直接握桿出球；完整黑八規則（開球、開放球檯、全色/花色分組、犯規自由球、黑八勝負），支援即時對手回合、4 種合規貓語氣泡、加好友、斷線重同步與一鍵邀請。未串門時可用內建 AI 貓陪練，戰績僅存本機隔離儲存。全程零直連外網、陌生人房零自由文字。",
+    "en-US": "A 3D cute-anime dual-cat 8-ball pool table by 又一冬. Warm wooden rails, paw-print felt, glossy shaded balls and soft shadows; both cats' real 2D/3D portraits and paw/arm sprites hold the cue. Full 8-ball rules (break, open table, solids/stripes assignment, ball-in-hand fouls, 8-ball win/lose), live turn sync, four compliant cat preset bubbles, friend requests, resync and one-click invite with automatic safe install. Practice against a built-in AI cat when not visiting. Zero direct network access, zero free text in stranger rooms.",
+    "ja-JP": "又一冬による3Dキュートアニメ調のふた猫エイトボール。木目レール、肉球柄フェルト、光沢のある球と柔らかい影、双方の2D/3Dアバターと肉球スプライトがキューを握ります。開球・オープンテーブル・ソリッド/ストライプ・ファウル後の手球配置・8ボール勝敗まで完全ルール。ターン同期、4種の定型スタンプ、フレンド申請、再接続同期、ワンクリック招待（未導入なら安全自動インストール）対応。未接続時はAI猫と練習可。外部通信ゼロ、 stranger room では自由テキスト送信なし。",
+    "ko-KR": "又一冬이 만든 3D 귀여운 애니메 풍 두 고양이 8볼 당구. 따뜻한 나무 레일, 발도장 펠트, 광택 있는 입체 공과 부드러운 그림자, 양쪽 고양이의 실제 2D/3D 아바타와 앞발 스프라이트가 큐를 잡습니다. 오픈 테이블·솔리드/스트라이프 배정·파울 자유구·8볼 승패까지 완전 규칙, 실시간 턴 동기화, 4종 프리셋 말풍선, 친구 요청, 재동기화, 원클릭 초대(미설치 시 안전 자동 설치)를 지원합니다. 방문이 없으면 AI 고양이와 연습. 외부 직접 통신 없음, 낯선 방 자유 텍스트 없음.",
+    "es-ES": "Billar 8 de dos gatos con estilo anime cute 3D de 又一冬. Madera cálida, fieltro con huellas, bolas con brillo y sombras suaves; los retratos 2D/3D reales y las patitas de ambos gatos sostienen el taco. Reglas completas de 8 (break, mesa abierta, lisas/rayadas, bola en mano, victoria/derrota con la 8), sincronización de turnos, 4 burbujas preset, solicitud de amistad, resincronización e invitación con instalación automática segura. Práctica con un gato IA. Sin red directa ni texto libre en salas de desconocidos.",
+    "pt-BR": "Sinuca 8 para dois gatos em estilo anime fofo 3D por 又一冬. Madeira quente, feltro com patinhas, bolas com brilho e sombras suaves; os retratos 2D/3D reais e as patinhas dos dois gatos seguram o taco. Regras completas de 8 (abertura, mesa aberta, lisas/listradas, bola na mão, vitória/derrota com a 8), sincronização de turnos, 4 balões preset, pedido de amizade, ressincronização e convite com instalação automática segura. Treino com gato IA. Sem rede direta nem texto livre em salas de estranhos.",
+    "ru-RU": "Пул «восьмёрка» для двух котов в милом 3D-аниме-стиле от 又一冬. Тёплое дерево, сукно с отпечатками лапок, глянцевые шары и мягкие тени; настоящие 2D/3D-портреты и лапки обоих котов держат кий. Полные правила «восьмёрки» (разбитие, открытый стол, полосатые/сплошные, шар в руке, победа/поражение), синхронизация ходов, 4 готовых реплики, заявка в друзья, пересинхронизация и приглашение с безопасной автоустановкой. Тренировка с ИИ-котом. Без прямого доступа к сети и свободного текста в комнатах с незнакомцами.",
+    "de-DE": "8-Ball für zwei Katzen im niedlichen 3D-Anime-Stil von 又一冬. Warmes Holz, Filz mit Pfotenabdruck, glänzende Kugeln und weiche Schatten; echte 2D/3D-Porträts und Pfoten beider Katzen halten das Queue. Komplette 8-Ball-Regeln (Break, offener Tisch, Voll/Halb, Ball in Hand, Sieg/Niederlage mit der 8), Zug-Synchronisation, 4 Preset-Sprechblasen, Freundschaftsanfrage, Resync und Einladung mit sicherer Auto-Installation. Training gegen eine KI-Katze. Kein direkter Netzwerkzugriff, kein Freitext in Fremden-Räumen."
+   },
+   "privacyNote": {
+    "zh-CN": "沙箱内零直连外网。仅使用四项最小权限：visit.coop 通过宿主安全中继同步击球参数、球位快照与短英文表情标识；pet.meta 读取双方猫咪昵称、头像与猫爪贴图用于球桌渲染；pet.react 在进球/获胜时让桌面小猫欢呼；storage.local 只在本机保存战绩与音量偏好。陌生房间全程不发送任何自由文本、昵称或图片。",
+    "zh-TW": "沙箱內零直連外網。僅使用四項最小權限：visit.coop 經宿主安全中繼同步擊球參數、球位快照與短英文表情識別；pet.meta 讀取雙方貓咪暱稱、頭像與貓爪貼圖用於球桌渲染；pet.react 在進球/獲勝時讓桌面小貓歡呼；storage.local 只在本機保存戰績與音量偏好。陌生房間全程不傳送任何自由文字、暱稱或圖片。",
+    "en-US": "Zero direct network access in the sandbox. Four minimal permissions only: visit.coop relays shot parameters, ball snapshots and short ASCII emote IDs through the host; pet.meta reads both cats' names, portraits and paw sprites for the table; pet.react cheers the desktop cat on pots and wins; storage.local keeps win/loss stats and volume on this machine only. No free text, nicknames or images are ever sent in stranger rooms.",
+    "ja-JP": "サンドボックス内は外部直結なし。最小4権限のみ：visit.coop はホスト中継でショット情報・球位置スナップショット・短い英字スタンプIDを同期、pet.meta は両猫の名前・アバター・肉球画像を取得、pet.react は入球/勝利時にデスクトップ猫を応援、storage.local は戦績と音量を端末内のみ保存。 stranger room では自由テキスト・ニックネーム・画像を一切送信しません。",
+    "ko-KR": "샌드박스 내 직접 통신 없음. 최소 4개 권한만 사용: visit.coop은 호스트 중계로 샷 파라미터·공 위치 스냅샷·짧은 영문 이모트 ID 동기화, pet.meta는 두 고양이 이름·아바타·앞발 이미지, pet.react는 득점/승리 시 데스크톱 고양이 응원, storage.local은 전적과 음량을 로컬에만 저장. 낯선 방에서는 자유 텍스트·닉네임·이미지를 전혀 보내지 않습니다.",
+    "es-ES": "Sin acceso directo a la red. Solo cuatro permisos mínimos: visit.coop retransmite tiros, instantáneas de bolas e IDs ASCII de gestos por el host; pet.meta lee nombres, retratos y patitas; pet.react anima al gato en el escritorio; storage.local guarda el historial y el volumen solo en este equipo. Nunca se envían textos libres, nombres ni imágenes en salas de desconocidos.",
+    "pt-BR": "Sem acesso direto à rede. Apenas quatro permissões mínimas: visit.coop retransmite tacadas, snapshots das bolas e IDs ASCII de gestos pelo host; pet.meta lê nomes, retratos e patinhas; pet.react anima o gato no desktop; storage.local guarda placar e volume só neste PC. Nada de texto livre, nomes ou imagens em salas de estranhos.",
+    "ru-RU": "Прямого доступа к сети нет. Только четыре минимальных разрешения: visit.coop передаёт удары, снимки шаров и короткие ASCII-коды эмоций через хост; pet.meta читает имена, портреты и лапки; pet.react радует кота на рабочем столе; storage.local хранит статистику и громкость локально. В комнатах с незнакомцами не отправляются текст, имена и изображения.",
+    "de-DE": "Kein direkter Netzwerkzugriff. Nur vier minimale Rechte: visit.coop überträgt Stöße, Kugel-Snapshots und kurze ASCII-Emote-IDs über den Host; pet.meta liest Namen, Porträts und Pfoten; pet.react jubelt der Desktop-Katze zu; storage.local speichert Statistik und Lautstärke nur lokal. In Fremden-Räumen werden nie Freitext, Namen oder Bilder gesendet."
+   },
+   "sourcePath": "skills/dual-billiards",
+   "packFile": "packs/dual-billiards@1.0.2.kcskill.json",
+   "packSha256": "6999048c23aecfe439704874acc385c858c9a8bd8c3f2b6dfd6d0b5925b06030",
+   "packBytes": 164285,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\">\r\n  <defs>\r\n    <linearGradient id=\"dbBg\" x1=\"0\" y1=\"0\" x2=\"64\" y2=\"64\" gradientUnits=\"userSpaceOnUse\">\r\n      <stop stop-color=\"#FFE7CE\" />\r\n      <stop offset=\"0.55\" stop-color=\"#FFD3C4\" />\r\n      <stop offset=\"1\" stop-color=\"#BDEBD8\" />\r\n    </linearGradient>\r\n    <linearGradient id=\"dbFelt\" x1=\"14\" y1=\"22\" x2=\"52\" y2=\"56\" gradientUnits=\"userSpaceOnUse\">\r\n      <stop stop-color=\"#3FA97F\" />\r\n      <stop offset=\"1\" stop-color=\"#1E6E52\" />\r\n    </linearGradient>\r\n    <radialGradient id=\"dbBall\" cx=\"0.34\" cy=\"0.28\" r=\"0.86\">\r\n      <stop stop-color=\"#5B5B6B\" />\r\n      <stop offset=\"0.45\" stop-color=\"#26262F\" />\r\n      <stop offset=\"1\" stop-color=\"#0B0B10\" />\r\n    </radialGradient>\r\n    <linearGradient id=\"dbCue\" x1=\"10\" y1=\"52\" x2=\"24\" y2=\"64\" gradientUnits=\"userSpaceOnUse\">\r\n      <stop stop-color=\"#F6D9A8\" />\r\n      <stop offset=\"0.6\" stop-color=\"#C08A4B\" />\r\n      <stop offset=\"1\" stop-color=\"#8A5A2B\" />\r\n    </linearGradient>\r\n  </defs>\r\n  <rect width=\"64\" height=\"64\" rx=\"15\" fill=\"url(#dbBg)\" />\r\n  <ellipse cx=\"32\" cy=\"58\" rx=\"22\" ry=\"4.5\" fill=\"#7C4A2E\" opacity=\"0.18\" />\r\n  <rect x=\"7\" y=\"19\" width=\"50\" height=\"33\" rx=\"8\" fill=\"#A96B3C\" />\r\n  <rect x=\"9.5\" y=\"21.5\" width=\"45\" height=\"28\" rx=\"6\" fill=\"url(#dbFelt)\" />\r\n  <circle cx=\"12\" cy=\"26\" r=\"2.2\" fill=\"#0D3A2B\" opacity=\"0.85\" />\r\n  <circle cx=\"52\" cy=\"45\" r=\"2.2\" fill=\"#0D3A2B\" opacity=\"0.85\" />\r\n  <circle cx=\"32\" cy=\"21\" r=\"1.9\" fill=\"#0D3A2B\" opacity=\"0.85\" />\r\n  <path d=\"M13 56 35 34\" stroke=\"url(#dbCue)\" stroke-width=\"3.4\" stroke-linecap=\"round\" />\r\n  <path d=\"M13 56 17 52\" stroke=\"#F8F5EE\" stroke-width=\"3.4\" stroke-linecap=\"round\" />\r\n  <g>\r\n    <path d=\"M23.5 24.5 25.8 18.6 30.2 22.2Z\" fill=\"#1B1B22\" />\r\n    <path d=\"M40.5 24.5 38.2 18.6 33.8 22.2Z\" fill=\"#1B1B22\" />\r\n    <path d=\"M25 21.6 25.9 19 27.8 20.6Z\" fill=\"#FF9FB2\" />\r\n    <path d=\"M39 21.6 38.1 19 36.2 20.6Z\" fill=\"#FF9FB2\" />\r\n    <circle cx=\"32\" cy=\"33\" r=\"13.2\" fill=\"url(#dbBall)\" />\r\n    <circle cx=\"32\" cy=\"33\" r=\"13.2\" stroke=\"#000\" stroke-opacity=\"0.35\" stroke-width=\"1\" />\r\n    <ellipse cx=\"27.4\" cy=\"28\" rx=\"4.2\" ry=\"2.6\" fill=\"#fff\" opacity=\"0.42\" transform=\"rotate(-28 27.4 28)\" />\r\n    <circle cx=\"32\" cy=\"32.6\" r=\"6.6\" fill=\"#FBF7EE\" />\r\n    <text x=\"32\" y=\"37.4\" text-anchor=\"middle\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#20202A\">8</text>\r\n  </g>\r\n  <path d=\"M50.5 13.5 51.6 16.2 54.4 17.3 51.6 18.4 50.5 21.1 49.4 18.4 46.6 17.3 49.4 16.2Z\" fill=\"#FFF6D8\" />\r\n  <circle cx=\"48\" cy=\"26.5\" r=\"1.2\" fill=\"#FFF6D8\" />\r\n</svg>"
+  },
+  {
+   "schemaVersion": 1,
+   "id": "dual-chess",
+   "code": "KCS-DUAL-CHESS",
+   "version": "1.0.1",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "派小星",
+   "license": "MIT",
+   "official": false,
+   "featured": true,
+   "category": "coop",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": false,
+   "permissions": [
+    "visit.coop",
+    "pet.meta",
+    "pet.react",
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "panel",
+    "width": 560,
+    "height": 800,
+    "resizable": true,
+    "minWidth": 440,
+    "minHeight": 620
+   },
+   "name": {
+    "zh-CN": "双猫国际象棋",
+    "zh-TW": "雙貓國際象棋",
+    "en-US": "Dual-Cat Chess",
+    "ja-JP": "ふた猫チェス",
+    "ko-KR": "두 고양이 체스",
+    "es-ES": "Ajedrez de Dos Gatos",
+    "pt-BR": "Xadrez dos Dois Gatos",
+    "ru-RU": "Шахматы Двух Котов",
+    "de-DE": "Zwei-Katzen-Schach"
+   },
+   "tagline": {
+    "zh-CN": "正统 FIDE 国际象棋 × 猫咪技能：双方真实猫头像落座、真实猫爪按子、10 分钟 + 3 秒联机对弈",
+    "zh-TW": "正統 FIDE 西洋棋 × 貓咪技能：雙方真實貓頭像入座、真實貓爪按子、10 分鐘 + 3 秒聯機對弈",
+    "en-US": "Full FIDE chess with cat skills: real pet portraits at both seats, real paw placements, 10 min + 3 s online clocks",
+    "ja-JP": "FIDE 公式チェス＋猫スキル：両者のリアル猫アイコン、本物の肉球で駒を押す演出、10分＋3秒の対戦時計",
+    "ko-KR": "FIDE 정통 체스 + 고양이 스킬: 양쪽 실제 고양이 초상화, 진짜 앞발로 기물 이동, 10분 + 3초 대국 시계",
+    "es-ES": "Ajedrez FIDE completo con habilidades felinas: retratos reales, patitas reales y reloj de 10 min + 3 s",
+    "pt-BR": "Xadrez FIDE completo com habilidades felinas: retratos reais, patinhas reais e relógio de 10 min + 3 s",
+    "ru-RU": "Полные правила FIDE плюс кошачьи навыки: настоящие портреты, лапки и часы 10 мин + 3 с",
+    "de-DE": "Vollständiges FIDE-Schach mit Katzen-Skills: echte Porträts, echte Pfoten, 10 Min + 3 Sek"
+   },
+   "description": {
+    "zh-CN": "严格复刻 FIDE 国际象棋全部正统规则的 1V1 联机桌宠小游戏：王车易位、吃过路兵、兵升变、将死、逼和、三次重复、五十步、子力不足判和一律按官方标准执行，走法生成经过 perft 校验。在此之上叠加 5 选 3 的猫咪专属技能——隐身、毛球干扰、小鱼提速、罐头护盾、猫目透视，只做战术干扰、不篡改棋规、不影响将军判定；每方 10 分钟局时 + 每步 3 秒，超时判负；内置菜鸟幼猫到棋艺猫王的五级段位与 Elo 积分。通过 visit.coop 取双方真实 2D/3D 头像与手臂贴图，落子时对手的真实猫爪会按在格子上；邀请好友一键入座（未安装自动安全代装），也支持本地 AI 陪练。浅棕棋盘、奶白面板、圆润猫形棋子，长时间盯着也不刺眼。",
+    "zh-TW": "完整復刻 FIDE 西洋棋正統規則的 1V1 聯機桌寵遊戲：入堡、吃過路兵、兵升變、將死、逼和、三次重複、五十步、子力不足和棋全部依官方標準，走法生成通過 perft 校驗。疊加 5 選 3 貓咪技能——隱身、毛球干擾、小魚提速、罐頭護盾、貓目透視，只做戰術干擾、不改棋規、不影響將軍判定；每方 10 分鐘 + 每步 3 秒，超時判負；內建五級段位與 Elo 積分。透過 visit.coop 取得雙方真實貓頭像與手臂貼圖，落子時對手的真實貓爪會按在格子上。",
+    "en-US": "A 1v1 desktop-pet chess game that follows every FIDE rule exactly: castling, en passant, promotion, checkmate, stalemate, threefold repetition, the fifty-move rule and insufficient material all behave to the official standard, with move generation verified by perft. On top sit five cat skills drafted three at a time — Stealth, Yarn Tangle, Fish Rush, Can Shield and Cat Sight — which only distract and defend, never bend the rules or bypass check. Each side gets 10 minutes plus 3 seconds per move; timeout loses. Five tiers from Clumsy Kitten to Chess Cat King run on Elo. visit.coop supplies both players' real 2D/3D portraits and arm textures, so your opponent's actual paw presses the piece you just moved. Invite a friend in one tap with automatic safe install, or spar against a local AI.",
+    "ja-JP": "FIDE 公式チェスの全ルールを厳密に再現した 1v1 卓上ペット対戦ゲーム。キャスリング、アンパッサン、プロモーション、チェックメイト、ステイルメイト、三回同一局面、50 手ルール、駒不足による引き分けまで公式基準どおりで、指し手生成は perft で検証済み。さらに 5 種から 3 種を選ぶ猫スキル（ステルス・毛糸妨害・魚で加速・缶シールド・猫目透視）を搭載。ルールは曲げず、チェック判定にも干渉しません。各 10 分＋1 手 3 秒、時間切れは敗北。五段階の段位と Elo を内蔵。visit.coop で両者の実際の猫アイコンと腕テクスチャを取得し、相手の本物の肉球が着手位置に押されます。",
+    "ko-KR": "FIDE 정통 체스 규칙을 그대로 구현한 1:1 데스크톱 펫 대국. 캐슬링, 앙파상, 프로모션, 체크메이트, 스테일메이트, 삼회 반복, 50수 규칙, 기물 부족 무승부까지 공식 기준이며 수 생성은 perft로 검증했습니다. 여기에 5종 중 3종을 뽑는 고양이 스킬(은신·털실 방해·생선 가속·캔 방패·고양이 눈)을 더했습니다. 규칙을 바꾸지 않고 체크 판정에도 개입하지 않습니다. 각 10분 + 수마다 3초, 시간 초과는 패배. 5단계 티어와 Elo 점수를 내장했습니다. visit.coop으로 양쪽의 실제 고양이 초상화와 팔 텍스처를 받아, 상대의 진짜 앞발이 착점을 누릅니다.",
+    "es-ES": "Un juego de ajedrez 1c1 para mascotas de escritorio que respeta todas las reglas FIDE: enroque, al paso, coronación, mate, ahogado, triple repetición, regla de 50 jugadas e insuficiencia de material, con generación de jugadas verificada por perft. Encima, cinco habilidades felinas de las que se eligen tres: Sigilo, Ovillo, Pez Veloz, Escudo de Lata y Ojo Felino, que solo estorban y protegen sin alterar reglas ni saltarse el jaque. 10 minutos por bando más 3 segundos por jugada; el tiempo agotado pierde. Cinco niveles de Elo, de Gatito Torpe a Rey Gato. visit.coop entrega los retratos reales 2D/3D y las texturas de brazos, así que la pata real del rival presiona la pieza.",
+    "pt-BR": "Um jogo de xadrez 1x1 para pets de desktop que segue todas as regras FIDE: roque, en passant, promoção, xeque-mate, afogamento, tripla repetição, regra das 50 jogadas e material insuficiente, com geração de lances verificada por perft. Por cima, cinco habilidades felinas das quais se sorteiam três: Furtividade, Novelo, Peixe Veloz, Escudo de Lata e Olho Felino — apenas atrapalham e protegem, sem alterar regras nem ignorar o xeque. 10 minutos por lado mais 3 segundos por lance; tempo esgotado perde. Cinco faixas de Elo, de Gatinho Desastrado a Rei Gato. visit.coop traz os retratos reais 2D/3D e as texturas de braço, então a pata real do adversário pressiona a peça.",
+    "ru-RU": "Дуэль в шахматы 1 на 1 для настольного питомца со всеми правилами FIDE: рокировка, взятие на проходе, превращение, мат, пат, троекратное повторение, правило 50 ходов и недостаток материала — всё по стандарту, генерация ходов проверена perft. Сверху пять кошачьих навыков, из которых берут три: Скрытность, Клубок, Рыбка-ускорение, Щит-консервная банка и Кошачий глаз. Они только мешают и защищают, не меняя правил и не обходя шах. По 10 минут плюс 3 секунды на ход, просрочка — поражение. Пять рангов и Elo. visit.coop даёт настоящие портреты 2D/3D и текстуры лап, поэтому лапа соперника действительно нажимает на фигуру.",
+    "de-DE": "Ein 1-gegen-1-Schachspiel für den Desktop-Begleiter, das alle FIDE-Regeln exakt umsetzt: Rochade, en passant, Umwandlung, Matt, Patt, dreifache Stellungswiederholung, 50-Züge-Regel und unzureichendes Material — Zuggenerierung per perft geprüft. Darüber liegen fünf Katzen-Skills, von denen drei gezogen werden: Tarnung, Wollknäuel, Fisch-Tempo, Dosenschild und Katzenauge. Sie stören und schützen nur, verbiegen keine Regeln und umgehen kein Schach. 10 Minuten pro Seite plus 3 Sekunden pro Zug, Zeitüberschreitung verliert. Fünf Ränge und Elo. visit.coop liefert echte 2D/3D-Porträts und Armtexturen, sodass die echte Pfote des Gegners die Figur drückt."
+   },
+   "privacyNote": {
+    "zh-CN": "沙箱内不发起任何网络请求。联机仅通过 赵财猫值班 宿主中继发送短 ASCII 走子坐标、技能编号与整数时钟；陌生人房间零自由文本，也不记录按键与聊天。段位与战绩只写入本地隔离存储，容量远低于 512KB。",
+    "zh-TW": "沙箱內不發起任何網路請求。聯機僅經 赵财猫值班 宿主中繼傳送短 ASCII 走子座標、技能編號與整數時鐘；陌生人房間零自由文字，也不記錄按鍵與聊天。段位與戰績只寫入本機隔離儲存，容量遠低於 512KB。",
+    "en-US": "No network requests are made from the sandbox. Online play relays only short ASCII move coordinates, skill indices and integer clocks through the 赵财猫值班 host; stranger rooms carry zero free text and no keystrokes or chat are recorded. Rank and record live in local isolated storage, far below 512 KB.",
+    "ja-JP": "サンドボックスから外部通信は行いません。対戦はホスト中継で短い ASCII 座標・スキル番号・整数時計のみを送信し、見知らぬ相手との部屋では自由文を一切使わず、キー入力やチャットも記録しません。段位と戦績はローカル隔離ストレージに保存し、512KB を大きく下回ります。",
+    "ko-KR": "샌드박스에서 네트워크 요청을 전혀 보내지 않습니다. 대국은 호스트 중계로 짧은 ASCII 좌표, 스킬 번호, 정수 시계만 전송하며 낯선 상대방에서는 자유 텍스트가 없고 키 입력과 채팅도 기록하지 않습니다. 티어와 전적은 로컬 격리 저장소에만 저장되어 512KB보다 훨씬 작습니다.",
+    "es-ES": "El sandbox no realiza ninguna petición de red. El juego en línea solo retransmite coordenadas ASCII cortas, índices de habilidad y relojes enteros mediante el host; en salas con desconocidos no hay texto libre y no se registran pulsaciones ni chats. El rango y el historial viven en almacenamiento local aislado, muy por debajo de 512 KB.",
+    "pt-BR": "O sandbox não faz nenhuma requisição de rede. O jogo online retransmite apenas coordenadas ASCII curtas, índices de habilidade e relógios inteiros pelo host; em salas com desconhecidos não há texto livre e nenhuma tecla ou conversa é registrada. Faixa e histórico ficam em armazenamento local isolado, bem abaixo de 512 KB.",
+    "ru-RU": "Песочница не делает сетевых запросов. В сети через хост передаются только короткие ASCII-координаты, номера навыков и целые значения часов; в комнатах с незнакомцами нет свободного текста, нажатия клавиш и чат не записываются. Ранг и статистика хранятся локально и занимают намного меньше 512 КБ.",
+    "de-DE": "Aus der Sandbox gehen keine Netzwerkanfragen. Online werden über den Host nur kurze ASCII-Zugkoordinaten, Skill-Nummern und ganzzahlige Uhrzeiten übertragen; in Fremd-Räumen gibt es keinen Freitext, und weder Tasten noch Chats werden aufgezeichnet. Rang und Bilanz liegen im lokalen isolierten Speicher, weit unter 512 KB."
+   },
+   "sourcePath": "skills/dual-chess",
+   "packFile": "packs/dual-chess@1.0.1.kcskill.json",
+   "packSha256": "8fa2d1203a57c495cd0bccbb57ee5f26cb8ad3baeaf4da39ce8ed63994aa8007",
+   "packBytes": 191684,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"双猫联机象棋\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFF9EF\"/><stop offset=\"1\" stop-color=\"#F1DCC1\"/></linearGradient><linearGradient id=\"fur\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFF7EC\"/><stop offset=\"1\" stop-color=\"#EFDCC4\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"63\" height=\"63\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#E2CBAF\"/><g opacity=\"0.55\"><rect x=\"38\" y=\"44\" width=\"9\" height=\"9\" rx=\"2\" fill=\"#C9A27B\"/><rect x=\"47\" y=\"53\" width=\"9\" height=\"9\" rx=\"2\" fill=\"#F3E2CC\" stroke=\"#C9A27B\" stroke-width=\"1\"/><rect x=\"47\" y=\"44\" width=\"9\" height=\"9\" rx=\"2\" fill=\"#F3E2CC\" stroke=\"#C9A27B\" stroke-width=\"1\"/><rect x=\"38\" y=\"53\" width=\"9\" height=\"9\" rx=\"2\" fill=\"#C9A27B\"/></g><path d=\"M32 52c-8 0-13-4-13-10 0-3 1-5 2-7l-3-9 9 4c1.6-.6 3.2-.9 5-.9s3.4.3 5 .9l9-4-3 9c1 2 2 4 2 7 0 6-5 10-13 10z\" fill=\"url(#fur)\" stroke=\"#C7A57D\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M20 27l-2-7 7 3.2z\" fill=\"#F3C9C4\"/><path d=\"M44 27l2-7-7 3.2z\" fill=\"#F3C9C4\"/><ellipse cx=\"26\" cy=\"38\" rx=\"2.6\" ry=\"3.4\" fill=\"#5B4432\"/><ellipse cx=\"38\" cy=\"38\" rx=\"2.6\" ry=\"3.4\" fill=\"#5B4432\"/><circle cx=\"26.9\" cy=\"36.8\" r=\"0.95\" fill=\"#FFF9EF\"/><circle cx=\"38.9\" cy=\"36.8\" r=\"0.95\" fill=\"#FFF9EF\"/><ellipse cx=\"32\" cy=\"44\" rx=\"6.6\" ry=\"5.2\" fill=\"#F1DFC8\"/><path d=\"M32 41l-2.4 3h4.8z\" fill=\"#F3C9C4\"/><path d=\"M32 44v2.2M32 46.2c-2 0-3.2-1.2-3.9-2.4M32 46.2c2 0 3.2-1.2 3.9-2.4\" stroke=\"#5B4432\" stroke-width=\"0.9\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"52\" r=\"2.2\" fill=\"#C9A27B\"/><path d=\"M25 53h14v4H25z\" fill=\"#C9A27B\"/><ellipse cx=\"32\" cy=\"58\" rx=\"10\" ry=\"2.4\" fill=\"#C9A27B\" opacity=\"0.45\"/><path d=\"M14 12l3.6 3.6 3.4-6 3.4 6 3.6-3.6\" fill=\"none\" stroke=\"#E8C46A\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+   "schemaVersion": 1,
    "id": "dual-gomoku",
    "code": "KCS-DUAL-GOMOKU",
    "version": "1.0.5",
@@ -1913,6 +2145,173 @@
    "packSha256": "1a8bcc398133e28f6105c0e7e2cee2b4021077193070f5d17e44c16383409c2c",
    "packBytes": 188918,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#9f6a2d\"/><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"12\" fill=\"#e8c17e\" stroke=\"#6f4318\" stroke-width=\"2\"/><path d=\"M18 11V53M32 11V53M46 11V53M11 18H53M11 32H53M11 46H53\" stroke=\"#6b4219\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><g fill=\"#18181b\"><circle cx=\"18\" cy=\"18\" r=\"6.8\"/><circle cx=\"32\" cy=\"32\" r=\"6.8\"/><circle cx=\"46\" cy=\"46\" r=\"6.8\" stroke=\"#ef4444\" stroke-width=\"1.8\"/></g><g fill=\"#fbbf24\"><circle cx=\"32\" cy=\"33.3\" r=\"2.1\"/><circle cx=\"29.4\" cy=\"30\" r=\"1.1\"/><circle cx=\"32\" cy=\"29\" r=\"1.1\"/><circle cx=\"34.6\" cy=\"30\" r=\"1.1\"/></g><g fill=\"#fffaf0\" stroke=\"#7c5e3f\" stroke-width=\"1.4\"><circle cx=\"46\" cy=\"18\" r=\"6.5\"/><circle cx=\"18\" cy=\"46\" r=\"6.5\"/></g><g fill=\"#f472b6\"><circle cx=\"46\" cy=\"19.3\" r=\"2\"/><circle cx=\"43.5\" cy=\"16\" r=\"1\"/><circle cx=\"46\" cy=\"15.1\" r=\"1\"/><circle cx=\"48.5\" cy=\"16\" r=\"1\"/></g></svg>"
+  },
+  {
+   "schemaVersion": 1,
+   "id": "dual-sketch",
+   "code": "KCS-DUAL-SKETCH",
+   "version": "2.0.2",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "lvboy & 阿洋",
+   "license": "MIT",
+   "official": false,
+   "featured": true,
+   "category": "coop",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+   ],
+   "offlineOnly": false,
+   "permissions": [
+    "visit.coop",
+    "pet.meta",
+    "pet.react",
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "panel",
+    "width": 640,
+    "height": 630,
+    "resizable": true,
+    "minWidth": 420,
+    "minHeight": 480
+   },
+   "name": {
+    "zh-CN": "双猫你画我猜",
+    "zh-TW": "雙貓你畫我猜",
+    "en-US": "Dual-Cat Sketch & Guess",
+    "ja-JP": "ふた猫お絵かきクイズ",
+    "ko-KR": "두 고양이 그림 퀴즈",
+    "es-ES": "Dibuja y Adivina (2 Gatos)",
+    "pt-BR": "Desenhe e Adivinhe (2 Gatos)",
+    "ru-RU": "Кошачий Крокодил (2 Кота)",
+    "de-DE": "Zwei-Katzen Montagsmaler"
+   },
+   "tagline": {
+    "zh-CN": "词库 12 选 1 + 好友自由画，3 回合双猫默契画册",
+    "zh-TW": "詞庫 12 選 1 + 好友自由畫，3 回合雙貓默契畫冊",
+    "en-US": "3-round co-op sketchbook with 180-word 12-choice quiz & friend free-draw.",
+    "ja-JP": "180語12択クイズ＆フレンド自由お絵かき・3ラウンド協力スケッチブック。",
+    "ko-KR": "180단어 12지선다 + 친구 자유 그리기, 3라운드 협동 스케치북.",
+    "es-ES": "3 rondas en pareja: 180 palabras (12 opciones) o dibujo libre entre amigos.",
+    "pt-BR": "3 rodadas em dupla: banco de 180 palavras (12 opções) ou desenho livre.",
+    "ru-RU": "3 раунда вдвоём: 180 слов (12 вариантов) или свободное рисование.",
+    "de-DE": "3 Runden zu zweit: 180 Begriffe (12 Optionen) oder freies Zeichnen."
+   },
+   "description": {
+    "zh-CN": "双猫你画我猜 3 回合联机画册（lvboy & 阿洋社区共创）。支持大厅一键切换「词库模式」与「自由模式」：词库模式内置 180 个精选具象词（6 大主题含猫猫桌面梗与脑洞成语），画手 3 选 1 挑词、猜词同类别 12 选 1（3 次机会）；互加好友可解锁自由模式，任意作画自填答案、打字猜词与画家判定。真实猫爪紧握彩色画笔同步跟手，支持快捷猫语气泡、单人 24 幅逐笔简笔画猜图与自由画板。",
+    "zh-TW": "雙貓你畫我猜 3 回合連線畫冊（lvboy & 阿洋社群共創）。支援大廳一鍵切換「詞庫模式」與「自由模式」：詞庫模式內建 180 個精選具象詞（6 大主題含貓貓桌面梗與腦洞成語），畫手 3 選 1 挑詞、猜詞同類別 12 選 1（3 次機會）；互加好友可解鎖自由模式，任意作畫自填答案、打字猜詞與畫家判定。真實貓爪緊握彩色畫筆同步跟手，支援快捷貓語氣泡、單人 24 幅逐筆簡筆畫猜圖與自由畫板。",
+    "en-US": "A 3-round co-op drawing & guessing sketchbook (co-created by lvboy & 阿洋). Switch between Wordbank Mode (180 curated words across 6 themes, 3-pick artist prompt, same-category 12-choice guessing with 3 tries) and Friend Free-Draw Mode (draw anything, seal your own answer, judge typed guesses). Real cat paws hold a live color-matched pencil with reliable stroke sync, preset cat bubbles, 24 animated solo sketches, and a free drawing pad.",
+    "ja-JP": "3ラウンド制の協力お絵かきクイズ。180語・6テーマの「お題モード（3択出題・同カテゴリ12択回答）」と、フレンド限定の「自由お絵かきモード」を切り替え可能。本物の猫の手が色付き鉛筆を持ってリアルタイム同期します。ソロ用アニメ線画24種＆自由お絵かき帳付き。",
+    "ko-KR": "3라운드 협동 그림 퀴즈 스케치북. 180단어 6테마 '단어장 모드(3개 중 출제·동일 카테고리 12지선다)'와 친구 전용 '자유 그리기 모드'를 바로 전환할 수 있습니다. 실제 고양이 발이 컬러 연필을 쥐고 실시간 동기화되며, 솔로 애니메이션 24종과 자유 화판을 지원합니다.",
+    "es-ES": "Cuaderno cooperativo de 3 rondas con modo Banco de 180 palabras (elige 1 de 3 para dibujar y adivina entre 12 de la misma categoría) y modo Libre para amigos. Patitas reales sostienen un lápiz de color sincronizado, con burbujas rápidas y 24 bocetos animados en solitario.",
+    "pt-BR": "Caderno cooperativo de 3 rodadas com modo Banco de 180 palavras (escolha 1 de 3 para desenhar e adivinhe entre 12 da mesma categoria) e modo Livre para amigos. Patinhas reais seguram o lápis colorido em tempo real, com balões rápidos e 24 desenhos animados solo.",
+    "ru-RU": "Кооперативный альбом на 3 раунда: режим словаря (180 слов, выбор 1 из 3 и угадывание из 12 в той же категории) и свободный режим для друзей. Реальные кошачьи лапки держат цветной карандаш с надёжной синхронизацией, плюс 24 анимированных эскиза для соло-игры.",
+    "de-DE": "Kooperatives 3-Runden-Skizzenbuch mit Wortbank-Modus (180 Begriffe, 1-aus-3-Wahl, 12 Optionen derselben Kategorie) und Freizeichnen-Modus für Freunde. Echte Katzenpfoten halten einen farbigen Stift in Echtzeit, inkl. 24 animierter Solo-Skizzen."
+   },
+   "privacyNote": {
+    "zh-CN": "纯本地零外网运行。visit.coop 仅经宿主安全中继同步邀请、数字笔迹与回合状态；陌生人房全程仅传纯数字（零自由文本），仅互加好友开启自由模式时发送主动提交的猜词与放弃后揭晓的答案。pet.meta 读取猫咪头像与爪子贴图，pet.react 播放反应与音效，storage.local 仅保存最高分与音效偏好，绝不记录按键或画作历史。",
+    "zh-TW": "純本地零外網運行。visit.coop 僅經宿主安全中繼同步邀請、數字筆跡與回合狀態；陌生人房全程僅傳純數字（零自由文本），僅互加好友開啟自由模式時發送主動提交的猜詞與放棄後揭曉的答案。pet.meta 讀取貓咪頭像與爪子貼圖，pet.react 播放反應與音效，storage.local 僅保存最高分與音效偏好，絕不記錄按鍵或畫作歷史。",
+    "en-US": "100% offline with zero direct network access. visit.coop relays invites, numeric strokes, and round states via the host. Stranger rooms transmit numbers only; friend free-draw mode only sends submitted guesses and revealed answers on surrender. Only high scores and sound preferences persist in storage.local.",
+    "ja-JP": "完全オフライン動作。visit.coopはホスト中継のみで招待・数値ストローク・状態を同期し、ストレンジャー部屋では数値のみ送信します。最高スコアと効果音設定のみstorage.localに保存されます。",
+    "ko-KR": "완전 오프라인 실행. visit.coop은 호스트 릴레이로 초대와 숫자 필기만 동기화하며 낯선 방에서는 숫자만 전송합니다. 최고 점수와 효과음 설정만 storage.local에 저장됩니다.",
+    "es-ES": "100% sin conexión directa. En salas de desconocidos solo se envían números; únicamente en modo libre entre amigos se envían intentos y respuestas reveladas. Solo se guardan puntuaciones y audio en storage.local.",
+    "pt-BR": "100% offline sem rede direta. Salas com desconhecidos enviam apenas números; apenas no modo livre entre amigos são enviados palpites e respostas. Apenas recordes e som ficam em storage.local.",
+    "ru-RU": "Полностью локально без прямого доступа к сети. В комнатах с незнакомцами передаются только числа; текст отправляется лишь в свободном режиме между друзьями.",
+    "de-DE": "100 % offline ohne direkten Netzzugriff. In Fremdenräumen werden nur Zahlen übertragen; Text wird ausschließlich im Freizeichnen-Modus unter Freunden gesendet."
+   },
+   "sourcePath": "skills/dual-sketch",
+   "packFile": "packs/dual-sketch@2.0.2.kcskill.json",
+   "packSha256": "179168fe59a5ff804ee6267b8549e9ca13046fab0b9299ae1c2645e98db8e3ba",
+   "packBytes": 106322,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">\n  <rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"25\" fill=\"#ffdc77\"/>\n  <g stroke=\"#303237\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <path d=\"M15 60L16 23Q17 17 35 31Q44 29 54 31Q70 17 71 23L73 61Q72 80 45 80T15 60Z\" fill=\"#373940\"/>\n    <path d=\"M31 48v5m24-5v5M37 61q5 4 7-2 3 6 7 2\" stroke=\"#fffaf1\" fill=\"none\"/>\n    <path d=\"M44 77L77 44Q84 39 91 51L57 87L39 91Z\" fill=\"#ff8769\"/>\n    <path d=\"M44 77L57 87L39 91Z\" fill=\"#fff8ec\"/>\n    <path d=\"M72 50l12 11\"/>\n  </g>\n</svg>"
+  },
+  {
+   "schemaVersion": 1,
+   "id": "dual-xiangqi",
+   "code": "KCS-DUAL-XIANGQI",
+   "version": "1.0.5",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "鹿台阁",
+   "license": "MIT",
+   "official": false,
+   "featured": true,
+   "category": "coop",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": false,
+   "permissions": [
+    "visit.coop",
+    "pet.meta",
+    "pet.react",
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "panel",
+    "width": 560,
+    "height": 780,
+    "resizable": true,
+    "minWidth": 440,
+    "minHeight": 640
+   },
+   "name": {
+    "zh-CN": "双猫象棋",
+    "zh-TW": "雙貓象棋",
+    "en-US": "Dual-Cat Xiangqi",
+    "ja-JP": "ふた猫シャンチー",
+    "ko-KR": "듀얼 고양이 샹치",
+    "es-ES": "Xiangqi Doble Gato",
+    "pt-BR": "Xiangqi Gato Duplo",
+    "ru-RU": "Сянци двух котов",
+    "de-DE": "Zwei-Katzen-Xiangqi"
+   },
+   "tagline": {
+    "zh-CN": "鹿台阁出品：标准 9×10 中国象棋，双方真实猫爪贴图在交叉点落子，串门一键邀请、悔棋求和与换先重开",
+    "zh-TW": "鹿台閣出品：標準 9×10 中國象棋，雙方真實貓爪貼圖在交叉點落子，串門一鍵邀請、悔棋求和與換先重開",
+    "en-US": "By Lutai Pavilion: a full 9x10 Chinese chess board where both cats drop pieces with their real paw sprites, plus one-click visit invites, undo, draw offers and colour-swapped rematches",
+    "ja-JP": "鹿台閣作：本格9×10シャンチー。双方の本物の肉球スプライトで交点に着手し、串門のワンクリック招待・待った・引き分け・先後交代の再戦に対応",
+    "ko-KR": "루타이거 제작: 정식 9×10 샹치. 두 고양이의 실제 앞발 스프라이트로 교차점에 착수하며, 방문 초대·무르기·무승부·진영 교대 재대국을 지원",
+    "es-ES": "Por Lutai Pavilion: xiangqi completo de 9x10 donde ambos gatos colocan piezas con sus sprites de pata reales, con invitación en un clic, deshacer, tablas y revancha con cambio de color",
+    "pt-BR": "Por Lutai Pavilion: xiangqi completo 9x10 em que os dois gatos movem peças com seus sprites reais de patinha, com convite em um clique, desfazer, empate e revanche com troca de cores",
+    "ru-RU": "От Лутaй: полноценные сянци 9×10, где оба кота ставят фигуры настоящими спрайтами лап, с приглашением в один клик, отменой хода, ничьей и реваншем со сменой цвета",
+    "de-DE": "Von Lutai Pavilion: vollständiges 9×10-Xiangqi, bei dem beide Katzen mit echten Pfoten-Sprites setzen – inklusive Ein-Klick-Einladung, Rückzug, Remis und Revanche mit Farbtausch"
+   },
+   "description": {
+    "zh-CN": "完整实现中国象棋全部规则：马腿、象眼、炮架、过河兵、九宫限制与将帅照面，自动判定将军、将死、困毙、三次重复局面与 60 回合自然限着。联机时读取双方真实 2D/3D 头像与猫爪手臂贴图，落子瞬间由对应一方的猫爪从自己一侧伸到交叉点；顶部实时显示双方得子数，支持 90ms 对手悬停预览、双向悔棋协商、求和、认输与换先再来一局。未进入串门房间时可与内置 Alpha-Beta AI 陪练，战绩仅存本地隔离存储。联机开局按双方昵称与座位号协商定座、先手色每局随机，任何版本组合下都不会出现两边同色。",
+    "zh-TW": "完整實作中國象棋全部規則：馬腿、象眼、炮架、過河兵、九宮限制與將帥照面，自動判定將軍、將死、困斃、三次重複局面與 60 回合自然限著。聯機時讀取雙方真實 2D/3D 頭像與貓爪手臂貼圖，落子瞬間由對應一方的貓爪從自己一側伸到交叉點；頂部即時顯示雙方得子數，支援 90ms 對手懸停預覽、雙向悔棋協商、求和、認輸與換先再來一局。未進入串門房間時可與內建 Alpha-Beta AI 陪練，戰績僅存本機隔離儲存。",
+    "en-US": "Implements the complete Chinese chess ruleset: horse legs, elephant eyes, cannon screens, river-crossing pawns, palace limits and the flying-general rule, with automatic detection of check, checkmate, stalemate, threefold repetition and the 60-move draw. Online it loads both cats' real 2D/3D portraits and paw sprites, so each move is played by that side's paw reaching in from its own edge of the board. Captured-piece counts, a 90 ms opponent hover preview, mutual undo, draw offers, resignation and colour-swapped rematches are all included. Outside a Visit room you can spar against a built-in alpha-beta AI; results stay in local isolated storage.",
+    "ja-JP": "馬足・象眼・砲架・河を渡った兵・宮制限・将帥対面まで中国象棋の全ルールを実装し、王手・詰み・行き詰まり・千日手・60手自然限着を自動判定します。対戦時は双方の実際の2D/3Dアバターと肉球スプライトを読み込み、着手の瞬間にその側の肉球が自分の端から交点へ伸びます。取得駒数表示、90msの相手ホバープレビュー、相互合意の待った、引き分け提案、投了、先後交代の再戦に対応。串門ルーム外では内蔵のアルファベータAIと練習でき、戦績はローカルの隔離ストレージにのみ保存されます。",
+    "ko-KR": "마의 다리, 코끼리의 눈, 포의 받침, 강을 건넌 졸, 궁성 제한, 장군 대면까지 샹치의 모든 규칙을 구현하고 장군·외통수·교착·삼회 반복·60수 자연한수를 자동 판정합니다. 대국 시 양쪽 고양이의 실제 2D/3D 초상화와 앞발 스프라이트를 불러와, 착수 순간 해당 진영의 앞발이 자기 쪽에서 교차점으로 뻗어 나옵니다. 잡은 기물 수, 90ms 상대 호버 미리보기, 합의 무르기, 무승부 제안, 기권, 진영을 바꾼 재대국을 지원합니다. 방문 방 밖에서는 내장 알파-베타 AI와 연습할 수 있고 전적은 로컬 격리 저장소에만 보관됩니다.",
+    "es-ES": "Implementa el reglamento completo del xiangqi: pata de caballo, ojo de elefante, pantalla de cañón, peones que cruzan el río, límites del palacio y la regla del general enfrentado, con detección automática de jaque, mate, ahogo, triple repetición y la regla de 60 jugadas. En línea carga los retratos reales 2D/3D y los sprites de pata de ambos gatos, de modo que cada jugada la ejecuta la pata de ese bando entrando desde su propio borde. Incluye recuento de piezas capturadas, vista previa del rival a 90 ms, deshacer por acuerdo, propuesta de tablas, rendición y revancha con cambio de color. Fuera de una sala de visita puedes entrenar contra una IA alfa-beta; el historial queda en almacenamiento local aislado.",
+    "pt-BR": "Implementa todo o regulamento do xiangqi: perna do cavalo, olho do elefante, tela do canhão, peões que cruzam o rio, limites do palácio e a regra dos generais frente a frente, com detecção automática de xeque, xeque-mate, afogamento, tripla repetição e a regra das 60 jogadas. Online carrega os retratos reais 2D/3D e os sprites de patinha dos dois gatos, então cada lance é feito pela pata daquele lado entrando pela sua borda. Traz contagem de peças capturadas, prévia do adversário em 90 ms, desfazer por acordo, proposta de empate, desistência e revanche com troca de cores. Fora de uma sala de visita você pode treinar contra uma IA alfa-beta; o histórico fica em armazenamento local isolado.",
+    "ru-RU": "Реализованы все правила сянци: нога коня, глаз слона, экран пушки, перешедшие реку пешки, границы дворца и правило «смотрящих друг на друга генералов», с автоматическим определением шаха, мата, пата, троекратного повторения и ничьей после 60 ходов. В сети загружаются настоящие 2D/3D-портреты и спрайты лап обоих котов, поэтому ход делает лапа именно той стороны, входя со своего края доски. Есть счёт взятых фигур, предпросмотр наведения соперника (90 мс), отмена хода по согласию, предложение ничьей, сдача и реванш со сменой цвета. Вне комнаты визита можно тренироваться со встроенным ИИ на альфа-бета; статистика хранится только локально.",
+    "de-DE": "Setzt das vollständige Xiangqi-Regelwerk um: Pferdebein, Elefantenauge, Kanonenbett, Fluss überschreitende Bauern, Palastgrenzen und die Regel der einander gegenüberstehenden Generäle – inklusive automatischer Erkennung von Schach, Matt, Patt, dreifacher Stellungswiederholung und der 60-Züge-Regel. Online werden die echten 2D/3D-Porträts und Pfoten-Sprites beider Katzen geladen, sodass jeder Zug von der Pfote der jeweiligen Seite ausgeführt wird. Dazu kommen Zählung geschlagener Figuren, eine 90-ms-Vorschau des Gegners, einvernehmlicher Rückzug, Remisangebot, Aufgabe und Revanche mit Farbtausch. Außerhalb eines Besuchsraums trainierst du gegen eine eingebaute Alpha-Beta-KI; Ergebnisse bleiben im lokalen isolierten Speicher."
+   },
+   "privacyNote": {
+    "zh-CN": "沙箱内零直连外网，不读取任何按键内容与磁盘路径。四项权限用途：visit.coop 仅通过 赵财猫值班 宿主安全中继收发落子坐标、悬停位置与悔棋/求和等短 ASCII 指令；pet.meta 仅读取猫咪昵称、品种及宿主提供的 avatarDataUrl 头像与 pawDataUrl 猫爪贴图用于绘制；pet.react 仅在胜负时触发欢呼或疑惑动画；storage.local 仅把累计胜负和静音开关写进本技能 512 KB 隔离存储。陌生人房全程零自由文本。",
+    "zh-TW": "沙箱內零直連外網，不讀取任何按鍵內容與磁碟路徑。四項權限用途：visit.coop 僅透過 赵财猫值班 宿主安全中繼收發落子座標、懸停位置與悔棋／求和等短 ASCII 指令；pet.meta 僅讀取貓咪暱稱、品種及宿主提供的 avatarDataUrl 頭像與 pawDataUrl 貓爪貼圖用於繪製；pet.react 僅在勝負時觸發歡呼或疑惑動畫；storage.local 僅把累計勝負和靜音開關寫進本技能 512 KB 隔離儲存。陌生人房全程零自由文字。",
+    "en-US": "No direct network access inside the sandbox, and no keystroke content or disk path is ever read. Permissions: visit.coop only relays move coordinates, hover position and short ASCII undo/draw commands through the 赵财猫值班 host relay; pet.meta only reads the cat's nickname, breed and the host-provided avatarDataUrl / pawDataUrl for drawing; pet.react only triggers cheer or curious animations on a result; storage.local only stores cumulative results and the mute flag in this skill's 512 KB isolated storage. Zero free text in stranger rooms.",
+    "ja-JP": "サンドボックス内からの直接通信はなく、キー入力内容やディスクパスを読むこともありません。権限の用途：visit.coop は着手座標・ホバー位置・待った／引き分けの短いASCII命令をホストの安全なリレー経由でのみ送受信します。pet.meta は猫のニックネーム・品種と宿主提供の avatarDataUrl / pawDataUrl を描画用に読むだけです。pet.react は勝敗時に喜ぶ／首をかしげる仕草を出すだけです。storage.local は累計戦績とミュート設定を本スキルの512KB隔離ストレージに保存するだけです。見知らぬ相手のルームでは自由テキストを一切送信しません。",
+    "ko-KR": "샌드박스 안에서 외부 네트워크에 직접 접속하지 않으며 키 입력 내용이나 디스크 경로를 읽지 않습니다. 권한 용도: visit.coop은 착수 좌표·호버 위치·무르기/무승부 같은 짧은 ASCII 명령만 호스트 안전 중계로 주고받습니다. pet.meta는 고양이 닉네임·품종과 호스트가 제공하는 avatarDataUrl / pawDataUrl을 그리기 위해서만 읽습니다. pet.react는 승패 시 환호·갸웃 애니메이션만 실행합니다. storage.local은 누적 전적과 음소거 설정만 이 스킬의 512KB 격리 저장소에 기록합니다. 낯선 방에서는 자유 텍스트를 전혀 보내지 않습니다.",
+    "es-ES": "Sin acceso directo a la red dentro del sandbox y sin leer nunca pulsaciones ni rutas del disco. Permisos: visit.coop solo retransmite coordenadas de jugada, posición del cursor y comandos ASCII cortos de deshacer/tablas mediante el relé seguro del host; pet.meta solo lee el apodo, la raza y los datos avatarDataUrl / pawDataUrl que aporta el host para dibujar; pet.react solo lanza animaciones de alegría o curiosidad al terminar; storage.local solo guarda el historial acumulado y el silencio en los 512 KB de almacenamiento aislado de esta skill. Cero texto libre en salas con desconocidos.",
+    "pt-BR": "Sem acesso direto à rede dentro do sandbox e sem ler teclas ou caminhos do disco. Permissões: visit.coop apenas retransmite coordenadas de lance, posição do cursor e comandos ASCII curtos de desfazer/empate pelo relé seguro do host; pet.meta apenas lê apelido, raça e os dados avatarDataUrl / pawDataUrl fornecidos pelo host para desenhar; pet.react apenas dispara animações de comemoração ou curiosidade ao fim da partida; storage.local apenas grava o histórico acumulado e o silenciador nos 512 KB de armazenamento isolado desta skill. Zero texto livre em salas com desconhecidos.",
+    "ru-RU": "Прямого доступа к сети в песочнице нет, нажатия клавиш и пути к дискам не читаются. Разрешения: visit.coop передаёт только координаты ходов, позицию наведения и короткие ASCII-команды отмены/ничьей через безопасный ретранслятор хоста; pet.meta читает лишь ник, породу и предоставленные хостом avatarDataUrl / pawDataUrl для отрисовки; pet.react запускает анимацию радости или любопытства только по итогу партии; storage.local хранит лишь суммарную статистику и флаг звука в изолированном хранилище 512 КБ. В комнатах с незнакомцами свободный текст не передаётся вовсе.",
+    "de-DE": "Kein direkter Netzwerkzugriff in der Sandbox, und es werden weder Tastatureingaben noch Datenträgerpfade gelesen. Berechtigungen: visit.coop überträgt ausschließlich Zugkoordinaten, Hover-Position und kurze ASCII-Befehle für Rückzug/Remis über das sichere Host-Relay; pet.meta liest nur Nickname, Rasse und die vom Host gelieferten avatarDataUrl / pawDataUrl zum Zeichnen; pet.react löst nur bei Partieende eine Freuden- oder Neugier-Animation aus; storage.local speichert nur Gesamtbilanz und Stummschaltung im isolierten 512-KB-Speicher dieser Skill. In Fremden-Räumen wird keinerlei freier Text gesendet."
+   },
+   "sourcePath": "skills/dual-xiangqi",
+   "packFile": "packs/dual-xiangqi@1.0.5.kcskill.json",
+   "packSha256": "8d9d5fcfa7facb295607249d55adeef3b85258f0605984fe49a371d9ca9a75c9",
+   "packBytes": 126665,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#6f4520\"/><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"12\" fill=\"#f2dcb2\" stroke=\"#5d3814\" stroke-width=\"1.6\"/><g stroke=\"#8a5f30\" stroke-width=\"1\" opacity=\"0.32\" stroke-linecap=\"round\"><path d=\"M12 17H52M12 47H52M32 11V53M20 11V24M20 40V53M44 11V24M44 40V53\"/></g><circle cx=\"32\" cy=\"32\" r=\"19.5\" fill=\"#fdf7e8\" stroke=\"#8a5a2b\" stroke-width=\"1.8\"/><circle cx=\"32\" cy=\"32\" r=\"15.4\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"2.6\"/><text x=\"32\" y=\"33.4\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"STKaiti, KaiTi, Songti SC, serif\" font-size=\"19\" font-weight=\"700\" fill=\"#b3261e\">帥</text></svg>"
   },
   {
    "schemaVersion": 1,
