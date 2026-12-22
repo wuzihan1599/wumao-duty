@@ -280,7 +280,22 @@ def main():
                                  os.path.join(UP_PV, '%s.webp' % _sid), expect_min=1000)
             files['skills/previews/%s.webp' % _sid] = {'sha': _h, 'size': _size}
             pv_ok += 1
+            continue
         except Exception:
+            pass
+        # 联机系列的新技能只有 /skills/kurocat-<id>-preview.webp，拿来当小图用
+        _hard = os.path.join(UP_SKILLS, 'kurocat-%s-preview.webp' % _sid)
+        if not os.path.exists(_hard) or os.path.getsize(_hard) < 1000:
+            try:
+                download(ORIGIN + '/skills/kurocat-%s-preview.webp' % _sid, _hard, expect_min=1000)
+            except Exception:
+                pass
+        if os.path.exists(_hard) and os.path.getsize(_hard) > 1000:
+            shutil.copyfile(_hard, os.path.join(UP_PV, '%s.webp' % _sid))
+            _b = open(os.path.join(UP_PV, '%s.webp' % _sid), 'rb').read()
+            files['skills/previews/%s.webp' % _sid] = {'sha': sha(_b), 'size': len(_b)}
+            pv_ok += 1
+        else:
             pv_fail += 1
     log('技能小预览图：就绪 %d 张，缺失 %d 张' % (pv_ok, pv_fail))
 
@@ -295,6 +310,18 @@ def main():
             continue
         _key = 'skills/%s.webp' % _sid
         _dst = os.path.join(UP_SKILLS, '%s.webp' % _sid)
+        # 上游部分技能（联机系列）只给 /skills/kurocat-<id>-preview.webp 这种硬编码名
+        _hard = os.path.join(UP_SKILLS, 'kurocat-%s-preview.webp' % _sid)
+        if not os.path.exists(_hard) or os.path.getsize(_hard) < 1000:
+            try:
+                download(ORIGIN + '/skills/kurocat-%s-preview.webp' % _sid, _hard, expect_min=1000)
+            except Exception:
+                pass
+        if os.path.exists(_hard) and os.path.getsize(_hard) > 1000:
+            shutil.copyfile(_hard, _dst)
+            files[_key] = {'sha': sha(open(_dst, 'rb').read()), 'size': os.path.getsize(_dst)}
+            img_ok += 1
+            continue
         try:
             _h, _size = download(ORIGIN + '/skills/%s.webp' % _sid, _dst)
             files[_key] = {'sha': _h, 'size': _size}
