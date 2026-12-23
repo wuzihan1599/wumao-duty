@@ -374,9 +374,10 @@ shutil.copyfile(os.path.join(SRC_ASSETS, CSS_NAME), os.path.join(ASSETS, CSS_NAM
 shutil.copyfile(SRC_REGISTRY, os.path.join(SITE, "registry.json"))
 
 # 上游换版本号时会留下旧的 index-*.js/css（没被任何页面引用，只是白占体积）：清掉
+# 注意文件名里允许出现 -：新版 bundle 叫 index-DP7jlvK-.js（末尾带连字符），旧正则只认 [A-Za-z0-9_] 会漏删
 _keep = {JS_NAME, CSS_NAME}
 for _f in os.listdir(ASSETS):
-    if re.fullmatch(r"index-[A-Za-z0-9_]+\.(?:js|css)", _f) and _f not in _keep:
+    if re.fullmatch(r"index-[A-Za-z0-9_-]+\.(?:js|css)", _f) and _f not in _keep:
         os.remove(os.path.join(ASSETS, _f))
         report.append(("drop stale asset " + _f, 1, 1, "OK"))
 
