@@ -546,9 +546,20 @@ def main():
         return 2
     log("残留体检：0 处上游词")
 
-    # 通过 → 回写 site
-    subprocess.run(["robocopy", STAGING, SITE, "/E", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
+    # 通过 → 回写 site（用 /MIR：上游换 hash 文件名后，旧 bundle / 旧包必须一起删掉，
+    #   /E 只合并不删除，会让带原品牌词的旧 bundle 一直留在站上被人直接访问）
+    subprocess.run(["robocopy", STAGING, SITE, "/MIR", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
                    capture_output=True)
+    # robocopy /MIR 之后理论上和 staging 一模一样，这里再对线上那份体检一次，防漏
+    left_site = sweep(SITE)
+    if left_site:
+        log("site 合并后仍有上游词 %d 处（前几处）：%s" % (len(left_site), left_site[:3]))
+        with open(REVIEW, "w", encoding="utf-8") as f:
+            f.write("时间：%s\nsite 合并后残留上游词，未推送 GitHub。\n\n" %
+                    datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+            for rel, w, snip in left_site:
+                f.write("- %s :: %s :: %s\n" % (rel, w, snip))
+        return 2
     # robocopy /E 只合并不删除，所以 site 里比 staging 多出来的旧包要单独清（registry 已不再引用的）
     _purge_orphan_packs()
 
