@@ -137,6 +137,31 @@ def git(*args, timeout=300):
     return r.returncode, (r.stdout or b"").decode("utf-8", "replace"), (r.stderr or b"").decode("utf-8", "replace")
 
 
+def _purge_orphan_packs():
+    """site/packs 里 registry 已不再引用的旧版本包：robocopy /E 不会删，这里补一刀。"""
+    reg = os.path.join(SITE, "registry.json")
+    pk = os.path.join(SITE, "packs")
+    if not (os.path.exists(reg) and os.path.isdir(pk)):
+        return 0
+    try:
+        doc = json.load(open(reg, encoding="utf-8"))
+    except Exception:
+        return 0
+    ref = {(s.get("packFile") or "").replace("/", os.sep) for s in (doc.get("skills") or [])}
+    n = 0
+    for name in os.listdir(pk):
+        if os.path.join("packs", name) in ref:
+            continue
+        try:
+            os.remove(os.path.join(pk, name))
+            n += 1
+        except OSError:
+            pass
+    if n:
+        log("清掉 registry 不再引用的旧包 %d 个" % n)
+    return n
+
+
 def publish(msg):
     """把 site 同步进仓库 docs、修相对路径、提交并推送到 GitHub Pages。"""
     r = subprocess.run(["robocopy", SITE, DOCS_DIR, "/MIR", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
@@ -524,6 +549,8 @@ def main():
     # 通过 → 回写 site
     subprocess.run(["robocopy", STAGING, SITE, "/E", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
                    capture_output=True)
+    # robocopy /E 只合并不删除，所以 site 里比 staging 多出来的旧包要单独清（registry 已不再引用的）
+    _purge_orphan_packs()
 
     if os.path.exists(REVIEW):
         os.remove(REVIEW)
