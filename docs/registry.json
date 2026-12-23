@@ -1525,6 +1525,94 @@
   },
   {
    "schemaVersion": 1,
+   "id": "cat-tetris",
+   "code": "KCS-CAT-TETRIS",
+   "version": "1.0.0",
+   "apiVersion": 2,
+   "minClientVersion": "5.2.5",
+   "author": "赵财猫值班",
+   "authorUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "license": "MIT",
+   "official": true,
+   "featured": true,
+   "category": "game",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+   ],
+   "offlineOnly": true,
+   "permissions": [
+    "storage.local",
+    "pet.meta",
+    "pet.react"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "panel",
+    "width": 780,
+    "height": 680,
+    "resizable": true,
+    "minWidth": 560,
+    "minHeight": 540
+   },
+   "name": {
+    "zh-CN": "俄罗斯方猫",
+    "zh-TW": "俄羅斯方貓",
+    "en-US": "Cat Loaf Tetris",
+    "ja-JP": "ねこテトリス",
+    "ko-KR": "고양이 테트리스",
+    "es-ES": "Tetris de Gatos",
+    "pt-BR": "Tetris de Gatos",
+    "ru-RU": "Кото-Тетрис",
+    "de-DE": "Katzen-Tetris"
+   },
+   "tagline": {
+    "zh-CN": "把 22 只软绵绵的黑猫与皮肤广场猫咪叠进暖阳猫窝，整行消除、存活秒变活体小猫团，满屏治愈真猫叫",
+    "zh-TW": "把 22 隻軟綿綿的黑貓與皮膚廣場貓咪疊進暖陽貓窩，整行消除、存活秒變活體小貓團，滿屏治癒真貓叫",
+    "en-US": "Stack 22 squishy 赵财猫值班 & Skin Plaza cats in a sunlit well—cleared rows re-loaf survivors into living mini-cats with real purrs",
+    "ja-JP": "22匹のもちもち赵财猫值班＆スキンプラザ猫を積む癒やしテトリス！消しても残った猫が可愛いミニ猫に変身＆本物の鳴き声付き",
+    "ko-KR": "22마리 말랑한 赵财猫值班 & 스킨 광장 고양이 테트리스! 줄이 지워져도 남은 조각이 살아있는 아기 고양이로 변신해요",
+    "es-ES": "Apila 22 gatos esponjosos de 赵财猫值班 y la Plaza de Skins: al limpiar filas, los supervivientes se transforman en adorables minigatos vivos",
+    "pt-BR": "Empilhe 22 gatinhos macios do 赵财猫值班 e da Praça de Skins: ao limpar linhas, cada pedaço restante vira um mini-gato vivo e fofo",
+    "ru-RU": "Складывайте 22 пушистых котиков из 赵财猫值班 и Площади скинов: при сгорании линий уцелевшие кусочки превращаются в живых мини-котиков",
+    "de-DE": "Staple 22 flauschige 赵财猫值班- & Skin-Plaza-Katzen: Nach Zeilen-Clears kuscheln sich übrige Teile als niedliche Mini-Katzen weiter"
+   },
+   "description": {
+    "zh-CN": "一款超治愈的软体「俄罗斯方猫」游戏！收录来自 赵财猫值班 官方与皮肤广场的 22 只精选人气猫咪（经典黄绿眼小黑猫、蓝宝石布偶、优雅Tom叔、小橘猫、青瓷蓝小巫师、冰雪公主等），化身 7 种经典方块从天而降。最特别的「活体分身重塑」机制让部分消行时，留在棋盘上的猫咪不会变成残缺方块，而是当场缩团变成同款皮肤、耳朵配饰齐全的迷你活体小猫！内置完整现代俄罗斯方块手感（SRS 踢墙旋转、暂存猫窝 Hold、下三只预览、幽灵落点虚影、硬降缓冲、连击升调与四消 MEOWTRIS），全套采用真实 CC0 录音室猫叫与治愈呼噜音效，并联动桌面小猫为你欢呼打气。100% 本地离线运行，最高分与连击记录安全保存在隔离存储中。",
+    "zh-TW": "一款超治癒的軟體「俄羅斯方貓」遊戲！收錄來自 赵财猫值班 官方與皮膚廣場的 22 隻精選人氣貓咪（經典黃綠眼小黑貓、藍寶石布偶、優雅Tom叔、小橘貓、青瓷藍小巫師、冰雪公主等），化身 7 種經典方塊從天而降。最特別的「活體分身重塑」機制讓部分消行時，留在棋盤上的貓咪不會變成殘缺方塊，而是當場縮團變成同款皮膚、耳朵配飾齊全的迷你活體小貓！內建完整現代俄羅斯方塊手感（SRS 踢牆旋轉、暫存貓窩 Hold、下三隻預覽、幽靈落點虛影、硬降緩衝、連擊升調與四消 MEOWTRIS），全套採用真實 CC0 錄音室貓叫與治癒呼嚕音效，並聯動桌面小貓為你歡呼打氣。100% 本機離線運行，最高分與連擊紀錄安全儲存在隔離儲存中。",
+    "en-US": "An irresistibly cozy soft-body cat Tetris starring 22 curated 赵财猫值班 official breeds and Skin Plaza favorites—from the iconic chartreuse-eyed 赵财猫值班 and sapphire-eyed Ragdoll to Gentleman Tom, Tangerine Ginger, and Celadon Wizard—falling as all 7 classic tetromino shapes. Thanks to dynamic alive re-loafing, whenever a partial line clear splits a locked cat, every surviving piece instantly curls into a complete, upright, adorable mini-cat of the same skin (with ears, face, and accessories intact—never a headless block!). Features crisp modern Tetris controls (SRS wall kicks, Hold basket, Next queue, soft ghost guide, cushioned hard drops, combo pitch-climbing chords, and 4-line MEOWTRIS fanfares), 8 studio-clean real CC0 cat vocal & purr samples, and live desktop pet reactions—100% offline with isolated local high-score storage.",
+    "ja-JP": "赵财猫值班 公式＆スキンプラザ厳選の 22 匹の猫たち（定番の黒猫やサファイア瞳のラグドール、紳士トム、みかん茶トラなど）が 7 種のテトリミノになって降ってくる癒やし系テトリスです。ライン消去で分断されても、残ったピースは同じスキンのまま耳や表情・アクセサリーまで揃った可愛いミニ猫へと瞬時に変身！SRS ウォールキック、ホールド猫かご、ネクスト予告、ゴーストガイド、コンボ昇調＆4ライン消しの MEOWTRIS ファンファーレを搭載。本物の CC0 猫ボイス＆ゴロゴロ音とデスクトップ愛猫の連動リアクション付きで、100% オフライン動作します。",
+    "ko-KR": "赵财猫值班 공식 고양이와 스킨 광장 인기 고양이 22마리(클래식 까만 고양이, 사파이어 눈 랙돌, 젠틀맨 톰, 귤 치즈냥 등)가 7가지 클래식 테트로미노 블록으로 내려오는 힐링 테트리스입니다. 줄이 지워져 블록이 나뉘더라도 남은 조각이 머리 없는 블록이 되지 않고, 같은 스킨과 귀·표정·액세서리를 그대로 간직한 살아있는 아기 고양이로 즉시 변신합니다! SRS 월킥 회전, 홀드 바구니, 다음 미리보기, 고스트 가이드, 콤보 음계 상승 및 4줄 MEOWTRIS 팡파르, 실제 CC0 스튜디오 고양이 울음소리·골골송과 데스크톱 펫 리액션까지 100% 오프라인으로 즐길 수 있습니다.",
+    "es-ES": "Un acogedor Tetris de gatitos blanditos con 22 gatos oficiales de 赵财猫值班 y favoritos de la Plaza de Skins —desde el clásico gato negro 赵财猫值班 y el Ragdoll de ojos zafiro hasta el Señor Tom y el Gato Mandarina— cayendo en las 7 formas clásicas. Con su sistema dinámico de transformación viva, cuando una fila borra parte de un gato, las celdas restantes se acurrucan al instante en adorables minigatos completos del mismo estilo, nunca en bloques sin cabeza. Incluye giros SRS con wall-kick, cesta Hold, vista previa, sombra guía, combos musicales y MEOWTRIS de 4 filas con grabaciones reales CC0 de maullidos y ronroneos, 100% sin conexión.",
+    "pt-BR": "Um Tetris super acolhedor com 22 gatos oficiais do 赵财猫值班 e favoritos da Praça de Skins —incluindo o clássico gato preto 赵财猫值班, Ragdoll de olhos safira, Gentleman Tom e Gatinho Tangerina— caindo nas 7 formas clássicas. Graças ao sistema vivo de remodelagem, quando uma linha elimina parte de um gato, as peças restantes se transformam na hora em mini-gatos completos e fofinhos da mesma skin, com orelhinhas e acessórios intactos! Conta com rotação SRS, cesta Hold, fila Next, guia fantasma, combos musicais, MEOWTRIS de 4 linhas, sons reais CC0 de miados e ronronados e reações do seu pet na tela, 100% offline.",
+    "ru-RU": "Уютный кошачий тетрис с 22 официальными котиками 赵财猫值班 и любимцами Площади скинов — от классического чёрного кота и рэгдолла с сапфировыми глазами до Джентльмена Тома и рыжика с мандарином. Уникальная механика живой пересборки гарантирует, что при частичном сгорании линий уцелевшие клетки мгновенно сворачиваются в полноценных милых мини-котиков того же скина с ушками и мордочкой! Поддерживает SRS-вращение с отскоком от стен, карман Hold, очередь Next, призрак приземления, музыкальные комбо, MEOWTRIS на 4 линии, настоящие CC0-записи мяуканья и мурлыканья и живые реакции настольного питомца — 100% офлайн.",
+    "de-DE": "Ein herrlich gemütliches Katzen-Tetris mit 22 kuratierten offiziellen 赵财猫值班-Katzen und Lieblingen aus der Skin-Plaza — vom ikonischen schwarzen 赵财猫值班 und der Ragdoll bis zu Gentleman Tom und Mandarinen-Kater — in allen 7 klassischen Tetromino-Formen. Dank lebendiger Neu-Formung kuschelt sich jedes nach einem Zeilen-Clear übrig gebliebene Teil sofort als vollständige, aufrechte Mini-Katze im selben Skin zusammen! Mit modernem SRS-Wall-Kick, Hold-Körbchen, Next-Vorschau, Geist-Schatten, Combo-Melodien, 4-Zeilen-MEOWTRIS, echten CC0-Katzenlauten und Live-Reaktionen deiner Desktop-Katze — komplett offline."
+   },
+   "privacyNote": {
+    "zh-CN": "100% 纯本地离线运行：零网络请求，不读取任何外部按键或剪贴板内容，仅在技能隔离存储中保存你的最高分、最高连击、消行统计与音效开关。",
+    "zh-TW": "100% 純本機離線運行：零網路請求，不讀取任何外部按鍵或剪貼簿內容，僅在技能隔離儲存中保存你的最高分、最高連擊、消行統計與音效開關。",
+    "en-US": "100% local & offline: zero network requests, never reads external keystrokes or clipboard data, and only saves your high score, best combo, line stats, and audio preference in isolated skill storage.",
+    "ja-JP": "100% 完全ローカル・オフライン動作：通信ゼロ、外部のキー入力やクリップボードは一切読み取らず、ハイスコア・最大コンボ・消去数・音量設定のみを隔離ストレージに保存します。",
+    "ko-KR": "100% 로컬 오프라인 실행: 네트워크 요청이 전혀 없고 외부 키 입력이나 클립보드를 읽지 않으며, 최고 점수·최대 콤보·라인 기록·소리 설정만 격리 저장소에 보관합니다.",
+    "es-ES": "100% local y sin conexión: cero solicitudes de red, nunca lee teclas externas ni el portapapeles, y solo guarda tu récord, mejor combo, líneas y ajuste de sonido en almacenamiento aislado.",
+    "pt-BR": "100% local e offline: zero requisições de rede, nunca lê teclas externas ou área de transferência e salva apenas seu recorde, melhor combo, estatísticas e ajuste de som no armazenamento isolado.",
+    "ru-RU": "100% локально и офлайн: никаких сетевых запросов, внешний ввод и буфер обмена не читаются — в изолированном хранилище сохраняются только рекорд, лучшее комбо, статистика линий и настройки звука.",
+    "de-DE": "100% lokal & offline: keine Netzwerkzugriffe, kein Mitlesen externer Eingaben oder der Zwischenablage — im isolierten Skill-Speicher werden nur Highscore, beste Combo, Linien-Statistiken und Toneinstellungen gesichert."
+   },
+   "changelog": {
+    "zh-CN": "v1.0.0 首发：22 只官方与皮肤广场精选猫咪、动态活体分身重塑消行、SRS 现代俄罗斯方块手感、真实 CC0 猫叫与呼噜音效，以及桌面小猫联动欢呼。",
+    "en-US": "v1.0.0 Launch: 22 official & Skin Plaza cats, dynamic alive re-loafing line clears, crisp SRS Tetris feel, real CC0 cat vocal & purr audio, and live desktop pet reactions."
+   },
+   "sourcePath": "skills/cat-tetris",
+   "packFile": "packs/cat-tetris@1.0.0.kcskill.json",
+   "packSha256": "16746ecdfdcd11c52478d4ea90e81f21ef2f10720f5e140b577247871ca5ab2e",
+   "packBytes": 528805,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\" role=\"img\" aria-label=\"Cat Loaf Tetris\">\n  <defs>\n    <linearGradient id=\"ctt-bg\" x1=\"0.1\" y1=\"0\" x2=\"0.9\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFD48E\"/>\n      <stop offset=\"0.52\" stop-color=\"#F5B86D\"/>\n      <stop offset=\"1\" stop-color=\"#E39747\"/>\n    </linearGradient>\n    <radialGradient id=\"ctt-sun\" cx=\"0.22\" cy=\"0.14\" r=\"0.65\">\n      <stop offset=\"0\" stop-color=\"#FFF6DA\" stop-opacity=\"0.62\"/>\n      <stop offset=\"1\" stop-color=\"#FFF6DA\" stop-opacity=\"0\"/>\n    </radialGradient>\n    <linearGradient id=\"ctt-well\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFE2E8\"/>\n      <stop offset=\"0.55\" stop-color=\"#FAC2CE\"/>\n      <stop offset=\"1\" stop-color=\"#F1A0B2\"/>\n    </linearGradient>\n    <linearGradient id=\"ctt-kuro\" x1=\"0.18\" y1=\"0\" x2=\"0.85\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#383E4D\"/>\n      <stop offset=\"0.48\" stop-color=\"#1E202A\"/>\n      <stop offset=\"1\" stop-color=\"#11131A\"/>\n    </linearGradient>\n    <linearGradient id=\"ctt-rag\" x1=\"0.15\" y1=\"0\" x2=\"0.85\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FFFDF9\"/>\n      <stop offset=\"0.6\" stop-color=\"#F9EFE1\"/>\n      <stop offset=\"1\" stop-color=\"#EAD4BC\"/>\n    </linearGradient>\n    <linearGradient id=\"ctt-ginger\" x1=\"0.15\" y1=\"0\" x2=\"0.85\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#FBC27A\"/>\n      <stop offset=\"0.55\" stop-color=\"#F29E52\"/>\n      <stop offset=\"1\" stop-color=\"#DA7E34\"/>\n    </linearGradient>\n    <clipPath id=\"ctt-well-clip\">\n      <rect x=\"21.5\" y=\"15.5\" width=\"85\" height=\"97\" rx=\"14\"/>\n    </clipPath>\n  </defs>\n\n  <!-- Warm sunlit rounded square frame -->\n  <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"28\" fill=\"url(#ctt-bg)\"/>\n  <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"28\" fill=\"url(#ctt-sun)\"/>\n  <rect x=\"6\" y=\"6\" width=\"116\" height=\"116\" rx=\"26\" fill=\"none\" stroke=\"#FFEBC6\" stroke-opacity=\"0.58\" stroke-width=\"2\"/>\n\n  <!-- Soft well drop shadow -->\n  <rect x=\"19\" y=\"17.5\" width=\"90\" height=\"101\" rx=\"16.5\" fill=\"#B56623\" opacity=\"0.26\"/>\n\n  <!-- Pastel strawberry-pink Tetris well -->\n  <rect x=\"19\" y=\"13.5\" width=\"90\" height=\"101\" rx=\"16.5\" fill=\"url(#ctt-well)\" stroke=\"#DB6E72\" stroke-width=\"4\"/>\n\n  <!-- Clipped subtle Tetris grid & ghost slot inside well -->\n  <g clip-path=\"url(#ctt-well-clip)\">\n    <!-- Soft pastel well grid lines (3 cols x 4 rows visual rhythm) -->\n    <g stroke=\"#FFFFFF\" stroke-opacity=\"0.42\" stroke-width=\"1.4\">\n      <line x1=\"50\" y1=\"16\" x2=\"50\" y2=\"112\"/>\n      <line x1=\"77\" y1=\"16\" x2=\"77\" y2=\"112\"/>\n      <line x1=\"22\" y1=\"39\" x2=\"106\" y2=\"39\"/>\n      <line x1=\"22\" y1=\"63\" x2=\"106\" y2=\"63\"/>\n      <line x1=\"22\" y1=\"87\" x2=\"106\" y2=\"87\"/>\n    </g>\n\n    <!-- Soft inner cream stitch frame -->\n    <rect x=\"24\" y=\"18\" width=\"80\" height=\"92\" rx=\"11.5\" fill=\"none\" stroke=\"#FFF7F8\" stroke-width=\"1.5\" stroke-dasharray=\"4.5 4.5\" opacity=\"0.72\"/>\n\n    <!-- Dashed ghost target guide in right slot awaiting falling 赵财猫值班 -->\n    <rect x=\"79.5\" y=\"64.5\" width=\"23.5\" height=\"44.5\" rx=\"10.5\" fill=\"#FFF7FA\" fill-opacity=\"0.30\" stroke=\"#FFFFFF\" stroke-width=\"1.8\" stroke-dasharray=\"4 3.5\" opacity=\"0.88\"/>\n\n    <!-- Contact shadows under stacked bottom cats -->\n    <ellipse cx=\"50\" cy=\"109\" rx=\"25\" ry=\"4.5\" fill=\"#C45661\" opacity=\"0.28\"/>\n    <ellipse cx=\"50\" cy=\"85.5\" rx=\"24\" ry=\"4\" fill=\"#C45661\" opacity=\"0.24\"/>\n\n    <!-- Bottom Cat Block 1: Snuggled Pearl-Cream Ragdoll (horizontal 2-cell loaf, bottom-left) -->\n    <g id=\"ctt-cat-ragdoll\">\n      <!-- Fluffy taupe tail curled on right end -->\n      <path d=\"M71 97 C76.5 94.5 77 88 73 85.5\" fill=\"none\" stroke=\"#8C6B5B\" stroke-width=\"6.5\" stroke-linecap=\"round\"/>\n      <!-- Seal-point ears -->\n      <path d=\"M29 90 L27.5 80.5 Q27.8 78.6 30.2 79.8 L36.5 85 Z\" fill=\"#8C6B5B\" stroke=\"#6E5245\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n      <path d=\"M47 90 L48.5 80.5 Q48.2 78.6 45.8 79.8 L39.5 85 Z\" fill=\"#8C6B5B\" stroke=\"#6E5245\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n      <path d=\"M30.2 87.8 L29.7 82.6 L34.2 85.6 Z\" fill=\"#F0B1BC\"/>\n      <path d=\"M45.8 87.8 L46.3 82.6 L41.8 85.6 Z\" fill=\"#F0B1BC\"/>\n      <!-- Plump horizontal cream loaf body -->\n      <rect x=\"25.5\" y=\"84.5\" width=\"49\" height=\"24\" rx=\"11.5\" fill=\"url(#ctt-rag)\" stroke=\"#7B5D4E\" stroke-width=\"1.9\"/>\n      <!-- Ragdoll taupe cheek points -->\n      <ellipse cx=\"32.5\" cy=\"96\" rx=\"5.2\" ry=\"4.2\" fill=\"#CFAF98\" opacity=\"0.58\"/>\n      <ellipse cx=\"43.5\" cy=\"96\" rx=\"5.2\" ry=\"4.2\" fill=\"#CFAF98\" opacity=\"0.58\"/>\n      <!-- Sapphire eyes (#3693F6) -->\n      <ellipse cx=\"33.6\" cy=\"96\" rx=\"3.1\" ry=\"3.4\" fill=\"#3693F6\"/>\n      <ellipse cx=\"42.4\" cy=\"96\" rx=\"3.1\" ry=\"3.4\" fill=\"#3693F6\"/>\n      <ellipse cx=\"33.5\" cy=\"96.1\" rx=\"1.5\" ry=\"2.2\" fill=\"#17469C\"/>\n      <ellipse cx=\"42.3\" cy=\"96.1\" rx=\"1.5\" ry=\"2.2\" fill=\"#17469C\"/>\n      <circle cx=\"32.6\" cy=\"94.8\" r=\"1.15\" fill=\"#FFFFFF\"/>\n      <circle cx=\"41.4\" cy=\"94.8\" r=\"1.15\" fill=\"#FFFFFF\"/>\n      <!-- Blush, nose & :3 smile -->\n      <ellipse cx=\"29.4\" cy=\"99.6\" rx=\"2.1\" ry=\"1.2\" fill=\"#F494A8\" opacity=\"0.55\"/>\n      <ellipse cx=\"46.6\" cy=\"99.6\" rx=\"2.1\" ry=\"1.2\" fill=\"#F494A8\" opacity=\"0.55\"/>\n      <path d=\"M36.8 98.8 Q38 98 39.2 98.8 L38 100.3 Z\" fill=\"#EC6E80\"/>\n      <path d=\"M35.6 101.2 Q36.8 102.6 38 101.2 Q39.2 102.6 40.4 101.2\" fill=\"none\" stroke=\"#78584A\" stroke-width=\"1.35\" stroke-linecap=\"round\"/>\n      <!-- Tucked pearl paws -->\n      <ellipse cx=\"33.5\" cy=\"107.2\" rx=\"3.6\" ry=\"2.4\" fill=\"#FFFDF9\" stroke=\"#CBB19E\" stroke-width=\"1.1\"/>\n      <ellipse cx=\"42.5\" cy=\"107.2\" rx=\"3.6\" ry=\"2.4\" fill=\"#FFFDF9\" stroke=\"#CBB19E\" stroke-width=\"1.1\"/>\n    </g>\n\n    <!-- Bottom Cat Block 2: Snuggled Tangerine Ginger Cat (horizontal 2-cell loaf stacked right above Ragdoll) -->\n    <g id=\"ctt-cat-ginger\">\n      <!-- Ginger tabby tail curling left -->\n      <path d=\"M29 73 C23.5 70.5 23.5 64 27.5 61.5\" fill=\"none\" stroke=\"#C96A22\" stroke-width=\"6.2\" stroke-linecap=\"round\"/>\n      <!-- Pointed ginger ears -->\n      <path d=\"M51 64.5 L49.5 55.2 Q49.8 53.3 52.2 54.6 L58.5 59.8 Z\" fill=\"#E8914A\" stroke=\"#6B4326\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n      <path d=\"M69 64.5 L70.5 55.2 Q70.2 53.3 67.8 54.6 L61.5 59.8 Z\" fill=\"#E8914A\" stroke=\"#6B4326\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n      <path d=\"M52.2 62.5 L51.6 57.4 L56.2 60.4 Z\" fill=\"#F8C2AE\"/>\n      <path d=\"M67.8 62.5 L68.4 57.4 L63.8 60.4 Z\" fill=\"#F8C2AE\"/>\n      <!-- Plump ginger loaf body -->\n      <rect x=\"25.5\" y=\"59.5\" width=\"49\" height=\"24\" rx=\"11.5\" fill=\"url(#ctt-ginger)\" stroke=\"#6B4326\" stroke-width=\"1.9\"/>\n      <!-- Warm tabby back stripes -->\n      <path d=\"M35 61.5 Q37 66 35 70.5 M42 61.5 Q44 66 42 70.5\" fill=\"none\" stroke=\"#C96A22\" stroke-width=\"2.4\" stroke-linecap=\"round\" opacity=\"0.72\"/>\n      <!-- Tiny tangerine + green leaf on head! -->\n      <ellipse cx=\"60\" cy=\"57.2\" rx=\"4.2\" ry=\"3.3\" fill=\"#FF962E\" stroke=\"#A64B12\" stroke-width=\"1.1\"/>\n      <ellipse cx=\"62.2\" cy=\"54.2\" rx=\"2.4\" ry=\"1.2\" transform=\"rotate(-24 62.2 54.2)\" fill=\"#58BD4C\"/>\n      <!-- Bright emerald-gold eyes -->\n      <ellipse cx=\"55.6\" cy=\"70.8\" rx=\"3.0\" ry=\"3.3\" fill=\"#7AC746\"/>\n      <ellipse cx=\"64.4\" cy=\"70.8\" rx=\"3.0\" ry=\"3.3\" fill=\"#7AC746\"/>\n      <ellipse cx=\"55.6\" cy=\"70.9\" rx=\"1.5\" ry=\"2.1\" fill=\"#2A1D14\"/>\n      <ellipse cx=\"64.4\" cy=\"70.9\" rx=\"1.5\" ry=\"2.1\" fill=\"#2A1D14\"/>\n      <circle cx=\"54.6\" cy=\"69.6\" r=\"1.1\" fill=\"#FFFFFF\"/>\n      <circle cx=\"63.4\" cy=\"69.6\" r=\"1.1\" fill=\"#FFFFFF\"/>\n      <!-- Rosy blush, nose & :3 smile -->\n      <ellipse cx=\"51.4\" cy=\"74.2\" rx=\"2.0\" ry=\"1.15\" fill=\"#F68978\" opacity=\"0.58\"/>\n      <ellipse cx=\"68.6\" cy=\"74.2\" rx=\"2.0\" ry=\"1.15\" fill=\"#F68978\" opacity=\"0.58\"/>\n      <path d=\"M58.8 73.6 Q60 72.8 61.2 73.6 L60 75.1 Z\" fill=\"#E86F6F\"/>\n      <path d=\"M57.6 76 Q58.8 77.4 60 76 Q61.2 77.4 62.4 76\" fill=\"none\" stroke=\"#6B4326\" stroke-width=\"1.35\" stroke-linecap=\"round\"/>\n      <!-- Cozy red knitted scarf accent at chin -->\n      <rect x=\"52.5\" y=\"79\" width=\"15\" height=\"3.6\" rx=\"1.8\" fill=\"#D43036\"/>\n    </g>\n\n    <!-- Falling Vertical Sleek Black 赵财猫值班 (I-Piece dropping cleanly into right slot!) -->\n    <g id=\"ctt-cat-kuro-falling\">\n      <!-- Crisp pastel falling speed wisps above 赵财猫值班 -->\n      <g stroke=\"#FFFFFF\" stroke-linecap=\"round\" opacity=\"0.88\">\n        <line x1=\"84\" y1=\"18.5\" x2=\"84\" y2=\"23.5\" stroke-width=\"2.2\"/>\n        <line x1=\"91.2\" y1=\"16.5\" x2=\"91.2\" y2=\"22.5\" stroke-width=\"2.4\"/>\n        <line x1=\"98.5\" y1=\"18.5\" x2=\"98.5\" y2=\"23.5\" stroke-width=\"2.2\"/>\n      </g>\n\n      <!-- Subtle floating lift shadow -->\n      <rect x=\"78.5\" y=\"30\" width=\"25\" height=\"45\" rx=\"12\" fill=\"#9E4250\" opacity=\"0.22\"/>\n\n      <!-- Sleek black tail curling playfully at bottom of vertical I-cat -->\n      <path d=\"M84 69 C78 73.5 83.5 79.5 92.5 77.5\" fill=\"none\" stroke=\"#15171F\" stroke-width=\"5.6\" stroke-linecap=\"round\"/>\n\n      <!-- Pointed 赵财猫值班 ears -->\n      <path d=\"M81 36 L79.5 24.5 Q79.8 22.3 82.4 23.6 L89 29.8 Z\" fill=\"url(#ctt-kuro)\" stroke=\"#0D0E14\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>\n      <path d=\"M101.5 36 L103 24.5 Q102.7 22.3 100.1 23.6 L93.5 29.8 Z\" fill=\"url(#ctt-kuro)\" stroke=\"#0D0E14\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/>\n      <path d=\"M82.4 33 L81.8 27 L87 30.8 Z\" fill=\"#5A4052\"/>\n      <path d=\"M100.1 33 L100.7 27 L95.5 30.8 Z\" fill=\"#5A4052\"/>\n\n      <!-- Vertical sleek velvety black I-cat body -->\n      <rect x=\"78.8\" y=\"28.2\" width=\"25\" height=\"45.5\" rx=\"12.2\" fill=\"url(#ctt-kuro)\" stroke=\"#0D0E14\" stroke-width=\"2\"/>\n      <!-- Soft velvety fur top sheen -->\n      <ellipse cx=\"91.3\" cy=\"33\" rx=\"6.5\" ry=\"2.2\" fill=\"#5E6982\" opacity=\"0.30\"/>\n\n      <!-- Iconic glowing chartreuse-yellow 赵财猫值班 eyes (#D4F044) -->\n      <ellipse cx=\"86.5\" cy=\"41.2\" rx=\"3.45\" ry=\"3.75\" fill=\"#D4F044\"/>\n      <ellipse cx=\"96.1\" cy=\"41.2\" rx=\"3.45\" ry=\"3.75\" fill=\"#D4F044\"/>\n      <ellipse cx=\"86.8\" cy=\"41.5\" rx=\"1.5\" ry=\"2.45\" fill=\"#12141B\"/>\n      <ellipse cx=\"96.4\" cy=\"41.5\" rx=\"1.5\" ry=\"2.45\" fill=\"#12141B\"/>\n      <circle cx=\"85.6\" cy=\"39.8\" r=\"1.25\" fill=\"#FFFFFF\"/>\n      <circle cx=\"95.2\" cy=\"39.8\" r=\"1.25\" fill=\"#FFFFFF\"/>\n      <circle cx=\"87.6\" cy=\"42.8\" r=\"0.6\" fill=\"#FFFFFF\" opacity=\"0.88\"/>\n      <circle cx=\"97.2\" cy=\"42.8\" r=\"0.6\" fill=\"#FFFFFF\" opacity=\"0.88\"/>\n\n      <!-- Rosy blush, tiny nose & :3 smile -->\n      <ellipse cx=\"82.2\" cy=\"45.4\" rx=\"2.1\" ry=\"1.2\" fill=\"#F48AA4\" opacity=\"0.38\"/>\n      <ellipse cx=\"100.4\" cy=\"45.4\" rx=\"2.1\" ry=\"1.2\" fill=\"#F48AA4\" opacity=\"0.38\"/>\n      <path d=\"M90 44.6 Q91.3 43.7 92.6 44.6 L91.3 46.2 Z\" fill=\"#F496AD\"/>\n      <path d=\"M88.8 47.2 Q90.05 48.7 91.3 47.2 Q92.55 48.7 93.8 47.2\" fill=\"none\" stroke=\"#C4CCE0\" stroke-width=\"1.35\" stroke-linecap=\"round\"/>\n\n      <!-- Snug tucked front paws + tiny hind toe beans on vertical noodle body -->\n      <ellipse cx=\"86.3\" cy=\"54.2\" rx=\"3.6\" ry=\"2.5\" fill=\"#2A2F3D\" stroke=\"#454E63\" stroke-width=\"1.1\"/>\n      <ellipse cx=\"96.3\" cy=\"54.2\" rx=\"3.6\" ry=\"2.5\" fill=\"#2A2F3D\" stroke=\"#454E63\" stroke-width=\"1.1\"/>\n      <ellipse cx=\"86.5\" cy=\"67.5\" rx=\"3.2\" ry=\"2.4\" fill=\"#2A2F3D\" stroke=\"#454E63\" stroke-width=\"1\"/>\n      <ellipse cx=\"96.1\" cy=\"67.5\" rx=\"3.2\" ry=\"2.4\" fill=\"#2A2F3D\" stroke=\"#454E63\" stroke-width=\"1\"/>\n      <circle cx=\"86.5\" cy=\"67.5\" r=\"1.1\" fill=\"#F29EB0\" opacity=\"0.8\"/>\n      <circle cx=\"96.1\" cy=\"67.5\" r=\"1.1\" fill=\"#F29EB0\" opacity=\"0.8\"/>\n    </g>\n  </g>\n\n  <!-- Jewel-like sparkle star accents -->\n  <g id=\"ctt-sparkles\">\n    <circle cx=\"34\" cy=\"31\" r=\"9.5\" fill=\"#FFF7CC\" opacity=\"0.52\"/>\n    <path d=\"M34 22.2 Q35.1 29.4 42.8 31 Q35.1 32.6 34 39.8 Q32.9 32.6 25.2 31 Q32.9 29.4 34 22.2 Z\" fill=\"#FFFDF5\" stroke=\"#E99F38\" stroke-width=\"1.25\" stroke-linejoin=\"round\"/>\n    <circle cx=\"43.5\" cy=\"41\" r=\"2.2\" fill=\"#FFFDF5\"/>\n    <circle cx=\"111.5\" cy=\"24\" r=\"2.6\" fill=\"#FFFDF5\"/>\n    <path d=\"M112 34 Q112.7 37.8 116.5 38.5 Q112.7 39.2 112 43 Q111.3 39.2 107.5 38.5 Q111.3 37.8 112 34 Z\" fill=\"#FFFDF5\" stroke=\"#E59835\" stroke-width=\"0.9\" stroke-linejoin=\"round\"/>\n  </g>\n</svg>"
+  },
+  {
+   "schemaVersion": 1,
    "id": "cat-vitals",
    "code": "KCS-CAT-VITALS",
    "version": "1.1.0",
@@ -2145,6 +2233,89 @@
    "packSha256": "1a8bcc398133e28f6105c0e7e2cee2b4021077193070f5d17e44c16383409c2c",
    "packBytes": 188918,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#9f6a2d\"/><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"12\" fill=\"#e8c17e\" stroke=\"#6f4318\" stroke-width=\"2\"/><path d=\"M18 11V53M32 11V53M46 11V53M11 18H53M11 32H53M11 46H53\" stroke=\"#6b4219\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><g fill=\"#18181b\"><circle cx=\"18\" cy=\"18\" r=\"6.8\"/><circle cx=\"32\" cy=\"32\" r=\"6.8\"/><circle cx=\"46\" cy=\"46\" r=\"6.8\" stroke=\"#ef4444\" stroke-width=\"1.8\"/></g><g fill=\"#fbbf24\"><circle cx=\"32\" cy=\"33.3\" r=\"2.1\"/><circle cx=\"29.4\" cy=\"30\" r=\"1.1\"/><circle cx=\"32\" cy=\"29\" r=\"1.1\"/><circle cx=\"34.6\" cy=\"30\" r=\"1.1\"/></g><g fill=\"#fffaf0\" stroke=\"#7c5e3f\" stroke-width=\"1.4\"><circle cx=\"46\" cy=\"18\" r=\"6.5\"/><circle cx=\"18\" cy=\"46\" r=\"6.5\"/></g><g fill=\"#f472b6\"><circle cx=\"46\" cy=\"19.3\" r=\"2\"/><circle cx=\"43.5\" cy=\"16\" r=\"1\"/><circle cx=\"46\" cy=\"15.1\" r=\"1\"/><circle cx=\"48.5\" cy=\"16\" r=\"1\"/></g></svg>"
+  },
+  {
+   "schemaVersion": 1,
+   "id": "dual-jungle-chess",
+   "code": "KCS-DUAL-JUNGLE",
+   "version": "1.0.0",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "百里",
+   "license": "MIT",
+   "official": false,
+   "featured": false,
+   "category": "coop",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": false,
+   "permissions": [
+    "visit.coop",
+    "pet.meta",
+    "pet.react",
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "panel",
+    "width": 560,
+    "height": 780,
+    "resizable": true,
+    "minWidth": 440,
+    "minHeight": 640
+   },
+   "name": {
+    "zh-CN": "双猫斗兽棋",
+    "zh-TW": "雙貓鬥獸棋",
+    "en-US": "Dual Cat Jungle Chess",
+    "ja-JP": "ねこ二匹の闘獣棋",
+    "ko-KR": "두 고양이 정글 체스",
+    "es-ES": "Jungle Chess de Dos Gatos",
+    "pt-BR": "Xadrez da Selva dos Dois Gatos",
+    "ru-RU": "Джунглевые шахматы двух котов",
+    "de-DE": "Dschungelschach für zwei Katzen"
+   },
+   "tagline": {
+    "zh-CN": "猫爪落子，隔空对弈",
+    "zh-TW": "貓爪落子，隔空對弈",
+    "en-US": "Paws on the board, friends across the wire",
+    "ja-JP": "肉球で一手、離れていても対局",
+    "ko-KR": "발바닥으로 한 수, 멀리서도 대국",
+    "es-ES": "Zarpas en el tablero, partidas a distancia",
+    "pt-BR": "Patas no tabuleiro, partidas à distância",
+    "ru-RU": "Лапа на доске — партия на расстоянии",
+    "de-DE": "Pfoten aufs Brett, Partie über die Distanz"
+   },
+   "description": {
+    "zh-CN": "经典斗兽棋的双猫联机版：鼠猫狗狼豹虎狮象八兽登场，河流、陷阱、兽穴俱全，狮虎可跳河，鼠能入水。用你和好友真实猫爪贴图落子，同步对局、悔棋协商、换先再战；对方没装技能也能一键邀请安装，没人在线时和 AI 练爪。",
+    "zh-TW": "經典鬥獸棋的雙貓連線版：鼠貓狗狼豹虎獅象八獸登場，河流、陷阱、獸穴俱全，獅虎可跳河，鼠能入水。用你和好友真實貓爪貼圖落子，同步對局、悔棋協商、換先再戰；對方沒裝技能也能一鍵邀請安裝，沒人在線時和 AI 練爪。",
+    "en-US": "A two-cat online take on classic Jungle Chess: rat, cat, dog, wolf, leopard, tiger, lion and elephant, with rivers, traps and dens — tigers and lions leap the river, the rat swims. Real paw sprites stamp every move, with live sync, undo requests and side-swap rematches; invite a friend who has not installed it yet and the skill installs in one tap, or practise against the AI.",
+    "ja-JP": "古典闘獣棋のねこ二匹オンライン版。鼠・猫・犬・狼・豹・虎・獅・象の八獣、川・罠・巣穴、虎と獅の川跳び、鼠の泳ぎまで再現。二人の本物の肉球画像で着手し、対局同期・待ったの相談・先後入れ替えの再戦に対応。未導入の相手もワンタップで招待でき、留守のときは AI と練習。",
+    "ko-KR": "고전 정글 체스를 두 고양이와 온라인으로: 쥐·고양이·개·늑대·표범·호랑이·사자·코끼리 여덟 짐승, 강과 함정과 굴, 호랑이와 사자의 강 도약, 쥐의 수영까지 구현했습니다. 두 사람의 실제 발바닥 이미지로 수를 두고, 대국 동기화·무르기 협의·진영 교대 재대국을 지원합니다. 미설치 친구도 한 번에 초대하고, 혼자일 땐 AI와 연습하세요.",
+    "es-ES": "El clásico Jungle Chess en versión online para dos gatos: rata, gato, perro, lobo, leopardo, tigre, león y elefante, con ríos, trampas y guaridas; tigre y león saltan el río y la rata nada. Cada jugada se marca con la garra real de cada jugador, con sincronización, solicitud de deshacer y revancha con cambio de lado; invita a quien no lo tenga instalado o practica contra la IA.",
+    "pt-BR": "O clássico Xadrez da Selva em versão online para dois gatos: rato, gato, cão, lobo, leopardo, tigre, leão e elefante, com rios, armadilhas e covis; tigre e leão saltam o rio e o rato nada. Cada lance é carimbado com a pata real de cada jogador, com sincronia, pedido de desfazer e revanche com troca de lado; convide quem ainda não instalou ou treine contra a IA.",
+    "ru-RU": "Классические джунглевые шахматы для двоих котов онлайн: крыса, кот, пёс, волк, леопард, тигр, лев и слон, с реками, ловушками и логовами; тигр и лев прыгают через реку, крыса плавает. Каждый ход отмечается настоящей лапой игрока, есть синхронизация, запрос отмены хода и реванш со сменой стороны; пригласите друга без установки или тренируйтесь с ИИ.",
+    "de-DE": "Der Klassiker Dschungelschach als Online-Partie für zwei Katzen: Ratte, Katze, Hund, Wolf, Leopard, Tiger, Löwe und Elefant, mit Flüssen, Fallen und Höhlen; Tiger und Löwe springen über den Fluss, die Ratte schwimmt. Jeder Zug wird mit der echten Pfote des Spielers gestempelt, inklusive Synchronisierung, Zug-Rücknahme per Anfrage und Revanche mit Seitenwechsel; lade Freunde ohne Installation ein oder übe gegen die KI."
+   },
+   "privacyNote": {
+    "zh-CN": "零外网：不发起任何网络请求，不使用外链脚本与样式。零自由文本：联机只传棋盘坐标与预设表情，不传聊天内容，也绝不记录按键。只读取本机保存的战绩与音效偏好，可随时清空。",
+    "zh-TW": "零外網：不發起任何網路請求，不使用外鏈腳本與樣式。零自由文本：連線只傳棋盤座標與預設表情，不傳聊天內容，也絕不記錄按鍵。只讀取本機儲存的戰績與音效偏好，可隨時清空。",
+    "en-US": "No internet at all: no network requests, no external scripts or styles. No free text either: online play only sends board coordinates and preset emotes, never chat, and keystrokes are never recorded. Only your local win record and sound preference are read, and you can clear them anytime.",
+    "ja-JP": "外部通信ゼロ：ネットワーク要求も外部スクリプト・スタイルも使いません。自由文ゼロ：対局で送るのは盤面座標と定型スタンプだけで、チャットもキー入力も記録しません。読み取るのは端末内の戦績と効果音設定のみで、いつでも消去できます。",
+    "ko-KR": "외부 통신 없음: 네트워크 요청도, 외부 스크립트·스타일도 사용하지 않습니다. 자유 텍스트 없음: 대국 중에는 좌표와 정해진 스탬프만 주고받고 채팅 내용과 키 입력은 절대 기록하지 않습니다. 기기에 저장된 전적과 효과음 설정만 읽으며 언제든 지울 수 있습니다.",
+    "es-ES": "Sin red: no se hace ninguna petición ni se usan scripts o estilos externos. Sin texto libre: la partida solo envía coordenadas y emotes predefinidos, nunca chat, y jamás se registran pulsaciones. Solo se leen el historial y la preferencia de sonido guardados en tu equipo, y puedes borrarlos cuando quieras.",
+    "pt-BR": "Sem rede: nenhuma requisição é feita e nenhum script ou estilo externo é usado. Sem texto livre: a partida envia apenas coordenadas e emotes predefinidos, nunca conversa, e teclas jamais são registradas. Só o histórico e a preferência de som salvos no seu computador são lidos, e você pode apagá-los quando quiser.",
+    "ru-RU": "Без сети: никаких запросов, внешних скриптов и стилей. Без свободного текста: в партии передаются только координаты и готовые эмоции, никогда не чат, и нажатия клавиш не записываются. Читаются лишь сохранённые на устройстве счёт и настройка звука — их можно очистить в любой момент.",
+    "de-DE": "Ganz ohne Netz: keine Anfragen, keine externen Skripte oder Styles. Auch ohne Freitext: online gehen nur Brettkoordinaten und feste Emotes über die Leitung, nie Chat, und Tastendrücke werden niemals aufgezeichnet. Gelesen werden nur dein lokaler Spielstand und die Ton-Einstellung – jederzeit löschbar."
+   },
+   "sourcePath": "skills/dual-jungle-chess",
+   "packFile": "packs/dual-jungle-chess@1.0.0.kcskill.json",
+   "packSha256": "59147008f87f938250183d7d7817e2cd719989d36b5be035b7416157ad5bc3d4",
+   "packBytes": 131536,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\" role=\"img\" aria-label=\"双猫斗兽棋\">\n  <defs>\n    <linearGradient id=\"djcGrass\" x1=\"12\" y1=\"6\" x2=\"116\" y2=\"122\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#a2dd72\"/>\n      <stop offset=\"0.55\" stop-color=\"#7fc251\"/>\n      <stop offset=\"1\" stop-color=\"#5c9c39\"/>\n    </linearGradient>\n    <linearGradient id=\"djcWater\" x1=\"52\" y1=\"24\" x2=\"76\" y2=\"104\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#5fd0ee\"/>\n      <stop offset=\"0.55\" stop-color=\"#2ba0da\"/>\n      <stop offset=\"1\" stop-color=\"#1777b3\"/>\n    </linearGradient>\n    <linearGradient id=\"djcSelf\" x1=\"20\" y1=\"104\" x2=\"62\" y2=\"58\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#ffc47f\"/>\n      <stop offset=\"0.55\" stop-color=\"#f58322\"/>\n      <stop offset=\"1\" stop-color=\"#cc4c07\"/>\n    </linearGradient>\n    <linearGradient id=\"djcPeer\" x1=\"108\" y1=\"28\" x2=\"66\" y2=\"74\" gradientUnits=\"userSpaceOnUse\">\n      <stop offset=\"0\" stop-color=\"#8fe3fb\"/>\n      <stop offset=\"0.55\" stop-color=\"#2fa8e0\"/>\n      <stop offset=\"1\" stop-color=\"#0b6499\"/>\n    </linearGradient>\n  </defs>\n\n  <rect x=\"2\" y=\"2\" width=\"124\" height=\"124\" rx=\"28\" fill=\"url(#djcGrass)\"/>\n\n  <g fill=\"#3f7a26\" opacity=\"0.16\">\n    <rect x=\"12\" y=\"12\" width=\"26\" height=\"26\" rx=\"7\"/>\n    <rect x=\"64\" y=\"12\" width=\"26\" height=\"26\" rx=\"7\"/>\n    <rect x=\"90\" y=\"38\" width=\"26\" height=\"26\" rx=\"7\"/>\n    <rect x=\"12\" y=\"64\" width=\"26\" height=\"26\" rx=\"7\"/>\n    <rect x=\"64\" y=\"64\" width=\"26\" height=\"26\" rx=\"7\"/>\n    <rect x=\"38\" y=\"90\" width=\"26\" height=\"26\" rx=\"7\"/>\n    <rect x=\"90\" y=\"90\" width=\"26\" height=\"26\" rx=\"7\"/>\n  </g>\n\n  <g fill=\"#2f6b1c\" opacity=\"0.3\">\n    <path d=\"M22 52c1-5 4-7 7-7s6 2 7 7\" fill=\"none\" stroke=\"#2f6b1c\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>\n    <path d=\"M96 20c1-5 4-7 7-7s6 2 7 7\" fill=\"none\" stroke=\"#2f6b1c\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>\n    <path d=\"M18 106c1-5 4-7 7-7s6 2 7 7\" fill=\"none\" stroke=\"#2f6b1c\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>\n  </g>\n\n  <rect x=\"54\" y=\"22\" width=\"20\" height=\"86\" rx=\"9\" fill=\"url(#djcWater)\"/>\n  <g stroke=\"#ffffff\" stroke-opacity=\"0.32\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <path d=\"M60 34v20M60 66v20\"/>\n    <path d=\"M68 30v22M68 62v22\"/>\n  </g>\n\n  <g>\n    <circle cx=\"42\" cy=\"82\" r=\"24\" fill=\"url(#djcSelf)\"/>\n    <circle cx=\"42\" cy=\"82\" r=\"18.6\" fill=\"#fdf8ec\"/>\n    <path d=\"M30 66l3-11 9 5z\" fill=\"#ddcaab\"/>\n    <path d=\"M58 66l-3-11-9 5z\" fill=\"#ddcaab\"/>\n    <circle cx=\"44\" cy=\"79\" r=\"13\" fill=\"#ddcaab\"/>\n    <ellipse cx=\"39\" cy=\"76\" rx=\"2.4\" ry=\"3\" fill=\"#2c2a2e\"/>\n    <ellipse cx=\"49\" cy=\"76\" rx=\"2.4\" ry=\"3\" fill=\"#2c2a2e\"/>\n    <ellipse cx=\"44\" cy=\"87\" rx=\"7\" ry=\"4.6\" fill=\"#fbf6ee\"/>\n    <path d=\"M41 84.5h6l-3 3.4z\" fill=\"#e9899b\"/>\n  </g>\n\n  <g>\n    <circle cx=\"86\" cy=\"50\" r=\"24\" fill=\"url(#djcPeer)\"/>\n    <circle cx=\"86\" cy=\"50\" r=\"18.6\" fill=\"#fdf8ec\"/>\n    <path d=\"M70 42l3-11 9 5z\" fill=\"#cf7a2a\"/>\n    <path d=\"M98 42l-3-11-9 5z\" fill=\"#cf7a2a\"/>\n    <circle cx=\"84\" cy=\"55\" r=\"13\" fill=\"#f0ab49\"/>\n    <ellipse cx=\"79\" cy=\"52\" rx=\"2.4\" ry=\"3\" fill=\"#2c2a2e\"/>\n    <ellipse cx=\"89\" cy=\"52\" rx=\"2.4\" ry=\"3\" fill=\"#2c2a2e\"/>\n    <ellipse cx=\"84\" cy=\"63\" rx=\"7\" ry=\"4.4\" fill=\"#fdf0d9\"/>\n    <ellipse cx=\"84\" cy=\"61.5\" rx=\"2.6\" ry=\"2\" fill=\"#493a33\"/>\n  </g>\n\n</svg>"
   },
   {
    "schemaVersion": 1,
@@ -3114,6 +3285,88 @@
   },
   {
    "schemaVersion": 1,
+   "id": "meow-french",
+   "code": "KCS-MEOW-FRENCH",
+   "version": "1.0.0",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "ZekeLin",
+   "license": "MIT",
+   "official": false,
+   "featured": false,
+   "category": "productivity",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": true,
+   "permissions": [
+    "pet.stage",
+    "pet.pose",
+    "pet.overlay",
+    "pet.events",
+    "storage.local"
+   ],
+   "sourceUrl": "https://github.com/wuzihan1599/wumao-duty",
+   "window": {
+    "mode": "stage-overlay",
+    "width": 400,
+    "height": 452,
+    "resizable": false
+   },
+   "name": {
+    "zh-CN": "喵语法语",
+    "zh-TW": "喵語法語",
+    "en-US": "Meow French",
+    "ja-JP": "にゃんこフランス語",
+    "ko-KR": "야옹이 프랑스어",
+    "es-ES": "Francés Maullido",
+    "pt-BR": "Francês Miau",
+    "ru-RU": "Мяу-французский",
+    "de-DE": "Miau-Französisch"
+   },
+   "tagline": {
+    "zh-CN": "每天 5 个法语词，点猫听发音，拼对了猫就撒娇",
+    "zh-TW": "每天 5 個法語詞，點貓聽發音，拼對了貓就撒嬌",
+    "en-US": "Five French words a day — pet the cat to hear them, spell them right and the cat gets clingy",
+    "ja-JP": "毎日フランス語 5 語。猫を撫でれば読み上げ、綴りが合えば猫が甘えてきます",
+    "ko-KR": "하루에 프랑스어 5단어. 고양이를 쓰다듬으면 읽어 주고, 맞히면 고양이가 애교를 부립니다",
+    "es-ES": "Cinco palabras de francés al día: toca al gato para oírlas y, si las escribes bien, el gato se pone cariñoso",
+    "pt-BR": "Cinco palavras de francês por dia: toque no gato para ouvir e, se acertar a grafia, o gato fica dengoso",
+    "ru-RU": "Пять французских слов в день: погладьте кота, чтобы услышать слово, а за верное написание кот ответит лаской",
+    "de-DE": "Fünf französische Wörter pro Tag: Katze antippen zum Anhören, richtig geschrieben wird sie anhänglich"
+   },
+   "description": {
+    "zh-CN": "桌面上的法语单词小课堂。先定每天的小目标（5 个、10 个或自定义），再选难度（入门 A1、初级 A2、中级 B1、进阶 B2）和领域（日常生活、食物饮品、颜色形状、旅行交通、学习工作、考级核心），猫猫就按你的选择抽词。词卡显示法语、IPA 音标和中文，点一下猫猫会朗读当前单词，然后在输入框里把法语词拼出来；答对猫猫会撒娇、眯眼、伸爪并冒爱心，连对三个还会撒星星，答错只会歪头给提示，不扣分。跨天回来会提示回顾昨天学过的词，结算页有近 30 天日历、连续天数、累计词汇量和各领域已掌握数。全部词库内置，离线可用。",
+    "en-US": "A French vocabulary class that lives on your desktop. Pick a daily goal (5, 10 or your own number), a level (A1 starter, A2 elementary, B1 intermediate, B2 upper) and a topic (daily life, food and drink, colours and shapes, travel and transport, study and work, exam core), and the cat draws words to match. Each card shows the French word, its IPA and the Chinese meaning; pet the cat to hear the word, then spell it in the input box. Get it right and the cat gets clingy — squinting, stretching its paws and bursting hearts; three in a row earns stars. Get it wrong and it only tilts its head and offers a hint, with no penalty. Come back the next day and it offers to review yesterday's words, while the results card shows a 30-day calendar, your streak, total vocabulary and mastered words per topic. The whole word bank is bundled and works offline.",
+    "zh-TW": "桌面上的法語單字小課堂。先定每天的小目標（5 個、10 個或自訂），再選難度（入門 A1、初級 A2、中級 B1、進階 B2）和領域（日常生活、食物飲品、顏色形狀、旅行交通、學習工作、考級核心），貓貓就按你的選擇抽詞。詞卡顯示法語、IPA 音標和中文，點一下貓貓會朗讀目前單字，然後在輸入框把法語詞拼出來；答對貓貓會撒嬌、瞇眼、伸爪並冒愛心，連對三個還會撒星星，答錯只會歪頭給提示，不扣分。跨天回來會提示回顧昨天學過的詞，結算頁有近 30 天日曆、連續天數、累計詞彙量和各領域已掌握數。全部詞庫內建，離線可用。",
+    "ja-JP": "デスクトップで学ぶフランス語単語教室。まず今日の目標（5 語・10 語・自由入力）を決め、難易度（A1 入門・A2 初級・B1 中級・B2 上級）と分野（日常・食事・色と形・旅行と交通・学習と仕事・試験頻出）を選ぶと、猫がその条件で単語を引きます。カードにはフランス語綴り・IPA 発音記号・中国語の意味を表示。猫を撫でると現在の単語を読み上げ、入力欄に綴りを入れます。正解すると猫が甘えて目を細め、前足を伸ばしてハートを出し、3 連続正解で星も降ります。間違えても首をかしげてヒントを出すだけで減点なし。翌日戻ると昨日の単語の復習を提案し、結果画面には 30 日カレンダー・連続日数・累計語彙数・分野別の習得数が出ます。単語帳はすべて内蔵でオフライン動作。",
+    "ko-KR": "바탕화면에서 배우는 프랑스어 단어 교실. 먼저 하루 목표(5개, 10개, 직접 입력)를 정하고 난이도(A1 입문, A2 초급, B1 중급, B2 상급)와 분야(일상, 음식, 색과 모양, 여행과 교통, 학습과 업무, 시험 핵심)를 고르면 고양이가 그 조건으로 단어를 뽑습니다. 카드에는 프랑스어 철자, IPA 발음 기호, 중국어 뜻이 나오고, 고양이를 쓰다듬으면 현재 단어를 읽어 줍니다. 입력창에 철자를 쓰면 되는데, 맞히면 고양이가 애교를 부리며 눈을 가늘게 뜨고 앞발을 뻗어 하트를 띄우고, 3연속 정답이면 별도 떨어집니다. 틀려도 고개만 갸웃하며 힌트를 줄 뿐 감점은 없습니다. 다음 날 돌아오면 어제 단어 복습을 제안하고, 결과 화면에 30일 달력·연속 일수·누적 어휘 수·분야별 습득 수가 나옵니다. 단어장은 전부 내장되어 오프라인에서 동작합니다.",
+    "es-ES": "Una clase de vocabulario francés en tu escritorio. Elige una meta diaria (5, 10 o tu propio número), un nivel (A1 inicial, A2 elemental, B1 intermedio, B2 avanzado) y un tema (vida diaria, comida y bebida, colores y formas, viajes y transporte, estudio y trabajo, núcleo de examen), y el gato saca palabras con esos criterios. Cada tarjeta muestra la palabra francesa, su IPA y el significado en chino; toca al gato para oír la palabra y escríbela en el cuadro de texto. Si aciertas, el gato se pone cariñoso: entrecierra los ojos, estira las patas y suelta corazones; tres aciertos seguidos traen estrellas. Si fallas, solo ladea la cabeza y da una pista, sin penalización. Al volver al día siguiente te propone repasar lo de ayer, y la pantalla de resultados muestra un calendario de 30 días, tu racha, el vocabulario total y las palabras dominadas por tema. Todo el vocabulario va incluido y funciona sin conexión.",
+    "pt-BR": "Uma aula de vocabulário francês na sua área de trabalho. Escolha uma meta diária (5, 10 ou seu próprio número), um nível (A1 inicial, A2 elementar, B1 intermediário, B2 avançado) e um tema (cotidiano, comida e bebida, cores e formas, viagem e transporte, estudo e trabalho, núcleo de provas), e o gato sorteia palavras com esses critérios. Cada cartão mostra a palavra em francês, o IPA e o significado em chinês; toque no gato para ouvir a palavra e escreva-a na caixa de texto. Se acertar, o gato fica dengoso: fecha os olhos, estica as patas e solta corações; três acertos seguidos trazem estrelas. Se errar, ele apenas inclina a cabeça e dá uma dica, sem penalidade. Ao voltar no dia seguinte, ele propõe revisar as palavras de ontem, e a tela de resultado mostra um calendário de 30 dias, sua sequência, o vocabulário total e as palavras dominadas por tema. Todo o vocabulário vem embutido e funciona offline.",
+    "ru-RU": "Урок французской лексики прямо на рабочем столе. Задайте дневную цель (5, 10 или своё число), уровень (A1 начальный, A2 базовый, B1 средний, B2 продвинутый) и тему (быт, еда и напитки, цвета и формы, путешествия и транспорт, учёба и работа, экзаменационное ядро) — кот подберёт слова по этим условиям. На карточке показаны французское слово, транскрипция IPA и значение на китайском; погладьте кота, чтобы услышать слово, и наберите его в поле ввода. Верно — кот ластится: жмурится, тянет лапы и выпускает сердечки, а за три верных подряд сыплются звёзды. Ошибся — он лишь наклонит голову и даст подсказку, без штрафа. На следующий день кот предложит повторить вчерашние слова, а на экране итогов видны календарь за 30 дней, серия дней, общее число слов и освоенное по темам. Весь словарь встроен и работает без сети.",
+    "de-DE": "Französisch-Vokabelunterricht direkt auf dem Desktop. Lege ein Tagesziel fest (5, 10 oder eigene Zahl), wähle Niveau (A1 Einstieg, A2 Grundlagen, B1 Mittelstufe, B2 Fortgeschritten) und Thema (Alltag, Essen und Trinken, Farben und Formen, Reise und Verkehr, Lernen und Arbeit, Prüfungskern) — die Katze zieht passende Wörter. Jede Karte zeigt das französische Wort, die IPA-Lautschrift und die chinesische Bedeutung; tippe die Katze an, um das Wort zu hören, und tippe es dann in das Eingabefeld. Richtig — die Katze wird anhänglich: sie kneift die Augen zusammen, streckt die Pfoten und versprüht Herzen, drei Treffer in Folge bringen Sterne. Falsch — sie legt nur den Kopf schief und gibt einen Tipp, ohne Abzug. Am nächsten Tag schlägt sie vor, die Wörter von gestern zu wiederholen, und die Ergebnissseite zeigt einen 30-Tage-Kalender, deine Serie, den gesamten Wortschatz und gemeisterte Wörter pro Thema. Der komplette Wortschatz ist eingebaut und läuft offline."
+   },
+   "privacyNote": {
+    "zh-CN": "100% 本地离线，零网络请求。只在技能自己的输入框里接收你打的法语词，不读取任何系统按键内容；敲键脉冲只用来决定猫爪动哪一只，不记录字符。语音朗读只用系统本地法语语音，没有就不读。屏幕坐标只用来把词卡摆到猫旁边，不保存。本机只存每日目标、难度、领域、每天的练习记录和每个词的正确错误次数。",
+    "zh-TW": "100% 本機離線，零網路請求。只在技能自己的輸入框裡接收你打的法語詞，不讀取任何系統按鍵內容；敲鍵脈衝只用來決定貓爪動哪一隻，不記錄字元。語音朗讀只用系統本機法語語音，沒有就不讀。螢幕座標只用來把詞卡擺到貓旁邊，不保存。本機只存每日目標、難度、領域、每天的練習記錄和每個詞的正確錯誤次數。",
+    "en-US": "Fully local and offline, zero network requests. Input is read only inside the skill's own text box and no system keystrokes are read; the typing pulse is used solely to choose which paw moves and stores no characters. Speech uses only a local French system voice and stays silent when none exists. Screen coordinates are used only to place the card beside the cat and are never saved. Stored on this machine: your daily goal, level, topic, per-day practice records and per-word correct/wrong counts.",
+    "ja-JP": "完全ローカル・オフラインで、ネットワーク通信はゼロ。入力はスキル自身の入力欄だけで受け取り、システムのキー入力は一切読みません。キー入力パルスはどの前足を動かすかを決めるためだけに使われ、文字は保存しません。読み上げはローカルのフランス語音声のみを使い、無ければ無音です。画面座標はカードを猫の横に置くためだけに使い、保存しません。保存するのは日ごとの目標・難易度・分野・練習記録・単語ごとの正誤回数だけです。",
+    "ko-KR": "100% 로컬 오프라인이며 네트워크 요청이 없습니다. 입력은 스킬 자체 입력창에서만 받으며 시스템 키 입력은 읽지 않습니다. 키 입력 펄스는 어느 앞발을 움직일지만 정하는 데 쓰고 문자는 저장하지 않습니다. 음성 읽기는 로컬 프랑스어 음성만 사용하며 없으면 무음입니다. 화면 좌표는 카드를 고양이 옆에 놓는 데만 쓰고 저장하지 않습니다. 이 PC에는 일일 목표, 난이도, 분야, 일자별 연습 기록, 단어별 정오 횟수만 저장합니다.",
+    "es-ES": "100 % local y sin conexión, cero peticiones de red. La entrada solo se lee en el cuadro de texto del propio skill y no se lee ninguna pulsación del sistema; el pulso de tecleo solo decide qué pata se mueve y no guarda caracteres. La voz usa únicamente una voz francesa local del sistema y, si no existe, no habla. Las coordenadas de pantalla solo sirven para colocar la tarjeta junto al gato y no se guardan. En este equipo solo se guardan la meta diaria, el nivel, el tema, los registros de práctica por día y los aciertos y fallos por palabra.",
+    "pt-BR": "100% local e offline, zero requisições de rede. A entrada é lida apenas na caixa de texto do próprio skill e nenhuma tecla do sistema é lida; o pulso de digitação só decide qual pata se move e não guarda caracteres. A voz usa somente uma voz francesa local do sistema e, se não houver, fica em silêncio. As coordenadas de tela servem apenas para posicionar o cartão ao lado do gato e não são salvas. Neste computador são guardados apenas a meta diária, o nível, o tema, os registros de prática por dia e os acertos e erros por palavra.",
+    "ru-RU": "Полностью локально и без сети, никаких сетевых запросов. Ввод читается только в собственном поле навыка, системные нажатия клавиш не считываются; импульс набора используется лишь для выбора лапы и не сохраняет символы. Озвучка использует только локальный французский голос системы, а при его отсутствии молчит. Координаты экрана нужны только для размещения карточки рядом с котом и не сохраняются. На компьютере хранятся лишь дневная цель, уровень, тема, записи практики по дням и число верных и неверных ответов по каждому слову.",
+    "de-DE": "Vollständig lokal und offline, keine Netzwerkanfragen. Eingaben werden nur im eigenen Textfeld des Skills gelesen, Systemtasten werden nicht ausgewertet; der Tippimpuls entscheidet nur, welche Pfote sich bewegt, und speichert keine Zeichen. Die Sprachausgabe nutzt ausschließlich eine lokale französische Systemstimme und bleibt still, wenn es keine gibt. Bildschirmkoordinaten dienen nur dazu, die Karte neben die Katze zu legen, und werden nicht gespeichert. Auf diesem Rechner landen nur Tagesziel, Niveau, Thema, Übungsdaten pro Tag sowie Treffer und Fehler pro Wort."
+   },
+   "sourcePath": "skills/meow-french",
+   "packFile": "packs/meow-french@1.0.0.kcskill.json",
+   "packSha256": "daa57fa8e71170e3bb487f715536ea23f0f276b2f3619f0523093322dfad6842",
+   "packBytes": 107602,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96 96\"><rect width=\"96\" height=\"96\" rx=\"22\" fill=\"#1f2a44\"/><path d=\"M22 40 26 14l18 14ZM74 40 70 14 52 28Z\" fill=\"#f4efe6\"/><rect x=\"18\" y=\"28\" width=\"60\" height=\"52\" rx=\"20\" fill=\"#f4efe6\"/><circle cx=\"36\" cy=\"48\" r=\"4.5\" fill=\"#1f2a44\"/><circle cx=\"60\" cy=\"48\" r=\"4.5\" fill=\"#1f2a44\"/><path d=\"M40 60q8 7 16 0\" fill=\"none\" stroke=\"#1f2a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"48\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"#fbbf24\" font-family=\"sans-serif\">FR</text></svg>"
+  },
+  {
+   "schemaVersion": 1,
    "id": "mimi-garden",
    "code": "KCS-MIMI-GARDEN",
    "version": "1.0.0",
@@ -3810,6 +4063,88 @@
    "packBytes": 92898,
    "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M2.5 16.2h12.2v3.3H2.5z\" />\n  <path d=\"M14.7 16.2h2.9v3.3h-2.9z\" />\n  <path d=\"M17.6 16.2h2.6\" />\n  <path d=\"M21.1 16.2h.4\" />\n  <path d=\"M6.6 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M10.4 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M14.2 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M18 12.4c1.5-1.1.6-2.2.1-3\" />\n  <path d=\"M3.4 20.9h17.2\" />\n</svg>",
    "authorUrl": "https://github.com/wuzihan1599/wumao-duty"
+  },
+  {
+   "schemaVersion": 1,
+   "id": "snowman-guard",
+   "code": "KCS-SNOWMAN-GUARD",
+   "version": "1.0.0",
+   "apiVersion": 3,
+   "minClientVersion": "5.2.7",
+   "author": "小曲",
+   "license": "MIT",
+   "official": false,
+   "featured": false,
+   "category": "coop",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "offlineOnly": false,
+   "permissions": [
+    "visit.coop",
+    "pet.meta",
+    "pet.react",
+    "storage.local"
+   ],
+   "window": {
+    "mode": "panel",
+    "width": 700,
+    "height": 640,
+    "resizable": true,
+    "minWidth": 520,
+    "minHeight": 540
+   },
+   "name": {
+    "zh-CN": "雪境双猫·雪人保卫战",
+    "zh-TW": "雪境雙貓·雪人保衛戰",
+    "en-US": "Snowfield Snowman Guard",
+    "ja-JP": "雪原ねこ雪だるま防衛戦",
+    "ko-KR": "설원 고양이 눈사람 수비대",
+    "es-ES": "Guardia del Muñeco de Nieve",
+    "pt-BR": "Guarda do Boneco de Neve",
+    "ru-RU": "Снежный страж-снеговик",
+    "de-DE": "Schneemann-Wache im Schneefeld"
+   },
+   "tagline": {
+    "zh-CN": "雪境双猫雪仗：双方阵地各站三个雪人，蓄力一球砸掉 14%–30% 耐久，把对面三个雪人全砸塌才赢下这一局",
+    "zh-TW": "雪境雙貓雪仗：雙方陣地各站三個雪人，蓄力一球砸掉 14%–30% 耐久，把對面三個雪人全砸塌才贏下這一局",
+    "en-US": "Snowfield duel: three snowmen guard each camp — charge a snowball for 14–30% durability a hit and flatten all three to take the round",
+    "ja-JP": "雪原の雪合戦：両陣地に三体ずつの雪だるま。ため投げ1発で 14%〜30% の耐久を削り、三体すべて崩せばその局の勝ち",
+    "ko-KR": "설원 눈싸움: 양 진영에 눈사람 세 개. 힘을 모아 한 방에 14~30% 내구도를 깎고 셋을 모두 무너뜨리면 그 판 승리",
+    "es-ES": "Duelo nevado: tres muñecos por campamento; carga el tiro, quita 14–30% por impacto y derriba los tres para ganar la ronda",
+    "pt-BR": "Duelo na neve: três bonecos por lado; carregue o arremesso, tire 14–30% por acerto e derrube os três para vencer a rodada",
+    "ru-RU": "Снежная дуэль: по три снеговика на сторону — заряжайте бросок, снимайте 14–30% за попадание и снесите всех трёх, чтобы взять раунд",
+    "de-DE": "Schneefeld-Duell: je drei Schneemänner pro Seite — Wurf aufladen, 14–30% pro Treffer, alle drei umlegen und die Runde gehört dir"
+   },
+   "description": {
+    "zh-CN": "一款完全跑在 赵财猫值班 本地沙箱里的双猫联机雪仗小游戏。左右两方阵地各并排站着三个雪人，按住画面蓄力后松开即可掷出雪球，力度同时决定射程与伤害：一颗雪球能砸掉被砸中那只雪人 14%–30% 的耐久，弹道实时抛物线与落点预演。每只雪人头顶各有一条耐久百分比条，被砸中的雪人晃一下、掉雪屑、整体缩水并爬出裂痕，耐久越低越明显，耐久归零就整只塌成一堆雪；把对面三个雪人全砸塌才赢下本局，三局两胜。雪人直接使用双方真实 2D/3D 头像，投掷手使用真实猫爪手臂贴图，命中与获胜时桌面小猫会欢呼、飘雪与音效同步。串门房间中可一键邀请好友（未安装自动弹出安全校验一键安装卡），双端仅同步投掷参数、命中的是哪只雪人及其绝对耐久百分比等结构化数字，陌生人房零自由文本；不在串门时自动进入单人练手，由 AI 对手自己挑目标还击。",
+    "zh-TW": "一款完全跑在 赵财猫值班 本機沙箱裡的雙貓連線雪仗小遊戲。左右兩方陣地各並排站著三個雪人，按住畫面蓄力後放開即可擲出雪球，力度同時決定射程與傷害：一顆雪球能砸掉被砸中那隻雪人 14%–30% 的耐久，彈道即時拋物線與落點預演。每隻雪人頭頂各有一條耐久百分比條，被砸中的雪人會晃一下、掉雪屑、整體縮水並爬出裂痕，耐久越低越明顯，耐久歸零就整隻塌成一堆雪；把對面三個雪人全砸塌才贏下本局，三局兩勝。雪人直接使用雙方真實 2D/3D 頭像，投擲手使用真實貓爪手臂貼圖，命中與獲勝時桌面小貓會歡呼、飄雪與音效同步。串門房間中可一鍵邀請好友（未安裝自動彈出安全校驗一鍵安裝卡），雙端僅同步投擲參數、命中哪隻雪人及其絕對耐久百分比等結構化數字，陌生人房零自由文字；不在串門時自動進入單人練手。",
+    "en-US": "A two-cat snowball duel that runs entirely inside the 赵财猫值班 local sandbox. Three snowmen stand guard in each camp: hold to charge, release to lob a snowball, and the charge decides both range and damage — one ball takes 14–30% of the durability of whichever snowman it hits, with a live parabola and landing preview. Every snowman carries its own durability bar, and each hit makes it wobble, shed snow, shrink and crack, collapsing into a heap of snow at 0%. Flatten all three rival snowmen to win the round, best of three. The snowmen wear your real 2D/3D cat portraits, the throwing arm uses the real paw sprite, and hits and wins trigger desktop cheer reactions, snowfall and synthesized audio. Invite your visiting friend in one click (with an automatic one-click, safety-checked install card if they lack the skill). Only structured numbers — throw vectors plus which snowman was hit and its absolute durability — travel through the host relay, with zero free text in stranger rooms, and an AI sparring opponent picks its own targets whenever you are not in a Visit room.",
+    "ja-JP": "赵财猫值班 のローカルサンドボックス内だけで動く、ふた猫の雪合戦ゲームです。左右それぞれの陣地に三体ずつ雪だるまが並び、画面を長押しして力をため、離すと雪玉が放物線を描いて飛びます。ため具合は飛距離とダメージの両方を決め、当たった雪だるま1体の耐久を 14%〜30% 削ります。雪だるまは各自の頭上に耐久パーセントバーを持ち、当たると揺れて雪を散らし、少し縮んでひびが入り、0% になると雪の山に崩れます。相手の三体をすべて崩せばその局の勝ち、2本先取で勝利。雪だるまには双方の実際の2D/3D猫アバター、投げる腕には実際の肉球スプライトを使用し、命中時と勝利時はデスクトップの猫が喜び、雪と効果音が同期します。串門ルームではワンクリック招待が可能（未インストールなら安全確認付きの一括インストールカードを表示）。同期するのは投擲ベクトル、当たった雪だるまの番号とその絶対耐久といった構造化数値のみで、見知らぬ相手の部屋では自由テキストを一切送りません。",
+    "ko-KR": "赵财猫值班 로컬 샌드박스 안에서만 동작하는 두 고양이 눈싸움 게임입니다. 좌우 진영에 눈사람이 세 개씩 늘어서 있고, 화면을 길게 눌러 힘을 모은 뒤 놓으면 눈덩이가 포물선을 그리며 날아갑니다. 힘은 사거리와 피해량을 함께 결정하며, 맞은 눈사람 하나의 내구도를 14~30% 깎습니다. 눈사람마다 머리 위에 내구도 퍼센트 바가 있고, 맞으면 흔들리며 눈가루가 떨어지고 조금 작아지며 금이 가다가 0%가 되면 눈더미로 무너집니다. 상대의 세 눈사람을 모두 무너뜨려야 그 판 승리, 3판 2선승제입니다. 눈사람에는 양측의 실제 2D/3D 고양이 아바타가, 던지는 팔에는 실제 앞발 스프라이트가 사용되며, 명중과 승리 시 데스크톱 고양이가 환호하고 눈과 효과음이 함께 재생됩니다. 방문 방에서는 클릭 한 번으로 친구를 초대할 수 있고(미설치 시 안전 검증 일괄 설치 카드 표시), 동기화되는 것은 투척 벡터와 맞은 눈사람 번호, 그 절대 내구도 같은 구조화된 숫자뿐이며 낯선 방에서는 자유 텍스트를 전혀 보내지 않습니다.",
+    "es-ES": "Un duelo de bolas de nieve para dos gatos que se ejecuta por completo en el sandbox local de 赵财猫值班. Cada campamento tiene tres muñecos de nieve: mantén pulsado para cargar y suelta para lanzar; la carga decide alcance y daño, y cada bola quita entre 14 y 30% de resistencia al muñeco que golpea, con parábola y previsualización del punto de caída. Cada muñeco tiene su propia barra de resistencia, y cada impacto lo hace tambalearse, soltar nieve, encoger y agrietarse hasta desplomarse en un montón de nieve al 0%. Derriba los tres muñecos rivales para ganar la ronda, al mejor de tres. Los muñecos llevan vuestros retratos reales 2D/3D de gato, el brazo usa el sprite real de la pata y los impactos y victorias provocan reacciones del gato de escritorio, nieve y audio sintetizado. Invita a tu amigo en un clic (con tarjeta de instalación verificada si no lo tiene) y solo viajan números estructurados — vectores de lanzamiento, qué muñeco recibió el impacto y su resistencia absoluta — sin texto libre en salas de desconocidos. Fuera de una sala de visita, una IA elige sus propios blancos.",
+    "pt-BR": "Um duelo de bolas de neve para dois gatos que roda inteiramente no sandbox local do 赵财猫值班. Cada lado tem três bonecos de neve: segure para carregar e solte para arremessar; a carga define alcance e dano, e cada bola tira de 14 a 30% da resistência do boneco atingido, com parábola e prévia do ponto de queda. Cada boneco tem sua própria barra de resistência, e cada acerto faz o atingido tremer, soltar neve, encolher e rachar até desabar num monte de neve em 0%. Derrube os três bonecos rivais para vencer a rodada, melhor de três. Os bonecos usam os retratos reais 2D/3D dos gatos, o braço usa o sprite real da pata e acertos e vitórias disparam reações do gato do desktop, neve e áudio sintetizado. Convide o amigo em um clique (com cartão de instalação verificado se ele não tiver) e trafegam apenas números estruturados — vetores de arremesso, qual boneco foi atingido e sua resistência absoluta — sem texto livre em salas de estranhos. Fora de uma sala de visita, uma IA escolhe os próprios alvos.",
+    "ru-RU": "Снежная дуэль двух котов, полностью работающая в локальной песочнице 赵财猫值班. В каждом лагере стоят по три снеговика: удерживайте, чтобы накопить силу, и отпустите, чтобы бросить снежок; сила определяет и дальность, и урон — один снежок снимает 14–30% прочности того снеговика, в которого попал, с живой параболой и предпросмотром точки падения. У каждого снеговика своя полоса прочности: попадание заставляет его вздрогнуть, рассыпать снег, сжаться и покрыться трещинами, а на 0% он оседает снежной кучей. Снесите всех трёх чужих снеговиков, чтобы забрать раунд; матч до двух побед. Снеговики используют настоящие 2D/3D портреты котов, рука — настоящий спрайт лапы, а попадания и победы вызывают реакцию кота на рабочем столе, снегопад и синтезированный звук. Приглашение в один клик (с карточкой установки после проверки, если навыка нет), и передаются только структурированные числа — векторы броска, номер поражённого снеговика и его абсолютная прочность; в комнатах с незнакомцами нет свободного текста.",
+    "de-DE": "Ein Schneeball-Duell für zwei Katzen, das vollständig in der lokalen 赵财猫值班-Sandbox läuft. In jedem Lager stehen drei Schneemänner: gedrückt halten lädt den Wurf, loslassen schleudert den Schneeball, und die Ladung bestimmt Reichweite und Schaden — ein Treffer nimmt dem getroffenen Schneemann 14–30% Standfestigkeit. Jeder Schneemann hat seinen eigenen Prozentbalken, und jeder Treffer lässt ihn schwanken, Schnee verlieren, schrumpfen und Risse bekommen, bis er bei 0% zu einem Schneehaufen zusammenfällt. Lege alle drei gegnerischen Schneemänner um, um die Runde zu holen; Best of Three. Die Schneemänner tragen eure echten 2D/3D-Katzenporträts, der Wurfarm den echten Pfoten-Sprite, und Treffer wie Siege lösen Desktop-Katzenreaktionen, Schneefall und synthetisierten Sound aus. Ein-Klick-Einladung (mit geprüfter Installationskarte, falls der Skill fehlt), und übertragen werden nur strukturierte Zahlen — Wurfvektoren, welcher Schneemann getroffen wurde und seine absolute Standfestigkeit; in Fremden-Räumen kein Freitext."
+   },
+   "privacyNote": {
+    "zh-CN": "沙箱内零直连外网（无 fetch / WebSocket / 外链资源）：雪球投掷参数、命中的雪人编号与其绝对耐久百分比仅以结构化数字经 赵财猫值班 宿主安全中继发给当前串门好友，陌生人房全程零自由文本，气泡只发官方预设；战绩与音效开关仅存于本地 512 KB 隔离存储。",
+    "zh-TW": "沙箱內零直連外網（無 fetch／WebSocket／外鏈資源）：雪球投擲參數、命中的雪人編號與其絕對耐久百分比僅以結構化數字經 赵财猫值班 宿主安全中繼傳給當前串門好友，陌生人房全程零自由文字，氣泡只發官方預設；戰績與音效開關僅存於本機 512 KB 隔離儲存。",
+    "en-US": "Zero direct network access inside the sandbox (no fetch, WebSocket or external assets). Only structured numbers — throw vectors, which snowman was hit and its absolute durability — are relayed through the 赵财猫值班 host to the current Visit peer; stranger rooms stay free of any free text and bubbles use official presets only. Match stats and the sound toggle live in local 512 KB isolated storage.",
+    "ja-JP": "サンドボックス内は外部ネットワークへ直接接続しません（fetch／WebSocket／外部リンクなし）。投擲ベクトル、当たった雪だるまの番号とその絶対耐久といった構造化数値のみが 赵财猫值班 ホストの安全なリレー経由で同室の相手に送られ、見知らぬ相手の部屋では自由テキストを一切送らず、バブルは公式プリセットのみです。戦績と音設定はローカルの 512 KB 隔離ストレージにのみ保存されます。",
+    "ko-KR": "샌드박스 내부에서 외부 네트워크에 직접 접속하지 않습니다(fetch/WebSocket/외부 링크 없음). 투척 벡터, 맞은 눈사람 번호와 그 절대 내구도 같은 구조화된 숫자만 赵财猫值班 호스트 안전 중계를 통해 현재 방 상대에게 전달되며, 낯선 방에서는 자유 텍스트를 전혀 보내지 않고 말풍선은 공식 프리셋만 사용합니다. 전적과 음향 설정은 로컬 512 KB 격리 저장소에만 보관됩니다.",
+    "es-ES": "Sin acceso directo a la red dentro del sandbox (nada de fetch, WebSocket ni recursos externos). Solo se retransmiten números estructurados — vectores de lanzamiento, qué muñeco recibió el impacto y su resistencia absoluta — mediante el host de 赵财猫值班 al amigo en la sala; en salas de desconocidos no hay texto libre y las burbujas usan presets oficiales. El historial y el sonido se guardan solo en el almacenamiento local aislado de 512 KB.",
+    "pt-BR": "Sem acesso direto à rede dentro do sandbox (nada de fetch, WebSocket ou recursos externos). Apenas números estruturados — vetores de arremesso, qual boneco foi atingido e sua resistência absoluta — são retransmitidos pelo host do 赵财猫值班 ao amigo na sala; em salas de estranhos não há texto livre e os balões usam apenas presets oficiais. O placar e o som ficam no armazenamento local isolado de 512 KB.",
+    "ru-RU": "Никакого прямого доступа к сети внутри песочницы (без fetch, WebSocket и внешних файлов). Через безопасный ретранслятор хоста 赵财猫值班 передаются только структурированные числа — векторы броска, номер поражённого снеговика и его абсолютная прочность; в комнатах с незнакомцами нет свободного текста, а пузыри используют официальные пресеты. Статистика и настройка звука хранятся только в локальном изолированном хранилище 512 КБ.",
+    "de-DE": "Kein direkter Netzwerkzugriff in der Sandbox (kein fetch, WebSocket oder externe Dateien). Über das sichere Host-Relay von 赵财猫值班 werden ausschließlich strukturierte Zahlen übertragen — Wurfvektoren, welcher Schneemann getroffen wurde und seine absolute Standfestigkeit; in Fremden-Räumen gibt es keinen Freitext, Sprechblasen nutzen nur offizielle Presets. Statistik und Soundeinstellung liegen allein im lokalen isolierten 512-KB-Speicher."
+   },
+   "sourcePath": "skills/snowman-guard",
+   "packFile": "packs/snowman-guard@1.0.0.kcskill.json",
+   "packSha256": "e09d746a4ecd222f2f6ce2cf68746a4e124ee0ac8b879d53d3985f219ed420e9",
+   "packBytes": 117125,
+   "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" fill=\"none\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#0d2b45\"/><circle cx=\"32\" cy=\"33\" r=\"25\" fill=\"#123d5e\" stroke=\"#7dd3fc\" stroke-width=\"1.5\" opacity=\"0.92\"/><ellipse cx=\"32\" cy=\"52\" rx=\"23\" ry=\"6\" fill=\"#e9f5ff\" opacity=\"0.95\"/><path d=\"M45 45Q56 32 47 22\" stroke=\"#a5f3fc\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"2 2.6\"/><circle cx=\"47.5\" cy=\"20.5\" r=\"3.1\" fill=\"#ffffff\" stroke=\"#bfe6f7\" stroke-width=\"1\"/><circle cx=\"27\" cy=\"47\" r=\"8\" fill=\"#f4fbff\" stroke=\"#b9d9ee\" stroke-width=\"1.2\"/><circle cx=\"27\" cy=\"37\" r=\"6\" fill=\"#f8fdff\" stroke=\"#b9d9ee\" stroke-width=\"1.2\"/><polygon points=\"23.4,25.6 22.2,21.4 25.8,24.3\" fill=\"#ffffff\" stroke=\"#b9d9ee\" stroke-width=\"1\"/><polygon points=\"30.6,25.6 31.8,21.4 28.2,24.3\" fill=\"#ffffff\" stroke=\"#b9d9ee\" stroke-width=\"1\"/><circle cx=\"27\" cy=\"29\" r=\"4.7\" fill=\"#ffffff\" stroke=\"#b9d9ee\" stroke-width=\"1.2\"/><circle cx=\"25.4\" cy=\"28.2\" r=\"0.9\" fill=\"#1e293b\"/><circle cx=\"28.7\" cy=\"28.2\" r=\"0.9\" fill=\"#1e293b\"/><polygon points=\"27.1,29.3 30.3,30.1 27.1,30.9\" fill=\"#fb923c\"/><rect x=\"22\" y=\"32.6\" width=\"10\" height=\"2.6\" rx=\"1.3\" fill=\"#f472b6\"/><circle cx=\"13.5\" cy=\"19.5\" r=\"1\" fill=\"#bae6fd\"/><circle cx=\"51.5\" cy=\"43.5\" r=\"1\" fill=\"#bae6fd\"/><circle cx=\"45\" cy=\"12.5\" r=\"0.9\" fill=\"#e0f2fe\"/></svg>"
   },
   {
    "schemaVersion": 1,

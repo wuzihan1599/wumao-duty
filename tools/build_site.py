@@ -222,7 +222,9 @@ html, _n_tip = re.subn(
     '<span class="plaza-piano-upgrade-tip" id="plaza-piano-upgrade-tip">✨ 钢琴 Skill</span>',
     html,
 )
-report.append(("piano tip", _n_tip, 1, "OK" if _n_tip == 1 else "!! CHECK"))
+# 上游 2026-12-23 把这句整块删了（钢琴提示不再出现在 HTML 里），0 命中视为 SKIP，超过 1 才算异常
+report.append(("piano tip", _n_tip, _n_tip,
+               "OK" if _n_tip == 1 else ("SKIP(上游已移除)" if _n_tip == 0 else "!! CHECK")))
 
 # ---------- banner ----------
 # 上游每版都会改这几句的版本号和说法，所以按 data-i18n 键名换，不按全文匹配
@@ -431,6 +433,38 @@ if os.path.exists(_rb_path):
     with open(_reg_path, "w", encoding="utf-8") as f:
         json.dump(_rb_doc, f, ensure_ascii=False, indent=1)
     report.append(("drop unlisted", _dropped, _dropped, "OK"))
+
+    # 上游已经列在册、但技能包在 CNB 上还是 404 的条目：装不了、下载会打空，
+    # 先不挂到广场，等上游把包传上来，下一轮同步会自动回来（不删上游 registry，只影响本站）
+    _before = len(_rb_doc["skills"])
+    _kept = []
+    _nopack = []
+    for _s in _rb_doc["skills"]:
+        _pf = (_s.get("packFile") or "").strip()
+        if _pf and not os.path.exists(os.path.join(SITE, _pf.replace("/", os.sep))):
+            _nopack.append(_s.get("id"))
+            continue
+        _kept.append(_s)
+    if _nopack:
+        _rb_doc["skills"] = _kept
+        with open(_reg_path, "w", encoding="utf-8") as f:
+            json.dump(_rb_doc, f, ensure_ascii=False, indent=1)
+    report.append(("drop no-pack", len(_nopack), len(_nopack), "OK"))
+
+    # registry 里已经没有的包文件（上游撤回 / 校验没过）别留在 packs 里：既占磁盘，也会把品牌词带进站
+    _pack_dir = os.path.join(SITE, "packs")
+    _n_orphan = 0
+    if os.path.isdir(_pack_dir):
+        _ref = {(_s.get("packFile") or "").replace("/", os.sep) for _s in _rb_doc["skills"]}
+        for _n in os.listdir(_pack_dir):
+            if os.path.join("packs", _n) in _ref:
+                continue
+            try:
+                os.remove(os.path.join(_pack_dir, _n))
+                _n_orphan += 1
+            except OSError:
+                pass
+    report.append(("drop orphan packs", _n_orphan, _n_orphan, "OK"))
 if os.path.exists(os.path.join(SRC_ASSETS, "support-kurocat.webp")):
     shutil.copyfile(os.path.join(SRC_ASSETS, "support-kurocat.webp"), os.path.join(ASSETS, "support-kurocat.webp"))
 

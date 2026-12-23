@@ -95,6 +95,12 @@ JS_PATTERNS = [
     (r'"kurocat\.org"', '"wuzihan1599.github.io"'),
     (r'"www\.qianyi\.one"', '"www.wumao.vip.cpolar.cn"'),
     (r'"qianyi\.one"', '"wumao.vip.cpolar.cn"'),
+    # 新版 bundle 里写死的插图名（站上没有这些文件，换成我们实际有的）
+    (r"/skills/kurocat-classic-black\.webp", "/assets/mascot.png"),
+    (r"/assets/kurocat-icon\.png", "assets/brand-icon.png"),
+    # registry 三源里的镜像仓（第 3 个源指向上游镜像，换成我们站内的 registry.json）
+    (r"https://cnb\.cool/kurocat/KuroCat/-/git/raw/skills-mirror/dist/registry\.json",
+     "./registry.json"),
     # 残留的裸域名（新版 bundle 把投稿 prompt 里的 dev 调试地址写成了不带引号的长串）
     (r'https://kurocat\.org/skills/dev/?', REPO + "/"),
     (r'kurocat\.org/skills/dev/?', "wuzihan1599.github.io/wumao-duty/"),
@@ -214,6 +220,11 @@ def run(site):
             js, n = re.subn(pat, lambda _m, s=new: s, js)
             report.append(("js:" + pat[:22], n, n, "OK" if n else "SKIP"))
 
+        # 2b) 联机技能图：上游写死 /skills/kurocat-<id>-preview.webp，站内是 /skills/previews/<id>.webp
+        js, n_pv = re.subn(r"/skills/kurocat-([a-z0-9]+(?:-[a-z0-9]+)*)-preview\.webp",
+                           lambda m: "/skills/previews/%s.webp" % m.group(1), js)
+        report.append(("js: coop previews", n_pv, n_pv, "OK" if n_pv else "SKIP"))
+
         # 3) 兜底 registry 里的作者署名
         js, n_author = re.subn(r'author:"[^"]*",license:"MIT"', 'author:"%s",license:"MIT"' % BRAND, js)
         report.append(("js: fallback author", n_author, n_author, "OK"))
@@ -221,6 +232,11 @@ def run(site):
         # 4) 可见文案里的品牌词整体替换（控制台日志/着色器注释这些不可见标识保持原样）
         js, n_brand = _rebrand_text(js)
         report.append(("js: brand words", n_brand, n_brand, "OK"))
+
+        # 4a) 品牌词换完后，再把剩下的小写标识统一掉（localStorage 键 kurocat_*、来源标签 kurocat-skins/home/client）。
+        #     必须放在品牌词之后：先让上面的整条 URL 规则命中，否则 https://cnb.cool/kurocat/... 会被拆坏成半截。
+        js, n_low = re.subn(r"kurocat", "zhaocaimao", js)
+        report.append(("js: lowercase brand", n_low, n_low, "OK" if n_low else "SKIP"))
 
         # 4b) 卡片上的「源码」链接：上游仓库并不存在对应的 skills 目录，统一指到我们自己的仓库
         js, n_src = re.subn(r'sourceUrl:"https?://(?:github\.com|cnb\.cool)/[^"]*"',

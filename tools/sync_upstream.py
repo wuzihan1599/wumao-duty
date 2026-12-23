@@ -275,6 +275,9 @@ def main():
         _sid = (_it.get('id') or '').strip()
         if not _sid:
             continue
+        # unlisted 是上游的隐藏测试条目，build 会整条剔除，图片不用抓（省一半以上的抓取时间）
+        if _it.get('unlisted'):
+            continue
         try:
             _h, _size = download(ORIGIN + '/skills/previews/%s.webp' % _sid,
                                  os.path.join(UP_PV, '%s.webp' % _sid), expect_min=1000)
@@ -307,6 +310,8 @@ def main():
     for _it in (reg_obj.get('skills') or []):
         _sid = (_it.get('id') or '').strip()
         if not _sid:
+            continue
+        if _it.get('unlisted'):
             continue
         _key = 'skills/%s.webp' % _sid
         _dst = os.path.join(UP_SKILLS, '%s.webp' % _sid)
@@ -348,6 +353,8 @@ def main():
         _pf = (_it.get("packFile") or "").strip()
         if not _pf:
             continue
+        if _it.get("unlisted"):
+            continue
         _want = _it.get("packSha256")
         _dest = os.path.join(UP, _pf.replace("/", os.sep))
         _need = True
@@ -361,6 +368,8 @@ def main():
                     log("技能包哈希不符，跳过 %s" % _pf)
                     pk_fail += 1
                     fail_ids.append(_it.get("id"))
+                    # 下下来的字节和 registry 声明的 sha 不一致：不能留着，否则会被拷进站点当可用包
+                    os.remove(_dest)
                     continue
                 pk_new += 1
             except Exception as e:
@@ -444,7 +453,7 @@ def main():
     os.makedirs(st_pk, exist_ok=True)
     for _it in (reg_obj.get("skills") or []):
         _pf = (_it.get("packFile") or "").strip()
-        if not _pf:
+        if not _pf or _pf not in files:  # 只有校验通过的包才进站点
             continue
         src = os.path.join(UP, _pf.replace("/", os.sep))
         if os.path.exists(src):
