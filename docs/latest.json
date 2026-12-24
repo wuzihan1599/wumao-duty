@@ -2,14 +2,20 @@
   "tag_name": "v5.2.7",
   "html_url": "https://wuzihan1599.github.io/wumao-duty/",
   "changelog_url": "https://wuzihan1599.github.io/wumao-duty/",
-  "body": "赵财猫值班 v5.2.7：技能引擎升级到 API v3（v2 技能可安装）、品牌全量替换（窗口标题/菜单/各页标题）、关注作者与抖音码卡片已下线、技能广场与皮肤广场均指向我们自己的站点、检查更新改走本站清单。",
-  "highlights": ["技能引擎升到 API v3", "品牌全量替换，关注作者卡片下线", "技能广场/皮肤广场换成本站"],
+  "body": "赵财猫值班 v5.2.7：技能引擎 API v3（v2 技能可装）、品牌全量替换、关注作者与抖音码卡片下线、技能广场与皮肤广场均指向我们自己的站点、皮肤广场 API 下沉到 /skins/api/v1（1103 个领养码静态详情）、检查更新走本站清单。",
+  "highlights": [
+    "技能引擎升到 API v3",
+    "品牌全量替换，关注作者卡片下线",
+    "技能广场/皮肤广场换成本站"
+  ],
   "assets": [
     {
       "name": "Zhaocaimao-Duty-Setup-x64.exe",
       "browser_download_url": "https://wuzihan1599.github.io/wumao-duty/install/Zhaocaimao-Duty-Setup-x64.exe",
-      "mirror_urls": ["https://wumao.vip.cpolar.cn/install/Zhaocaimao-Duty-Setup-x64.exe"],
-      "size": 0
+      "mirror_urls": [
+        "https://wumao.vip.cpolar.cn/install/Zhaocaimao-Duty-Setup-x64.exe"
+      ],
+      "size": 3757625
     }
   ]
 }
