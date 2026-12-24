@@ -1,12 +1,13 @@
 {
-  "tag_name": "v5.2.7",
+  "tag_name": "v2.5",
   "html_url": "https://wuzihan1599.github.io/wumao-duty/",
   "changelog_url": "https://wuzihan1599.github.io/wumao-duty/",
-  "body": "赵财猫值班 v5.2.7：技能引擎 API v3（v2 技能可装）、品牌全量替换、关注作者与抖音码卡片下线、技能广场与皮肤广场均指向我们自己的站点、皮肤广场 API 下沉到 /skins/api/v1（1103 个领养码静态详情）、检查更新走本站清单。",
+  "body": "赵财猫值班 v2.5（基于 KuroCat 5.2.7 官方原包最小改动）：窗口标题/产品名改为「赵财猫值班」；「关注作者 + 作者抖音码」整块下线；技能广场入口保留在客户端菜单里，点开跳到我们的站点；检查更新走本站清单与本站安装包。",
   "highlights": [
-    "技能引擎升到 API v3",
-    "品牌全量替换，关注作者卡片下线",
-    "技能广场/皮肤广场换成本站"
+    "名字改为赵财猫值班",
+    "关注作者/抖音码下线",
+    "技能广场仍在客户端菜单内，指向本站",
+    "检查更新下载本站安装包"
   ],
   "assets": [
     {
@@ -15,7 +16,7 @@
       "mirror_urls": [
         "https://wumao.vip.cpolar.cn/install/Zhaocaimao-Duty-Setup-x64.exe"
       ],
-      "size": 3757625
+      "size": 3757388
     }
   ]
 }
