@@ -36,10 +36,33 @@
   </script>
 
   <script>
-(function(){var B=location.pathname.indexOf('/wumao-duty/')===0?'/wumao-duty':'';
-window.__WUMAO_BASE=B;function fx(u){return typeof u==='string'&&u.indexOf('/api/')===0?B+u:u;}
-var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string')u=fx(u);}catch(e){}return f.call(this,u,o);};
+(function(){
+var P='/wumao-duty';    /* '' 或 '/wumao-duty' */
+var API=P+'/skins/api/';
+window.__WUMAO_API_PREFIX=P;
+function fx(u){
+  if(typeof u!=='string')return u;
+  if(u.indexOf(API)===0)return u;
+  if(u.indexOf(P+'/api/')===0)return API+u.slice((P+'/api/').length);
+  if(u.indexOf('/api/')===0)return API+u.slice(5);
+  return u;
+}
+window.__WUMAO_FX=fx;
+var f=window.fetch;window.fetch=function(u,o){try{u=fx(u);}catch(e){}return f.call(this,u,o);};
 var x=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){try{u=fx(u);}catch(e){}return x.apply(this,arguments);};
+/* 卡片已经出来了就把“正在努力加载”提示自己收起来，别一直挂在页面上 */
+var _t0=Date.now();
+var _iv=setInterval(function(){
+  var el=document.getElementById('skins-boot-fallback');
+  if(!el)return;
+  var g=document.getElementById('skins-grid');
+  var okCard=g&&g.querySelectorAll('article').length>1;
+  if(okCard||window.__ZCM_SKINS_BOOTED__||Date.now()-_t0>45000){
+    el.hidden=true;el.style.display='none';
+    if(okCard)clearInterval(_iv);
+  }
+},700);
+window.addEventListener('load',function(){var el=document.getElementById('skins-boot-fallback');var g=document.getElementById('skins-grid');if(el&&g&&g.querySelectorAll('article').length>1){el.hidden=true;el.style.display='none';}});
 })();
 </script>
 <script type="module" crossorigin src="assets/index-erLzuFfW.js"></script>
