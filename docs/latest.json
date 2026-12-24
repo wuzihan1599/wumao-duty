@@ -2,7 +2,7 @@
   "tag_name": "v2.5",
   "html_url": "https://wuzihan1599.github.io/wumao-duty/",
   "changelog_url": "https://wuzihan1599.github.io/wumao-duty/",
-  "body": "赵财猫值班 v2.5（基于 KuroCat 5.2.7 官方原包最小改动）：窗口标题/产品名改为「赵财猫值班」；「关注作者 + 作者抖音码」整块下线；技能广场入口保留在客户端菜单里，点开跳到我们的站点；检查更新走本站清单与本站安装包。",
+  "body": "赵财猫值班 v2.5（官方 KuroCat 5.2.7 原包为基线，最小品牌改动）：桌面有猫、软件内原生「技能广场」入口保留、点开跳到本站；「关注作者/作者抖音码」已下线；检查更新走本站清单与本站安装包。",
   "highlights": [
     "名字改为赵财猫值班",
     "关注作者/抖音码下线",
@@ -16,7 +16,7 @@
       "mirror_urls": [
         "https://wumao.vip.cpolar.cn/install/Zhaocaimao-Duty-Setup-x64.exe"
       ],
-      "size": 3757388
+      "size": 9154802
     }
   ]
 }
