@@ -364,8 +364,11 @@ open(os.path.join(SITE, "index.html"), "w", encoding="utf-8", newline="\n").writ
 
 # ---------- JS ----------
 js = open(os.path.join(SRC_ASSETS, JS_NAME), encoding="utf-8").read()
-js, _n_reg = re.subn(r'\["/skills-cdn/registry\.json"[^\]]*\]',
+js, _n_reg = re.subn(r'\["(?:https://[^"]*|/skills-cdn)/registry\.json"[^\]]*\]',
                      '["registry.json","https://wumao.vip.cpolar.cn/registry.json"]', js)
+if _n_reg == 0:  # 兜底：源列表里任一处 registry.json 绝对地址的数组
+    js, _n_reg = re.subn(r'\[(?:"[^"]*")*"[^"]*registry\.json"[^\]]*\]',
+                         '["registry.json","https://wumao.vip.cpolar.cn/registry.json"]', js)
 report.append(("registry source", _n_reg, 1, "OK" if _n_reg == 1 else "!! CHECK"))
 open(os.path.join(ASSETS, JS_NAME), "w", encoding="utf-8", newline="\n").write(js)
 
