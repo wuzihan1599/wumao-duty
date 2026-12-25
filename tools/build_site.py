@@ -271,6 +271,14 @@ html = rep(html, '<div class="support-author-qr-sub" data-i18n="support.qrSub">�
            '<div class="support-author-qr-sub">赵财猫值班的赞赏码</div>', "qr sub")
 
 # 删第三方广告位 / 别家收款 / 他人个人二维码抽屉
+# 上游 12-25 版新插了一条「玩家动力」商务合作推广条（带 sponsored 外链 /go/wanjiadongli/），
+# 那是别家的合作，本站没有这条生意，链接在本站也是死链，整块删掉；上游哪天撤了就不删。
+_n_wjdl = 0
+while 'class="partner-wjdl-bar"' in html and _n_wjdl < 3:
+    html = cut_block(html, '<div class="partner-wjdl-bar"', "div", "上游商务合作条")
+    _n_wjdl += 1
+if _n_wjdl == 0:
+    report.append(("上游商务合作条", 0, 0, "SKIP(上游已移除)"))
 html = cut_block(html, '<div class="support-author-actions support-bmc-inline">', "div", "qwen+bmc block")
 html = cut_block(html, '<div class="support-author-right support-author-bmc-col">', "div", "bmc col")
 html = cut_block(html, '<button type="button" class="support-douyin-bar" id="btn-toggle-support-douyin"', "button", "douyin bar")

@@ -454,7 +454,11 @@ def main():
     modified = [k for k in files if k in old_files and old_files[k]["sha"] != files[k]["sha"]]
     if not added and not removed and not modified:
         log("上游无更新（%d 个文件指纹一致）" % len(files))
-        return 0
+        # 上游没动，但我们自己的改写规则可能变了（比如新增了要删的合作推广条），
+        # KC_FORCE_REBUILD=1 时照常重建并按同一套闸门发布
+        if os.environ.get("KC_FORCE_REBUILD") != "1":
+            return 0
+        log("KC_FORCE_REBUILD=1：上游无变化，仍按当前规则重建并发布")
 
     log("检测到变化：新增 %d，变更 %d，消失 %d" % (len(added), len(modified), len(removed)))
     for k in added:
