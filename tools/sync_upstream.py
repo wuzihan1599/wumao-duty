@@ -53,6 +53,9 @@ GIT_EMAIL = "wuzihan1599@users.noreply.github.com"
 
 # 站内不允许出现的上游痕迹（大小写不敏感；KuroSkill 这类客户端 API 不在其中）
 FORBIDDEN = ("kurocat", "qianyiai", "cnb.cool", "谦一")
+# 唯一豁免：皮肤包（.kcskin）schema 里的 kind 魔术串。它是文件格式标识，不是对外文案，
+# 客户端导入时按它校验；改掉会让用户已下载的皮肤包全部导不进来，所以只在扫描时抹掉再查。
+INTERNAL_IDS = ("kurocat_skin_package",)
 TEXT_EXT = (".html", ".js", ".css", ".json", ".md", ".txt", ".svg", ".webmanifest")
 
 OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
@@ -118,6 +121,8 @@ def sweep(site, limit=12):
                 t = open(p, encoding="utf-8", errors="replace").read().lower()
             except Exception:
                 continue
+            for _x in INTERNAL_IDS:
+                t = t.replace(_x, "")
             for w in FORBIDDEN:
                 i = t.find(w.lower())
                 if i >= 0:
@@ -162,6 +167,39 @@ def _purge_orphan_packs():
     return n
 
 
+def _check_latest():
+    """发布前校验版本清单：latest.json 里声明的 size 必须和 install/ 里的实际文件对得上。
+
+    站点源（site）和发布目录（docs）是两份，历史上出现过 site 里留着旧安装包、
+    同步时 robocopy /MIR 把 docs 里正确的新包覆盖成旧包的情况；这条守卫拦住它。
+    """
+    lp = os.path.join(SITE, "latest.json")
+    if not os.path.exists(lp):
+        log("latest.json 不存在，跳过版本清单校验")
+        return True
+    try:
+        doc = json.load(open(lp, encoding="utf-8"))
+    except Exception:
+        log("latest.json 不是合法 JSON，跳过版本清单校验")
+        return True
+    bad = []
+    for a in doc.get("assets") or []:
+        n = a.get("name") or ""
+        p = os.path.join(SITE, "install", n)
+        if not n:
+            continue
+        if not os.path.exists(p):
+            bad.append("%s 文件不存在" % n)
+        elif a.get("size") and int(a["size"]) != os.path.getsize(p):
+            bad.append("%s 清单 size=%s，实际 %s" % (n, a["size"], os.path.getsize(p)))
+    if bad:
+        log("版本清单校验失败：" + "；".join(bad))
+        return False
+    log("版本清单校验通过：%s" % ", ".join("%s %s 字节" % (a.get("name"), a.get("size"))
+                                          for a in (doc.get("assets") or [])))
+    return True
+
+
 def publish(msg):
     """把 site 同步进仓库 docs、修相对路径、提交并推送到 GitHub Pages。"""
     r = subprocess.run(["robocopy", SITE, DOCS_DIR, "/MIR", "/NFL", "/NDL", "/NJH", "/NJS", "/R:1", "/W:1"],
@@ -177,7 +215,7 @@ def publish(msg):
     log("docs 相对路径修补完成")
     # 工具脚本也一起入库，保证下次同步用的是同一套规则
     for f in ("build_site.py", "debrand.py", "debrand_packs.py", "sync_upstream.py", "patch_docs.py",
-              "render_previews.py", "make_cards.py", "mount_orange_cat.py"):
+              "render_previews.py", "make_cards.py", "mount_orange_cat.py", "fix_internal_ids.py"):
         src = os.path.join(TOOLS, f)
         if os.path.exists(src):
             shutil.copyfile(src, os.path.join(REPO_DIR, "tools", f))
@@ -534,6 +572,11 @@ def main():
                         capture_output=True)
     log("自有图片资源：" + " | ".join((oa.stdout or b"").decode("utf-8", "replace").strip().splitlines()))
 
+    # ---------- 6c1) 内部标识改名（皮肤子站的 localStorage 键不经过 build_site，这里补齐） ----------
+    ii = subprocess.run([sys.executable, os.path.join(TOOLS, "fix_internal_ids.py"), STAGING],
+                        capture_output=True)
+    log("内部标识：" + (ii.stdout or b"").decode("utf-8", "replace").strip())
+
     # ---------- 6d) 硬闸：全站文本不许再有上游词 ----------
     left = sweep(STAGING)
     if left:
@@ -571,6 +614,12 @@ def main():
     log("站点已更新（技能数 %d）" % n_skills)
 
     # ---------- 7) 推到 GitHub Pages（线上才是别人点开的那份） ----------
+    if not _check_latest():
+        with open(REVIEW, "w", encoding="utf-8") as f:
+            f.write("时间：%s\n站点已更新，但版本清单 latest.json 与 install/ 实际文件不一致，未推送。\n"
+                    "请把 install/ 与 latest.json 对齐后重跑。\n" %
+                    datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+        return 2
     if os.environ.get("KC_NO_PUBLISH") == "1":
         log("KC_NO_PUBLISH=1，跳过推送")
         return 0

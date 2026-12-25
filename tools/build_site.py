@@ -151,8 +151,18 @@ html = rep(html, 'href="/skills/assets/%s"' % CSS_NAME, 'href="assets/%s"' % CSS
 html = rep(html, '</head>', '  <link rel="stylesheet" href="assets/site.css">\n</head>', "site.css")
 
 # ---------- 顶栏品牌 ----------
-html = rep(html, 'href="https://kurocat.org/"\n            title="返回 KuroCat 官网"\n            aria-label="返回 KuroCat 官网"',
-           'href="./"\n            title="返回赵财猫值班首页"\n            aria-label="返回赵财猫值班首页"', "brand href")
+# 上游 5.2.7 之后把品牌链接的 href 从 https://kurocat.org/ 改成了 "/"，属性也重排成多行，
+# 再按整段精确文本匹配必然失效。这里改成「认 id=brand-home 这个 a 标签，再逐属性改写」，
+# 结构怎么变都能命中；同时把 href 直接指到自家 home/（上游的 ./ 在我们站等于原地刷新）。
+_brand_a = re.search(r'<a[^>]*\bid="brand-home"[^>]*>', html, re.S)
+_n_brand = 1 if _brand_a else 0
+if _brand_a:
+    _tag = _brand_a.group(0)
+    _new = re.sub(r'href="[^"]*"', 'href="./home/"', _tag, count=1)
+    _new = re.sub(r'(title=")[^"]*(")', r'\1返回赵财猫值班首页\2', _new)
+    _new = re.sub(r'(aria-label=")[^"]*(")', r'\1返回赵财猫值班首页\2', _new)
+    html = html.replace(_tag, _new, 1)
+report.append(("brand href", _n_brand, 1, "OK" if _n_brand else "!! CHECK"))
 html = rep(html, '<img class="brand-icon" src="/assets/kurocat-icon.png" alt="" width="20" height="20" />',
            '<img class="brand-icon" src="assets/brand-icon.png" alt="" width="20" height="20" />', "brand icon")
 html = rep(html, '<span class="brand-name">KuroCat</span>', '<span class="brand-name">赵财猫值班</span>', "brand name")
@@ -160,8 +170,18 @@ html = rep(html, '<span class="brand-home-pill" data-i18n="nav.backHome">返回�
            '<span class="brand-home-pill">返回主页</span>', "home pill")
 html = rep(html, '<span class="brand-sub">Skills</span>', '<span class="brand-sub">技能广场</span>', "brand sub")
 
-# 删掉皮肤广场外链 tab
-html = cut_block(html, '<a class="nav-tab nav-tab-link" href="https://kurocat.org/skins/">', "a", "skins tab")
+# 主题偏好的 localStorage key 里带着上游品牌名（kurocat_theme_v1），
+# 它虽不显示给用户，但全站文本硬闸要求 0 残留，改成自家 key；
+# 代价只是老访客的「浅色/深色」偏好重置一次，功能无损。
+html = rep(html, "kurocat_theme_v1", "zhaocaimao_theme_v1", "theme storage key")
+
+# 删掉皮肤广场外链 tab（上游 href 从 https://kurocat.org/skins/ 变成了 /skins/，
+# 改按 class=nav-tab-link 定位整块删，不看 URL）
+_skins_re = re.compile(r'\s*<a[^>]*class="[^"]*nav-tab-link[^"]*"[^>]*>[\s\S]*?</a>', re.I)
+_n_skins = len(_skins_re.findall(html))
+if _n_skins:
+    html = _skins_re.sub("", html)
+report.append(("skins tab", _n_skins, 1, "OK" if _n_skins == 1 else "!! NOT FOUND"))
 # 删掉语言下拉（英文词条仍是原作者品牌，直接去掉切语言）
 html = cut_block(html, '<div class="lang-dropdown" id="lang-dropdown">', "div", "lang dropdown")
 
@@ -257,10 +277,32 @@ html = cut_block(html, '<button type="button" class="support-douyin-bar" id="btn
 html = cut_block(html, '<div class="support-douyin-drawer" id="support-douyin-drawer"', "div", "douyin drawer")
 
 # ---------- footer ----------
-html = rep(html, '<span>© 2026 KuroCat · <a href="https://kurocat.org/">kurocat.org</a></span>',
-           '<span>© 2026 赵财猫值班</span>', "footer left")
+# 上游这版把页脚首页链接写成 href="/"、外面又包了一层 div.footer-inner，
+# 整段精确匹配失效。改成「在 footer 区块里找那个 © 声明 span 换掉」，再对整段页脚做一次品牌兜底。
+_fs = html.find("<footer")
+_fe = html.find("</footer>", _fs) if _fs >= 0 else -1
+_n_footer = 0
+if _fs >= 0 and _fe > _fs:
+    _seg = html[_fs:_fe]
+    _m_c = re.search(r'<span>©\s*2026(?:(?!</span>)[\s\S])*?</span>', _seg, re.I)
+    if _m_c:
+        _seg = _seg[:_m_c.start()] + "<span>© 2026 赵财猫值班</span>" + _seg[_m_c.end():]
+        _n_footer = 1
+    html = html[:_fs] + _seg + html[_fe:]
+report.append(("footer left", _n_footer, 1, "OK" if _n_footer else "!! CHECK"))
 html = rep(html, '<span data-i18n="footer.note">唯一官方站点 kurocat.org · 谨防仿冒站 kurocat.net</span>',
            '<span>本站为自建技能广场 · 全部内容原创 · 源码与安装包见 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a></span>', "footer note")
+# 页脚兜底：前面的逐项替换跑完后再做，不管上游怎么改结构，页脚里都不许留上游域名和品牌名
+# （放在 footer.note 之后是必须的，否则会先把 note 原文改掉、让上面的精确替换失配）
+_fs = html.find("<footer")
+_fe = html.find("</footer>", _fs) if _fs >= 0 else -1
+if _fs >= 0 and _fe > _fs:
+    _ft = html[_fs:_fe]
+    _ft2 = (_ft.replace("kurocat.org", "wuzihan1599.github.io/wumao-duty")
+                .replace("kurocat.net", "wuzihan1599.github.io/wumao-duty")
+                .replace("KuroCat", "赵财猫值班"))
+    if _ft2 != _ft:
+        html = html[:_fs] + _ft2 + html[_fe:]
 
 # ---------- 页面里剩余的第三方署名一律清掉 ----------
 html = rep(html, '"description": "赵财猫值班桌面宠物自制技能广场，技能内容来自 KuroCat 开源社区。"',
@@ -346,15 +388,11 @@ FETCH_SHIM = (
     'setTimeout(function(){c.abort()},15000);o.signal=c.signal}catch(e){}}'
     'return f.call(this,u,o)}})();</script>\n'
 )
-# 顶栏「返回主页」：上游写的是 href="./"，在我们这儿等于原地刷新（看着像点了没反应），
-# 指到自家品牌首页 home/ 才算真的"回主页"
-_home_fixed, _n_home = re.subn(
-    r'(id="brand-home"\s*\n\s*href=")\./(")',
-    r'\1./home/\2',
-    html,
-)
-html = _home_fixed
-report.append(("brand-home -> ./home/", _n_home, 1, "OK" if _n_home == 1 else "!! CHECK"))
+# 顶栏「返回主页」：上游写的是 "./"（新版又改成 "/"），在我们这儿等于原地刷新（看着像点了没反应），
+# 指到自家品牌首页 home/ 才算真的"回主页"。href 改写已在上面 brand href 段按 id 完成，这里只做校验。
+_home_ok = 1 if re.search(r'<a[^>]*\bid="brand-home"[^>]*>', html, re.S) and \
+    re.search(r'\bid="brand-home"[^>]*?href="\./home/"', html, re.S) else 0
+report.append(("brand-home -> ./home/", _home_ok, 1, "OK" if _home_ok else "!! CHECK"))
 
 _n_head = html.count("</head>")
 html = html.replace("</head>", FETCH_SHIM + "</head>", 1)
