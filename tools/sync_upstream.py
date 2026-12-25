@@ -637,6 +637,40 @@ def main():
     return 0
 
 
+def probe_cpolar():
+    """公网体检：本地 8080 + cpolar 固定域名。任何情况都只写日志，不影响同步退出码。"""
+    pub = "https://wumao.vip.cpolar.cn"
+    local_ok = False
+    try:
+        OPENER.open("http://127.0.0.1:8080/", timeout=8).read(1024)
+        local_ok = True
+    except Exception:
+        local_ok = False
+    if not local_ok:
+        log("cpolar 体检：本地 8080 没在监听 → 公网站必定 502。要恢复请跑 D:\\五猫技能广场\\启动技能广场.ps1"
+            "（这里不自动起，免得和你手上的活抢端口）")
+        return
+    code = 0
+    try:
+        r = OPENER.open("%s/?v=%d" % (pub, int(datetime.now().timestamp())), timeout=20)
+        code = r.getcode()
+        r.read(2048)
+    except urllib.error.HTTPError as e:
+        code = e.code
+    except Exception as e:
+        log("cpolar 体检：公网站连不上（%s）→ 服务端或隧道故障，通常稍后自愈；本次同步结果不受影响" % e)
+        return
+    if code == 200:
+        try:
+            with open(os.path.join(BASE, "公网地址.txt"), "w", encoding="utf-8") as f:
+                f.write(pub)
+        except Exception:
+            pass
+        log("cpolar 体检：公网站 200，可用")
+    else:
+        log("cpolar 体检：公网站 HTTP %s（多为 cpolar 服务端故障，等它自愈；本次同步结果不受影响）" % code)
+
+
 if __name__ == "__main__":
     try:
         code = main()
@@ -645,4 +679,8 @@ if __name__ == "__main__":
         log("异常退出：%s" % e)
         log(traceback.format_exc())
         code = 1
+    try:
+        probe_cpolar()
+    except Exception:
+        pass
     sys.exit(code)
