@@ -56,6 +56,13 @@ def rep(text, old, new, label, expect=1):
     return text.replace(old, new)
 
 
+def rep_re(text, pattern, new, label, expect=1, flags=re.S):
+    """正则版 rep：上游一改版文案就换，只锚定标签名/属性名更稳"""
+    t, n = re.subn(pattern, new, text, flags=flags)
+    report.append((label, n, expect, "OK" if n == expect else "!! CHECK"))
+    return t
+
+
 def cut_block(text, start_marker, tag="div", label=""):
     """从 start_marker 开始，按标签配对切掉整块"""
     i = text.find(start_marker)
@@ -117,22 +124,28 @@ _mc = re.search(r'/skills/assets/(index-[A-Za-z0-9_-]+\.css)', html)
 CSS_NAME = _mc.group(1) if _mc else "index-CdwsGkFm.css"
 
 # ---------- head ----------
-html = rep(html, "<title>KuroCat 技能广场 · 开源桌宠技能库</title>",
-           "<title>赵财猫值班 · 技能广场</title>", "title")
-html = rep(html,
-           'content="KuroCat 技能广场：一键复制技能码安装今日打字战绩、24小时效率曲线、下班打卡与专属猫咪战绩图。100% 源码公开、纯本地零外网沙箱运行。"',
-           'content="赵财猫值班技能广场：一键复制技能码，在你的桌面橘猫身上安装打字战绩、喝水提醒、番茄钟与陪伴小游戏。100% 源码公开、纯本地沙箱运行。"',
-           "meta description")
+# 上游 2026-12-27 起把 title / description / og 改成了多行属性写法，原来的一次性精确串对不上，
+# 改成按标签与属性名定位（只认结构不认文案），以后换文案也不用再改脚本。
+html = rep_re(html, r'<title>.*?</title>',
+              '<title>赵财猫值班 · 技能广场</title>', "title")
+html = rep_re(html,
+              r'<meta\s+name="description"\s+content="[^"]*"\s*/>',
+              '<meta name="description" content="赵财猫值班技能广场：一键复制技能码，在桌面胖橘身上安装打字战绩、喝水提醒、番茄钟与陪伴小游戏。100% 源码公开、纯本地沙箱运行。" />',
+              "meta description")
 html = rep(html, '  <link rel="canonical" href="https://kurocat.org/skills/" />\n', "", "canonical")
 html = rep(html, '<link rel="icon" href="/favicon.ico" />',
            '<link rel="icon" href="assets/brand-icon.png" />', "favicon")
-html = rep(html, 'content="KuroCat 技能广场 · 开源桌宠技能库"',
-           'content="赵财猫值班 · 技能广场"', "og:title")
-html = rep(html,
-           'content="复制技能码即刻安装今日打字战绩与 24 小时效率曲线，展示你正在养的专属猫咪，100% 开源纯本地运行。"',
-           'content="复制技能码即刻安装，桌面胖橘陪你值班。100% 开源、纯本地运行。"',
-           "og:description")
+html = rep_re(html, r'(<meta property="og:title" content=")[^"]*(")',
+              r'\1赵财猫值班 · 技能广场\2', "og:title")
+html = rep_re(html,
+              r'<meta\s+property="og:description"\s+content="[^"]*"\s*/>',
+              '<meta property="og:description" content="复制技能码即刻安装，桌面胖橘陪你值班。100% 开源、纯本地运行。" />',
+              "og:description")
 html = rep(html, '  <meta property="og:url" content="https://kurocat.org/skills/" />\n', "", "og:url")
+# og:image / twitter:image 指向上游域名的预览图（本地 assets 没有这张图），换成我们自己的绝对地址
+html = rep_re(html, r'content="https://kurocat\.org/assets/[^"]*"',
+              'content="https://wuzihan1599.github.io/wumao-duty/assets/mascot.png"',
+              "og/twitter image", expect=2)
 
 ld_start = html.find('  <script type="application/ld+json">')
 ld_end = html.find("</script>", ld_start) + len("</script>")
@@ -343,7 +356,7 @@ html = rep_key(html, "versionTip.text",
                "桌宠动作与音效联动（<code>pet.react</code>）、后台提醒以及 200% 大尺寸缩放。", "versionTip text")
 # 上游的「下载最新 KuroCat」按钮整块删掉：我们自己的下载入口在 hero 里
 html, _n_dl = re.subn(
-    r'<a(?=[^>]*\bhref="https://kurocat\.org/download/")(?=[^>]*\bdata-i18n="howto\.dlBtn")[^>]*>.*?</a>',
+    r'<a(?=[^>]*\bdata-i18n="howto\.dlBtn")[^>]*>.*?</a>',
     '', html, flags=re.S)
 report.append(("howto dl button", _n_dl, 1, "OK" if _n_dl == 1 else "!! CHECK"))
 html = rep(html, '<button type="button" class="btn btn-secondary btn-pill" id="btn-howto-ok" data-i18n="howto.okBtn">我知道了</button>',
