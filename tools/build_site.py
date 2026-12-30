@@ -276,8 +276,18 @@ html = rep(html, '<p class="support-author-desc" data-i18n="support.desc">KuroCa
            '<p class="support-author-desc">赵财猫值班完全免费、永久开源。如果这只桌面橘猫陪你写代码、看店、剪视频时带来过好心情，可以微信扫一扫请我喝杯奶茶，帮胖橘续上更新动力。</p>', "support desc")
 html = rep(html, '<img src="/assets/support-kurocat.webp?v=1" width="204" height="204" loading="lazy" decoding="async" alt="KuroCat 端着小猫碗水汪汪大眼睛求投喂" />',
            '<img src="assets/mascot.png" width="204" height="204" loading="lazy" decoding="async" alt="胖橘捧着小猫碗，水汪汪大眼睛求投喂" />', "mascot")
-html = rep(html, '<img src="/assets/wechat-reward-qr.png?v=2" width="140" height="140" loading="lazy" decoding="async" alt="WeChat Reward QR Code" />',
-           '<img src="assets/reward-qr.png" width="140" height="140" decoding="async" alt="赞赏二维码（赞赏码）" />', "reward qr")
+_m_qr = re.search(r'<img\s+src="/assets/wechat-reward-qr\.png[^"]*"[^>]*>', html)
+_qr_w = _qr_h = "204"
+if _m_qr:
+    _w = re.search(r'width="(\d+)"', _m_qr.group(0))
+    _h = re.search(r'height="(\d+)"', _m_qr.group(0))
+    if _w:
+        _qr_w = _w.group(1)
+    if _h:
+        _qr_h = _h.group(1)
+html = rep_re(html, r'<img\s+src="/assets/wechat-reward-qr\.png[^"]*"[^>]*>',
+              '<img src="assets/reward-qr.png" width="%s" height="%s" loading="lazy" decoding="async" '
+              'alt="赞赏二维码（赞赏码）" />' % (_qr_w, _qr_h), "reward qr")
 html = rep(html, '<span data-i18n="support.qrCaption">微信扫一扫赞赏</span>',
            '<span>微信扫一扫赞赏</span>', "qr caption")
 html = rep(html, '<div class="support-author-qr-sub" data-i18n="support.qrSub">谦一的赞赏码</div>',
@@ -311,8 +321,10 @@ if _fs >= 0 and _fe > _fs:
         _n_footer = 1
     html = html[:_fs] + _seg + html[_fe:]
 report.append(("footer left", _n_footer, 1, "OK" if _n_footer else "!! CHECK"))
-html = rep(html, '<span data-i18n="footer.note">唯一官方站点 kurocat.org · 谨防仿冒站 kurocat.net</span>',
-           '<span>本站为自建技能广场 · 全部内容原创 · 源码与安装包见 <a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a></span>', "footer note")
+html = rep_key(html, "footer.note",
+               '本站为自建技能广场 · 全部内容原创 · 源码与安装包见 '
+               '<a href="https://github.com/wuzihan1599/wumao-duty" target="_blank" rel="noopener">GitHub</a>',
+               "footer note")
 # 页脚兜底：前面的逐项替换跑完后再做，不管上游怎么改结构，页脚里都不许留上游域名和品牌名
 # （放在 footer.note 之后是必须的，否则会先把 note 原文改掉、让上面的精确替换失配）
 _fs = html.find("<footer")
